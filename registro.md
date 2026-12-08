@@ -20,3 +20,8 @@
 
 ## 09/12 definitivo (salida/2026-12-09b, no volver a generar)
 - Lo anterior del 09 salió el 08. Nuevo: WhatsApp mensajes programados; reel contador; reel gimnasio (TikTok).
+
+## 08/12 · corrida de las 13:00
+- Sin piezas nuevas: list_posts muestra todos los formatos de hoy ya publicados (12:11-12:59); no hay nada programado.
+- TikTok reel odontólogo (6b1787028f7a00e624f3509f) seguía en "sending" a las 13:00.
+- 09/12 sin nada cargado en Buffer: lo marcado como "09/12" salió el 08.

@@ -29,3 +29,8 @@ Alternar el ángulo: pérdida de clientes, confianza, ahorro de tiempo, trabajo 
 
 ## No repetir
 Antes de idear, leer registro.md. No repetir en 14 días: idea, gancho, rubro con el mismo ángulo, secuencia de escenas ni caption. El reel no usa la plantilla de notificaciones más de una vez cada 14 días. Los ejemplos marcan el nivel, no se copian.
+
+## Noticias que enganchan
+- Elegir un hecho con tensión (caída, ataque, cambio que afecta plata o clientes) y de marca reconocible; evitar anuncios técnicos sin consecuencia visible.
+- Portada: titular de impacto en fondo de contraste, sin jerga y sin exagerar el hecho.
+- Orden: qué pasó → contexto → qué significa para vos → acción guardable y llamado.

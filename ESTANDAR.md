@@ -22,3 +22,10 @@ Uno por publicación (también por red): gancho, desarrollo, un llamado, hasta 5
 
 ## Mejorar
 Se puede sumar objetos o escenas a motion/motor.js si el rubro lo pide, con igual o mejor acabado, probando antes con render.
+
+## Objetivo: contrataciones
+Cada pieza apunta a que un negocio contrate a Borpex: un público concreto, un problema que le cueste clientes, la solución ligada a un servicio de MARCA.md y un llamado claro (Escribinos WEB, WhatsApp +54 9 351 372-6018 o link en bio).
+Alternar el ángulo: pérdida de clientes, confianza, ahorro de tiempo, trabajo publicado, objeciones frecuentes, cómo trabajamos.
+
+## No repetir
+Antes de idear, leer registro.md. No repetir en 14 días: idea, gancho, rubro con el mismo ángulo, secuencia de escenas ni caption. El reel no usa la plantilla de notificaciones más de una vez cada 14 días. Los ejemplos marcan el nivel, no se copian.

@@ -1,7 +1,7 @@
 # Rutina diaria (America/Argentina/Cordoba)
 
-## MODO ACTUAL: REVISIÓN
-Hasta que el dueño apruebe, crear TODO en Buffer con saveToDraft=true (nada se publica), aunque el texto de la tarea programada diga "sin borradores". Incluir en cada borrador la hora sugerida en el resumen final.
+## MODO: BORRADORES LISTOS (pedido del dueño)
+Solo si la pieza cumple ESTANDAR.md, subirla a Buffer con saveToDraft=true, completa (archivos, caption y tipo), para que él la publique. No programar ni publicar. En el resumen final indicar la hora sugerida de cada una.
 
 1. bash setup.sh. Leer registro.md.
 2. noticias → redactor → disenador → revisor.

@@ -1,0 +1,374 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "pasos": [
+   "LA NOTICIA",
+   "QUÉ CAMBIA",
+   "QUÉ HACER",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · SEO",
+    "titulo": [
+     "GOOGLE AVISÓ:",
+     "VIENEN CAMBIOS."
+    ],
+    "texto": "El 24 de noviembre Google anunció una actualización principal de su buscador para diciembre. Puede mover qué páginas aparecen primero.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "DIC",
+      "sub": "2026"
+     }
+    ],
+    "pie": "ANUNCIADO EL 24/11/2026"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ CAMBIA",
+    "titulo": [
+     "APUNTA A PREGUNTAS",
+     "MÁS COMPLEJAS."
+    ],
+    "texto": "Según Google, busca entender y ordenar mejor el contenido relevante, incluso ante preguntas largas. Alcanza a todos los países.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Quién atiende hoy?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "TRES COSAS",
+     "PARA TU WEB."
+    ],
+    "texto": "No hagas cambios a las apuradas. Google recomienda contenido útil, pensado para personas.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Respondé dudas reales",
+       "Datos al día",
+       "Probala en el celular"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿TU WEB ESTÁ",
+     "LISTA?"
+    ],
+    "texto": "Cuando termine, esperá al menos una semana antes de sacar conclusiones. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · SEO",
+    "titulo": [
+     "GOOGLE AVISÓ:",
+     "VIENEN CAMBIOS."
+    ],
+    "texto": "El 24 de noviembre Google anunció una actualización principal de su buscador para diciembre. Puede mover qué páginas aparecen primero.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "DIC",
+      "sub": "2026"
+     }
+    ],
+    "pie": "ANUNCIADO EL 24/11/2026"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "pasos": [
+   "CIERRA",
+   "BUSCA",
+   "SE VA",
+   "CON WEB",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "20:00",
+    "titulo": [
+     "TU CAFETERÍA CIERRA.",
+     "LAS GANAS, NO."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "ficha",
+      "texto": "20:00",
+      "sub": "CERRADO"
+     },
+     {
+      "o": "luna"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "22:10",
+    "titulo": [
+     "ALGUIEN PLANEA",
+     "SU DESAYUNO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "café cerca",
+       "items": [
+        {
+         "a": "Otra cafetería",
+         "b": "Menú online"
+        },
+        {
+         "a": "Otra cafetería",
+         "b": "Fotos y mapa"
+        },
+        {
+         "a": "Tu cafetería",
+         "b": "Sin información",
+         "mal": true
+        }
+       ]
+      }
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "22:11",
+    "titulo": [
+     "NO VE TU MENÚ.",
+     "ELIGE OTRA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "café cerca",
+       "items": [
+        {
+         "a": "Otra cafetería",
+         "b": "Menú online"
+        },
+        {
+         "a": "Otra cafetería",
+         "b": "Fotos y mapa"
+        },
+        {
+         "a": "Tu cafetería",
+         "b": "Sin información",
+         "mal": true
+        }
+       ]
+      }
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "pie": "ASÍ SE PIERDE UNA VISITA"
+   },
+   {
+    "fondo": "lima",
+    "chip": "CON WEB",
+    "titulo": [
+     "VE EL MENÚ",
+     "Y SE ANTOJA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CAFETERÍA",
+       "sub": "Menú · Horarios · Mapa",
+       "pregunta": "¿Café?",
+       "apoyo": "Te esperamos",
+       "boton": "VER MENÚ",
+       "items": [
+        "Abre 8:00",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "titulo": [
+     "TU CAFETERÍA CIERRA.",
+     "TU WEB, NO."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "escenas": [
+   {
+    "dur": 2,
+    "fondo": "violeta",
+    "titulo": [
+     "23:47.",
+     "ESTÁS DURMIENDO."
+    ],
+    "avisos": [],
+    "hora": "23:47",
+    "fecha": "lunes"
+   },
+   {
+    "dur": 4,
+    "fondo": "violeta",
+    "titulo": [
+     "ALGUIEN",
+     "TE NECESITA."
+    ],
+    "avisos": [
+     "¿Atienden mañana?",
+     "Se me partió una muela",
+     "¿Dónde quedan?",
+     "¿Toman mi obra social?",
+     "No aguanto el dolor",
+     "¿Hay turno hoy?"
+    ],
+    "quien": "PACIENTE NUEVO",
+    "hora": "23:47"
+   },
+   {
+    "dur": 2.5,
+    "fondo": "gris",
+    "titulo": [
+     "ESTOS MENSAJES",
+     "NUNCA LLEGARON."
+    ],
+    "avisos": [
+     "¿Atienden mañana?",
+     "Se me partió una muela",
+     "¿Dónde quedan?",
+     "¿Toman mi obra social?",
+     "No aguanto el dolor",
+     "¿Hay turno hoy?"
+    ],
+    "estado": "grises",
+    "quien": "NO ENTREGADO"
+   },
+   {
+    "dur": 2.5,
+    "fondo": "rojo",
+    "titulo": [
+     "NO TENÍAN DÓNDE.",
+     "ELIGIERON A OTRO."
+    ],
+    "avisos": [
+     "¿Atienden mañana?",
+     "Se me partió una muela",
+     "¿Dónde quedan?",
+     "¿Toman mi obra social?",
+     "No aguanto el dolor",
+     "¿Hay turno hoy?"
+    ],
+    "estado": "polvo"
+   },
+   {
+    "dur": 4,
+    "fondo": "lima",
+    "titulo": [
+     "AHORA,",
+     "CON TU WEB."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CONSULTORIO",
+       "sub": "Horarios · Mapa",
+       "pregunta": "¿Te duele?",
+       "apoyo": "Reservá ahora",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Mañana 9:00",
+        "Mañana 11:30"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "titulo": [
+     "¿CUÁNTOS",
+     "PERDISTE ANOCHE?"
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

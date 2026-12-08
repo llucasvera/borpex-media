@@ -22,3 +22,8 @@ Si la noticia no se verifica o el revisor rechaza, esa pieza no se publica.
 ## Buffer
 organizationId 6b1741b816f45c013c299696 · Instagram 6b176dd85ead0a865d50ede1 · TikTok 6b176e0c5ead0a865d50ef91
 Antes de programar, revisar con list_posts que no exista ya una pieza del mismo día y hora.
+
+## Noticias (obligatorio)
+- Cada placa explica con 2 o 3 oraciones qué pasó, qué cambia y qué hacer; no solo titulares.
+- El caption termina con "Fuentes:": nombre, fecha y URL de cada página usada. Priorizar la fuente original.
+- Solo citar páginas abiertas y verificadas. Sin fuente, no se publica.

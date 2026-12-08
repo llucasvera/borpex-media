@@ -3,7 +3,11 @@
     "@fontsource/anton": "^5",
     "@fontsource/archivo": "^5",
     "@fontsource/archivo-narrow": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/dm-serif-display": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5",
+    "@fontsource/rubik-mono-one": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
     "esbuild": "0.28.2",
     "three": "0.187.0"
   }

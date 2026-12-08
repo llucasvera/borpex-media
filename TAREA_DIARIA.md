@@ -16,7 +16,7 @@ Dos noticias por día; si solo una es relevante y verificable, publicar una.
 Rubros rotando: odontólogo (muela), cafetería (taza), abogado (balanza), inmobiliaria (casa), gimnasio (pesa), contador (calculadora), oficios (herramienta), comercio (tienda).
 
 ## Formato de dia.json
-Pieza: {formato: carrusel|historia|reel, pasos: [] (solo carrusel, uno por escena), escenas: []}
+Pieza: {formato: carrusel|historia|reel, estilo (ver ESTANDAR.md), pasos: [] (solo carrusel, uno por escena), escenas: []}
 Escena: {dur (reel), fondo: lima|oscuro|violeta|rojo|gris, chip, titulo: [línea1, línea2] (máx. 20 caracteres), texto (solo noticias), pie, boton, impacto,
  objetos: [protagonista, secundario, secundario]}  — o bien  {avisos: [hasta 6 mensajes], quien, hora, estado: grises|polvo}
 Objetos {o: ...}: muela(animo:'mal') casa taza balanza pesa calculadora herramienta tienda lupa check equis luna

@@ -84,7 +84,8 @@
     ],
     "boton": "ESCRIBINOS “WEB”"
    }
-  ]
+  ],
+  "estilo": "gigante"
  },
  "historia": {
   "formato": "historia",
@@ -109,7 +110,8 @@
     ],
     "pie": "ANUNCIADO EL 24/11/2026"
    }
-  ]
+  ],
+  "estilo": "plano"
  },
  "carrusel": {
   "formato": "carrusel",
@@ -257,7 +259,8 @@
     ],
     "boton": "ESCRIBINOS “WEB”"
    }
-  ]
+  ],
+  "estilo": "chat"
  },
  "reel": {
   "formato": "reel",
@@ -369,6 +372,7 @@
     ],
     "boton": "ESCRIBINOS “WEB”"
    }
-  ]
+  ],
+  "estilo": "collage"
  }
 }

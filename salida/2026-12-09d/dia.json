@@ -1,0 +1,638 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "pasos": [
+   "LA NOTICIA",
+   "CÓMO ES",
+   "OJO",
+   "QUÉ HACER"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "titulo": [
+     "WHATSAPP AVISA:",
+     "¿ES UNA ESTAFA?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "WhatsApp",
+      "sub": "ALERTA NUEVA"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "chip": "WHATSAPP",
+    "texto": "Desde el 8 de diciembre activa alertas para mensajes sospechosos de números sin agendar.",
+    "pie": "08/12/2026"
+   },
+   {
+    "fondo": "violeta",
+    "titulo": [
+     "FRENA EL CHAT",
+     "Y TE PREGUNTA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "NÚMERO NUEVO",
+       "items": [
+        {
+         "a": "Posible estafa",
+         "b": "chat en pausa",
+         "mal": true
+        },
+        {
+         "a": "Bloquear",
+         "b": "y reportar"
+        },
+        {
+         "a": "Confiar",
+         "b": "y seguir"
+        }
+       ]
+      }
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "chip": "CÓMO FUNCIONA",
+    "texto": "El análisis se hace dentro de tu teléfono. Vos decidís: bloquear y reportar, o confiar y seguir."
+   },
+   {
+    "fondo": "rojo",
+    "titulo": [
+     "TODAVÍA NO ESTÁ",
+     "EN ESPAÑOL."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Solo inglés, por ahora",
+      "color": "violeta"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "chip": "OJO",
+    "texto": "Llega de a poco, empezando por países donde se usa mucho el inglés. Otros idiomas, el año que viene."
+   },
+   {
+    "fondo": "oscuro",
+    "titulo": [
+     "MIENTRAS TANTO,",
+     "CUIDÁ TU CUENTA."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "No pases códigos",
+       "Verificá quién es",
+       "2 pasos activado"
+      ]
+     }
+    ],
+    "chip": "BORPEX",
+    "texto": "Tu número es la puerta de tu negocio. Guardá este post y pasáselo a quien atiende los mensajes.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "estilo": "gigante"
+ },
+ "historia": {
+  "formato": "historia",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "titulo": [
+     "WHATSAPP AVISA:",
+     "¿ES UNA ESTAFA?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "WhatsApp",
+      "sub": "ALERTA NUEVA"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "chip": "WHATSAPP",
+    "texto": "Desde el 8 de diciembre activa alertas para mensajes sospechosos de números sin agendar.",
+    "pie": "08/12/2026"
+   },
+   {
+    "fondo": "violeta",
+    "titulo": [
+     "FRENA EL CHAT",
+     "Y TE PREGUNTA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "NÚMERO NUEVO",
+       "items": [
+        {
+         "a": "Posible estafa",
+         "b": "chat en pausa",
+         "mal": true
+        },
+        {
+         "a": "Bloquear",
+         "b": "y reportar"
+        },
+        {
+         "a": "Confiar",
+         "b": "y seguir"
+        }
+       ]
+      }
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "chip": "CÓMO FUNCIONA",
+    "texto": "El análisis se hace dentro de tu teléfono. Vos decidís: bloquear y reportar, o confiar y seguir."
+   },
+   {
+    "fondo": "rojo",
+    "titulo": [
+     "TODAVÍA NO ESTÁ",
+     "EN ESPAÑOL."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Solo inglés, por ahora",
+      "color": "violeta"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "chip": "OJO",
+    "texto": "Llega de a poco, empezando por países donde se usa mucho el inglés. Otros idiomas, el año que viene."
+   },
+   {
+    "fondo": "oscuro",
+    "titulo": [
+     "MIENTRAS TANTO,",
+     "CUIDÁ TU CUENTA."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "No pases códigos",
+       "Verificá quién es",
+       "2 pasos activado"
+      ]
+     }
+    ],
+    "chip": "BORPEX",
+    "texto": "Tu número es la puerta de tu negocio. Guardá este post y pasáselo a quien atiende los mensajes.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "estilo": "gigante"
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "pasos": [
+   "LA NOTICIA",
+   "GRAVEDAD",
+   "QUÉ HACER",
+   "TU NEGOCIO"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "titulo": [
+     "CHROME TAPÓ",
+     "229 FALLAS."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "Chrome",
+      "sub": "DE GOOGLE"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "chip": "GOOGLE CHROME",
+    "texto": "El 1 de diciembre Google publicó una actualización de Chrome que corrige 229 fallas de seguridad.",
+    "pie": "01/12/2026"
+   },
+   {
+    "fondo": "rojo",
+    "titulo": [
+     "21 SON",
+     "CRÍTICAS."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "21",
+      "sub": "CRÍTICAS"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "chip": "LA GRAVEDAD",
+    "texto": "Es la categoría más alta. Las notas consultadas no informan que alguna se esté usando en ataques."
+   },
+   {
+    "fondo": "violeta",
+    "titulo": [
+     "ACTUALIZALO",
+     "EN UN MINUTO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Menú de tres puntos",
+       "Ayuda > Información",
+       "Reiniciar Chrome"
+      ]
+     }
+    ],
+    "chip": "EN LA PC",
+    "texto": "En el celular, actualizá Chrome desde la tienda de aplicaciones."
+   },
+   {
+    "fondo": "oscuro",
+    "titulo": [
+     "¿Y LA COMPU",
+     "DEL MOSTRADOR?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "chip": "BORPEX",
+    "texto": "La que usás para cobrar o responder pedidos también cuenta. Guardá este post.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "estilo": "revista"
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "pasos": [
+   "PREGUNTA",
+   "MENSAJES",
+   "A MANO",
+   "TIENDA",
+   "BORPEX"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "titulo": [
+     "“¿TENÉS EN",
+     "TALLE M?”"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Hay stock?",
+      "color": "violeta"
+     }
+    ],
+    "chip": "COMERCIOS",
+    "pie": "Y TODAVÍA NO ABRISTE"
+   },
+   {
+    "fondo": "gris",
+    "titulo": [
+     "CONTESTÁS UNO",
+     "Y LLEGAN MÁS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "MENSAJES",
+       "items": [
+        {
+         "a": "¿Precio?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Colores?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Envían?",
+         "b": "sin responder",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "chip": "TODO EL DÍA"
+   },
+   {
+    "fondo": "rojo",
+    "titulo": [
+     "ANOTÁS PEDIDOS",
+     "A MANO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Copiar dirección",
+       "Revisar stock",
+       "Confirmar pago"
+      ]
+     }
+    ],
+    "chip": "EL PROBLEMA",
+    "pie": "UN ERROR Y PERDÉS LA VENTA"
+   },
+   {
+    "fondo": "lima",
+    "titulo": [
+     "TU TIENDA TOMA",
+     "EL PEDIDO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU TIENDA",
+       "sub": "Catálogo · Envíos",
+       "pregunta": "Remera negra",
+       "apoyo": "Talle M",
+       "boton": "COMPRAR",
+       "items": [
+        "Precio",
+        "Stock"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "chip": "CON E-COMMERCE"
+   },
+   {
+    "fondo": "violeta",
+    "titulo": [
+     "VOS ARMÁS",
+     "EL PAQUETE."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "chip": "BORPEX",
+    "boton": "ESCRIBINOS “WEB”",
+    "pie": "TIENDAS ONLINE A MEDIDA"
+   }
+  ],
+  "estilo": "chat"
+ },
+ "reel": {
+  "formato": "reel",
+  "escenas": [
+   {
+    "dur": 2.5,
+    "fondo": "rojo",
+    "titulo": [
+     "SE ROMPIÓ",
+     "UN CAÑO."
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3.5,
+    "fondo": "violeta",
+    "titulo": [
+     "BUSCAN PLOMERO",
+     "AHORA MISMO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "plomero cerca",
+       "items": [
+        {
+         "a": "Otro plomero",
+         "b": "Fotos y zona"
+        },
+        {
+         "a": "Otro plomero",
+         "b": "WhatsApp directo"
+        },
+        {
+         "a": "Vos",
+         "b": "Sin información",
+         "mal": true
+        }
+       ]
+      }
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "titulo": [
+     "NO VEN TUS",
+     "TRABAJOS."
+    ],
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "herramienta"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 4,
+    "fondo": "lima",
+    "titulo": [
+     "CON TU WEB,",
+     "TE ESCRIBEN."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Trabajos hechos",
+       "Zona que cubrís",
+       "Botón de WhatsApp"
+      ]
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "titulo": [
+     "TU OFICIO,",
+     "A LA VISTA."
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "estilo": "poster"
+ },
+ "reel2": {
+  "formato": "reel",
+  "escenas": [
+   {
+    "dur": 2.5,
+    "fondo": "rojo",
+    "titulo": [
+     "¿VAS A PAGAR",
+     "UNA WEB?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "?",
+      "sub": "ANTES DE PAGAR"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3.5,
+    "fondo": "violeta",
+    "titulo": [
+     "¿EL DOMINIO",
+     "QUEDA A TU NOMBRE?"
+    ],
+    "objetos": [
+     {
+      "o": "cartel",
+      "texto": "tunegocio.com",
+      "sub": "¿DE QUIÉN ES?"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "titulo": [
+     "¿QUIÉN LA",
+     "ACTUALIZA?"
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Y si cambia algo?",
+      "color": "violeta"
+     },
+     {
+      "o": "herramienta"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 4,
+    "fondo": "lima",
+    "titulo": [
+     "¿EL PRESUPUESTO",
+     "ESTÁ POR ESCRITO?"
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué incluye",
+       "Qué no incluye",
+       "Quién mantiene"
+      ]
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "titulo": [
+     "PREGUNTÁ",
+     "ANTES DE PAGAR."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "estilo": "plano"
+ }
+}

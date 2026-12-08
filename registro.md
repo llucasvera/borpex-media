@@ -25,3 +25,11 @@
 - Sin piezas nuevas: list_posts muestra todos los formatos de hoy ya publicados (12:11-12:59); no hay nada programado.
 - TikTok reel odontólogo (6b1787028f7a00e624f3509f) seguía en "sending" a las 13:00.
 - 09/12 sin nada cargado en Buffer: lo marcado como "09/12" salió el 08.
+
+## 09/12 · corrida del 08/12 13:16 (salida/2026-12-09c) · PROGRAMADO
+- Noticia + historia (09:00, 09:05-09:20): WhatsApp Scam Alert, "WhatsApp avisa: ¿es una estafa?" · infobae.com/tecno/2026/12/08/como-activar-la-nueva-alerta-de-whatsapp-que-avisa-si-un-mensaje-podria-ser-una-estafa
+- Noticia2 (18:00): Chrome 229 fallas · malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update
+- Reel (13:00 IG/TikTok): oficios/plomero, "Se rompió un caño" · búsqueda en celu → lupa → lista
+- Carrusel (19:30 IG/TikTok): comercio, "¿Tenés en talle M?" · e-commerce, ahorro de tiempo
+- Reel2 (21:30 IG/TikTok): objeciones, "¿Vas a pagar una web?" · preguntas
+- Buffer upload_asset falló por permisos del conector; se programó con URL raw (funcionó).

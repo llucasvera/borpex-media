@@ -33,3 +33,5 @@
 - Carrusel (19:30 IG/TikTok): comercio, "¿Tenés en talle M?" · e-commerce, ahorro de tiempo
 - Reel2 (21:30 IG/TikTok): objeciones, "¿Vas a pagar una web?" · preguntas
 - Buffer upload_asset falló por permisos del conector; se programó con URL raw (funcionó).
+
+- 09/12 reemplazado en Buffer por salida/2026-12-09d. Estilos: noticia/historia gigante, noticia2 revista, carrusel chat, reel poster, reel2 plano.

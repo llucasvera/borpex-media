@@ -25,3 +25,14 @@ Objetos {o: ...}: muela(animo:'mal') casa taza balanza pesa calculadora herramie
 ## Buffer
 organizationId 6b1741b816f45c013c299696 · Instagram 6b176dd85ead0a865d50ede1 · TikTok 6b176e0c5ead0a865d50ef91
 Antes de crear, revisar con list_posts que no exista ya la pieza del día.
+
+## Autonomía (nadie va a intervenir)
+- Empezar con git pull en main: las reglas del repositorio son la versión vigente.
+- Antes de generar: list_posts (scheduled, sending, sent) de hoy. Programar solo los horarios que falten; si no falta ninguno, no crear nada.
+- Antes de renderizar: python motion/validar.py salida/FECHA/dia.json y corregir hasta que diga ok.
+- Antes de programar: cada URL raw debe responder 200.
+- No preguntar nada. Si una pieza falla dos veces, omitirla y seguir con las demás.
+- Sin noticia verificable: reemplazar ese horario por un carrusel de consejo (sin datos inventados).
+- Si Buffer rechaza por cola llena o error, reintentar una vez y registrar lo que quedó afuera.
+- No editar ni borrar publicaciones existentes.
+- Al final: push de registro.md y un resumen corto: programadas, omitidas y motivo.

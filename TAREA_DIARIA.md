@@ -37,3 +37,9 @@ Antes de crear, revisar con list_posts que no exista ya la pieza del día.
 - No editar ni borrar publicaciones existentes.
 - Al final: push de registro.md y un resumen corto: programadas, omitidas y motivo.
 - Si el dueño borró publicaciones de Buffer, lo que no figure en list_posts se considera pendiente, aunque registro.md diga que estaba cargado.
+
+## FECHA OBJETIVO (manda sobre cualquier "del día" u "hoy" de la tarea)
+- Si la corrida empieza antes de las 12:00 de Córdoba: fecha objetivo = hoy. Si empieza a las 12:00 o después: fecha objetivo = mañana.
+- list_posts, carpeta salida/FECHA/ y horarios se refieren a la fecha objetivo.
+- Lo pendiente lo decide Buffer: si en list_posts no está programado para la fecha objetivo, se genera, aunque registro.md diga "no volver a generar".
+- Que hoy ya esté publicado NO es motivo para terminar sin crear.

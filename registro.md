@@ -14,11 +14,11 @@
 
 - 08/12: noticias Nvidia (acuerdo con China) y Google (spam update). Woolworths descartada.
 
-## 09/12 (cargado por adelantado el 08/12: no volver a generar)
+## 09/12 (cargado por adelantado el 08/12)
 - Noticias: Mercado Libre bloquea agentes de IA; Instagram e IA sin etiqueta.
 - Reel: abogado, carta documento. Reel2: Instagram no es tu web. Carrusel: inmobiliaria, búsqueda nocturna.
 
-## 09/12 definitivo (salida/2026-12-09b, no volver a generar)
+## 09/12 definitivo (salida/2026-12-09b)
 - Lo anterior del 09 salió el 08. Nuevo: WhatsApp mensajes programados; reel contador; reel gimnasio (TikTok).
 
 ## 08/12 · corrida de las 13:00

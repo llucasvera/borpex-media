@@ -17,3 +17,7 @@
 ## 09/12 (cargado por adelantado el 08/12: no volver a generar)
 - Noticias: Mercado Libre bloquea agentes de IA; Instagram e IA sin etiqueta.
 - Reel: abogado, carta documento. Reel2: Instagram no es tu web. Carrusel: inmobiliaria, búsqueda nocturna.
+
+## 09/12 definitivo (salida/2026-12-09b, no volver a generar)
+- Lo anterior del 09 salió el 08. Nuevo: WhatsApp mensajes programados; reel contador; reel gimnasio (TikTok).
+- 09/12 a las 07:37: no crear nada, ya está todo programado. Solo verificar.

@@ -36,3 +36,7 @@ Antes de idear, leer registro.md. No repetir en 14 días: idea, gancho, rubro co
 - Orden: qué pasó → contexto → qué significa para vos → acción guardable y llamado.
 - Solo empresas o apps conocidas en Argentina (Google, WhatsApp, Instagram, Mercado Libre, Nvidia, Apple, etc.).
 - El nombre de la empresa va grande en la portada (chip y ficha 3D). No dibujar ni copiar logotipos.
+
+## Portadas y audio
+- La primera escena de toda pieza usa la portada Borpex (fondo lima, texto negro); la aplica motor.js. No cambiarlo.
+- Los reels llevan base rítmica propia además de los efectos (audio.py).

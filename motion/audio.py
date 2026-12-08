@@ -39,6 +39,14 @@ def crear(escenas,path):
             q=t(d);add(mus,ini,.1*(np.sin(2*np.pi*55*q)+np.sin(2*np.pi*58.3*q))*np.sin(np.pi*q/d))
         q=t(.9);add(fx,ini+d-.9,.1*np.diff(ruido(.9),prepend=0)*q**3)
         ini+=d
+    k4=t(.35);bombo=np.sin(2*np.pi*(48*k4+110*(1-np.exp(-k4*28))/28))*np.exp(-k4*11)
+    palma=np.diff(ruido(.2),prepend=0)*np.exp(-t(.2)*28);platillo=np.diff(ruido(.05),prepend=0)*np.exp(-t(.05)*90)
+    for k in range(int(D/.25)):
+        at=k*.25
+        if k%2==0:add(mus,at,.45*bombo)
+        if k%4==2:add(mus,at,.22*palma)
+        add(mus,at+.125,.09*platillo)
+        if k%8 in (0,3,6):add(mus,at,.2*np.tanh(2*np.sin(2*np.pi*[55,55,65,49][(k//8)%4]*k4))*np.exp(-k4*6))
     rev=fx.copy()
     for dl,k in [(.031,.6),(.047,.5),(.071,.4),(.113,.3),(.167,.2)]:
         m=int(dl*sr);rev[m:]+=fx[:-m]*k*.35

@@ -1,34 +1,25 @@
-# Rutina diaria: 08:00 America/Argentina/Cordoba
+# Rutina diaria (America/Argentina/Cordoba)
+
+## MODO ACTUAL: REVISIÓN
+Hasta que el dueño apruebe, crear TODO en Buffer con saveToDraft=true (nada se publica), aunque el texto de la tarea programada diga "sin borradores". Incluir en cada borrador la hora sugerida en el resumen final.
+
 1. bash setup.sh. Leer registro.md.
 2. noticias → redactor → disenador → revisor.
-3. commit y push de salida/FECHA/ a este repo. Usar URL https://raw.githubusercontent.com/llucasvera/borpex-media/main/...
-4. Programar en Buffer (canales de Borpex, schedulingType automatic, customScheduled):
-   - 09:00 noticia (post) e historia de la noticia
-   - 13:00 reel (IG reel y TikTok)
-   - 19:30 carrusel (IG y TikTok)
-5. Anotar en registro.md (fecha, noticia y URL, profesión, temas, estado) y avisar fallos.
+3. Escribir salida/FECHA/dia.json (claves: noticia, historia, reel, carrusel) y salida/FECHA/captions.md; renderizar.
+4. commit y push; URL https://raw.githubusercontent.com/llucasvera/borpex-media/main/salida/FECHA/...
+5. Buffer: 09:00 noticia (carrusel) e historia · 13:00 reel (IG reel y TikTok) · 19:30 carrusel por rubro.
+6. Anotar en registro.md (idea, gancho, rubro, composición, noticia y URL, estado) y resumir fallos.
 
-Si la noticia no se verifica o el revisor rechaza, esa pieza no se publica.
+Si no hay una noticia relevante y verificable, no publicar noticia ese día.
+Rubros rotando: odontólogo (muela), cafetería (taza), abogado (balanza), inmobiliaria (casa), gimnasio (pesa), contador (calculadora), oficios (herramienta), comercio (tienda).
 
-## Rotación (para no repetir)
-- Identidad primero: "liquido" y "lima" (negro + lima Borpex) son los temas principales, al menos 3 de cada 4 piezas. "violeta", "editorial" y "senal" son acentos: máximo 1 pieza por día y no todos los días.
-- Constantes en todos los temas: logo BPX., Anton, etiquetas en JetBrains Mono y cinta inferior.
-- La variedad viene sobre todo de las composiciones, no del color.
-- Composiciones: portada, lista, barras, bloques, cifra, cierre. No repetir la misma secuencia dos días seguidos.
-- Profesiones: odontólogo, abogado, contador, inmobiliaria, cafetería, gimnasio, psicólogo, oficios.
-- "cifra" y datos numéricos: solo con fuente verificada. "barras" es decorativo: no presentarlo como medición.
-- Cada lunes: revisar métricas, ajustar horarios y proponer un tema o composición nueva en engine.js.
+## Formato de dia.json
+Pieza: {formato: carrusel|historia|reel, pasos: [] (solo carrusel, uno por escena), escenas: []}
+Escena: {dur (reel), fondo: lima|oscuro|violeta|rojo|gris, chip, titulo: [línea1, línea2] (máx. 20 caracteres), texto (solo noticias), pie, boton, impacto,
+ objetos: [protagonista, secundario, secundario]}  — o bien  {avisos: [hasta 6 mensajes], quien, hora, estado: grises|polvo}
+Objetos {o: ...}: muela(animo:'mal') casa taza balanza pesa calculadora herramienta tienda lupa check equis luna
+ cartel(texto,sub) ficha(texto,sub) burbuja(texto,color) lista(items×3) celu(pantalla:{tipo: lista|web|bloqueo, ...}) — ver ejemplos/dia.json
 
 ## Buffer
 organizationId 6b1741b816f45c013c299696 · Instagram 6b176dd85ead0a865d50ede1 · TikTok 6b176e0c5ead0a865d50ef91
-Antes de programar, revisar con list_posts que no exista ya una pieza del mismo día y hora.
-
-## Noticias (obligatorio)
-- Cada placa explica con 2 o 3 oraciones qué pasó, qué cambia y qué hacer; no solo titulares.
-- El caption termina con "Fuentes:": nombre, fecha y URL de cada página usada. Priorizar la fuente original.
-- Solo citar páginas abiertas y verificadas. Sin fuente, no se publica.
-
-## Guion y caption (obligatorio)
-- Antes de animar un reel, escribir guiones/NN-nombre.md: idea, para quién, qué debe sentir y hacer, técnicas y escenas con tiempos. Modelo: guiones/01-notificaciones.md.
-- Cada publicación y cada video (Instagram y TikTok) lleva su propio caption: gancho en la primera línea, desarrollo, un llamado y hasta 5 hashtags.
-- No inventar cifras ni urgencias falsas.
+Antes de crear, revisar con list_posts que no exista ya la pieza del día.

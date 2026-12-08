@@ -1,8 +1,10 @@
 {
   "dependencies": {
-    "@fontsource/anton": "*",
-    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/anton": "^5",
+    "@fontsource/archivo": "^5",
     "@fontsource/archivo-narrow": "^5.3.1",
-    "@fontsource/jetbrains-mono": "^5.3.1"
+    "@fontsource/jetbrains-mono": "^5",
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
   }
 }

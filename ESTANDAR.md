@@ -1,24 +1,24 @@
-# Estándar de calidad Borpex (mínimo: igual a las piezas aprobadas del 08/12/2026, o mejor)
-Referencias: motion/3d/ (escena.js, reel.js, audio.py) y guiones/01-notificaciones.md.
+# Estándar de calidad Borpex (mínimo: ejemplos/dia.json renderizado, o mejor)
 
-## Concepto (antes de diseñar)
-Una idea en una frase. Estructura: situación → tensión → consecuencia → solución → remate. Guion escrito. No repetir idea ni gancho de registro.md.
+## Concepto, antes de diseñar
+Una idea en una frase. Situación → tensión → consecuencia → solución → remate. Guion en guiones/. No repetir idea, gancho ni composición de registro.md.
 
 ## Diseño
-3D con volumen y luz (no dibujo plano ni cajas con texto). Negro + lima; rojo solo para el problema, violeta como acento. Anton / Archivo / JetBrains Mono. Logo BPX.
-Cada escena o placa tiene un objeto protagonista. Nada tapa texto ni la línea de tiempo.
+3D con volumen y luz. Negro + lima; rojo solo para el problema; violeta como acento. Logo BPX.
+Cada escena tiene un objeto protagonista acorde al rubro. Nada se tapa ni se corta.
 
-## Video
-Gancho visual y sonoro en el primer segundo. Cambio o estímulo cada 2 s como máximo. Se entiende sin sonido.
-Voz en español con Kokoro (variable VOZ, por defecto em_alex) con frases cortas, efectos sincronizados y música que baja cuando habla.
+## Reel / TikTok
+SIN VOZ (decisión del dueño). Efectos notables y música (los genera audio.py).
+Se entiende sin sonido. Gancho en el primer segundo, estímulo cada 2 s. 15 a 20 s.
 
 ## Carrusel
-Una sola historia: cada placa continúa la anterior, con línea de progreso. Noticias: 2 o 3 oraciones por placa.
+Una sola historia con línea de progreso; cada placa continúa la anterior. Noticias: 2 o 3 oraciones por placa.
 
 ## Caption
-Uno por pieza: gancho, desarrollo, un llamado, hasta 5 hashtags. Noticias: "Fuentes:" con URL.
+Uno por publicación (también por red): gancho, desarrollo, un llamado, hasta 5 hashtags. Noticias: "Fuentes:" con nombre, fecha y URL.
 
-## Control antes de publicar (todo debe ser sí)
-¿Se entiende en 3 s? ¿Interpela al público elegido? ¿Datos verificados? ¿Sin cortes ni solapes (mirar cada placa y cuadros del video)? ¿Tiene caption?
-Si algo falla, no se publica. No publicar con los motores anteriores (motion/engine.js, historia.js).
+## Control antes de publicar
+¿Se entiende en 3 s? ¿Interpela? ¿Datos verificados? ¿Revisaste cada placa y cuadros del video? ¿Tiene caption? Si algo falla, no se publica.
 
+## Mejorar
+Se puede sumar objetos o escenas a motion/motor.js si el rubro lo pide, con igual o mejor acabado, probando antes con render.

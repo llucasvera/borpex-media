@@ -1,5 +1,5 @@
 # Plan de contenido
-Diario: noticia (post + historia) 09:00 · reel 13:00 · carrusel por profesión 19:30. Ver TAREA_DIARIA.md.
+Ver ESTANDAR.md y TAREA_DIARIA.md.
 
 
 ## Ganchos

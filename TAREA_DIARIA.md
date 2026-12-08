@@ -27,3 +27,8 @@ Antes de programar, revisar con list_posts que no exista ya una pieza del mismo 
 - Cada placa explica con 2 o 3 oraciones qué pasó, qué cambia y qué hacer; no solo titulares.
 - El caption termina con "Fuentes:": nombre, fecha y URL de cada página usada. Priorizar la fuente original.
 - Solo citar páginas abiertas y verificadas. Sin fuente, no se publica.
+
+## Guion y caption (obligatorio)
+- Antes de animar un reel, escribir guiones/NN-nombre.md: idea, para quién, qué debe sentir y hacer, técnicas y escenas con tiempos. Modelo: guiones/01-notificaciones.md.
+- Cada publicación y cada video (Instagram y TikTok) lleva su propio caption: gancho en la primera línea, desarrollo, un llamado y hasta 5 hashtags.
+- No inventar cifras ni urgencias falsas.

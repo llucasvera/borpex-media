@@ -86,7 +86,7 @@ function dibujar(E,e,i,t,fija){animar(E,e,t,fija);
  /* encuadre: los objetos ocupan el espacio libre bajo el texto */
  const m=document.createElement('canvas').getContext('2d');m.font='500 37px Ar';const lineas=e.texto?Math.min(5,wrap(m,e.texto,930).length):0;
  const arriba=(CH>1400?(e.chip?545:500):(e.chip?465:395))+(lineas?lineas*52+60:0),abajo=CH-(RE?(e.boton?520:330):G.formato==='historia'?(e.boton?430:260):(e.boton?290:e.pie?210:130));
- const d=RE?19:15.5,upp=2*d*Math.tan(Math.PI/12)/CH,alto=(abajo-arriba)*upp,esc=Math.min(RE?1.15:1,alto/(E.av?6.6:5.2));
+ const d=RE?19:15.5,upp=2*d*Math.tan(Math.PI/12)/CH,alto=(abajo-arriba)*upp,esc=Math.min(1,alto/(E.av?6.6:5.2));
  E.W3.scale.setScalar(esc);E.W3.position.y=(CH/2-(arriba+abajo)/2)*upp;
  let sh=0;if(!fija&&t<.3&&(e.impacto||e.estado))sh=1-t/.3;cam.position.set(Math.sin(t*83)*sh*.22,Math.cos(t*97)*sh*.18,d-sh*.9);gl.render(E.S,cam);
  const bg=FONDOS[e.fondo]||FONDOS.oscuro,gr=g.createRadialGradient(540,CH*.62,60,540,CH*.62,CH*.68);gr.addColorStop(0,bg[0]);gr.addColorStop(1,bg[1]);g.fillStyle=gr;g.fillRect(0,0,CW,CH);const P=i===0;if(P){g.fillStyle=L;g.fillRect(0,0,CW,CH);const y0=lineas?arriba-10:arriba+45,h0=abajo-y0+10,gp=g.createRadialGradient(540,y0+h0/2,40,540,y0+h0/2,h0*.8);gp.addColorStop(0,'#2b3310');gp.addColorStop(1,K);rr(g,40,y0,1000,h0,56,gp)}g.drawImage(gl.domElement,0,0,CW,CH);

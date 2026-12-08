@@ -4,3 +4,6 @@
 - Reel: "mensajes que nunca llegaron" · odontólogo · notificaciones
 - Carrusel: "tu cafetería cierra, tu web no" · cafetería · línea de tiempo
 - Noticia e historia: Google core update de diciembre
+
+## 08/12 · corrida programada
+- Sin piezas nuevas: el lote 1 ya está en Buffer como borrador (noticia e historia IG, reel IG y TikTok, carrusel IG y TikTok). 11 URL raw en 200.

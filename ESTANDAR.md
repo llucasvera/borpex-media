@@ -34,3 +34,5 @@ Antes de idear, leer registro.md. No repetir en 14 días: idea, gancho, rubro co
 - Elegir un hecho con tensión (caída, ataque, cambio que afecta plata o clientes) y de marca reconocible; evitar anuncios técnicos sin consecuencia visible.
 - Portada: titular de impacto en fondo de contraste, sin jerga y sin exagerar el hecho.
 - Orden: qué pasó → contexto → qué significa para vos → acción guardable y llamado.
+- Solo empresas o apps conocidas en Argentina (Google, WhatsApp, Instagram, Mercado Libre, Nvidia, Apple, etc.).
+- El nombre de la empresa va grande en la portada (chip y ficha 3D). No dibujar ni copiar logotipos.

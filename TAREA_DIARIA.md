@@ -6,13 +6,13 @@ Una pieza que no cumple, o con un dato sin verificar, no se programa: se corrige
 
 1. bash setup.sh. Leer registro.md.
 2. noticias → redactor → disenador → revisor.
-3. Escribir salida/FECHA/dia.json (claves: noticia, historia, historia2, reel, reel2, carrusel) y salida/FECHA/captions.md; renderizar.
+3. Escribir salida/FECHA/dia.json (claves: noticia, noticia2, historia, historia2, reel, reel2, carrusel) y salida/FECHA/captions.md; renderizar.
 4. commit y push; URL https://raw.githubusercontent.com/llucasvera/borpex-media/main/salida/FECHA/...
-5. Buffer: 09:00 noticia (carrusel) e historia · 13:00 reel (IG y TikTok) · 17:00 historia2 · 19:30 carrusel por rubro (IG y TikTok) · 21:30 reel2 (IG y TikTok).
+5. Buffer: 09:00 noticia (carrusel) e historia · 13:00 reel (IG y TikTok) · 17:00 historia2 · 19:30 carrusel por rubro (IG y TikTok) · 21:30 reel2 (IG y TikTok) · 18:00 noticia2 (carrusel IG, otra empresa y otro tema).
    reel2 usa otro formato y otro tema que reel (tip, mito o error común de quien quiere contratar una web). historia2 invita a escribir. Máximo 10 programadas por canal; si la calidad no alcanza, publicar menos.
 6. Anotar en registro.md (idea, gancho, rubro, composición, noticia y URL, estado) y resumir fallos.
 
-Si no hay una noticia relevante y verificable, no publicar noticia ese día.
+Dos noticias por día; si solo una es relevante y verificable, publicar una.
 Rubros rotando: odontólogo (muela), cafetería (taza), abogado (balanza), inmobiliaria (casa), gimnasio (pesa), contador (calculadora), oficios (herramienta), comercio (tienda).
 
 ## Formato de dia.json

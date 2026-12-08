@@ -11,3 +11,5 @@
 - 08/12: el dueño pasa a publicación automática; lote 1 programado.
 
 - 08/12: noticia Woolworths (ciberataque), fuente ABC News.
+
+- 08/12: noticias Nvidia (acuerdo con China) y Google (spam update). Woolworths descartada.

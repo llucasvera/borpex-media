@@ -13,3 +13,7 @@
 - 08/12: noticia Woolworths (ciberataque), fuente ABC News.
 
 - 08/12: noticias Nvidia (acuerdo con China) y Google (spam update). Woolworths descartada.
+
+## 09/12 (cargado por adelantado el 08/12: no volver a generar)
+- Noticias: Mercado Libre bloquea agentes de IA; Instagram e IA sin etiqueta.
+- Reel: abogado, carta documento. Reel2: Instagram no es tu web. Carrusel: inmobiliaria, búsqueda nocturna.

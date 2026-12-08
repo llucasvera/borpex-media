@@ -47,9 +47,13 @@ window.DUR=18;window.draw=T_=>{const t=T_;
  if(t>=8.3&&t<11){bg=['#4a1512','#090303'];pg.visible=true;const d=t-8.3;for(let i=0;i<N;i++){const k=i%6,[x,y,z]=POS[k],dx=(rnd(i)-.5)*4,dy=(rnd(i+7)-.5)*1;o.position.set(x+dx+(rnd(i+3)-.5)*d*1.6,y+dy+d*(.8*rnd(i+5))-d*d*(.6+rnd(i+9)),z+(rnd(i+11)-.3)*d);o.rotation.set(d*rnd(i)*5,d*rnd(i+1)*5,0);o.scale.setScalar(Math.max(0,1-d/3));o.updateMatrix();pg.setMatrixAt(i,o.matrix)}pg.instanceMatrix.needsUpdate=true}
  if(t>=11&&t<15){bg=['#3d5210','#070a03'];lock.visible=true;lock.position.set(0,-1.25,-1);lock.scale.setScalar(1.02);lock.rotation.set(-.05,-.2+.1*(t-11),0);if(t>12){const p=back((t-12)/.5);ok.visible=true;ok.position.set(0,-.7,1.8);ok.scale.setScalar(p*1.05);ok.rotation.set(0,-.1,.03)}if(t>12.6){const p=back((t-12.6)/.5);chk.visible=true;chk.position.set(1.45,-2.35,2);chk.scale.setScalar(p*.8);chk.rotation.set(0,-.3,.12)}}
  if(t>=15){bg=['#33430c',K];mu.visible=true;const p=back((t-15)/.6);mu.position.set(0,-.7,0);mu.scale.setScalar(.95*p);mu.rotation.set(0,Math.sin((t-15)*2)*.3,.03)}
+ let sh=0;[2,2.9,3.6,4.2,4.7,5.1,6,8.3,12,15].forEach((e,k)=>{const d=t-e;if(d>=0&&d<.25)sh=Math.max(sh,(1-d/.25)*(k===6||k===7?1:.4))});
+ cam.position.set(Math.sin(t*83)*sh*.22,Math.cos(t*97)*sh*.18,19-sh*.9);
  gl.render(S,cam);
  const gr=g.createRadialGradient(540,1100,60,540,1100,1250);gr.addColorStop(0,bg[0]);gr.addColorStop(1,bg[1]);g.fillStyle=gr;g.fillRect(0,0,RW,RH);g.drawImage(gl.domElement,0,0,RW,RH);
  if(t<2)titulo('23:47.','ESTÁS DURMIENDO.',t+.45);else if(t<6)titulo('ALGUIEN','TE NECESITA.',t-2);else if(t<8.3)titulo('ESTOS MENSAJES','NUNCA TE LLEGARON.',t-6,R);else if(t<11)titulo('NO TENÍAN DÓNDE.','ELIGIERON A OTRO.',t-8.3,R);else if(t<15)titulo('AHORA,','CON TU WEB.',t-11);else{titulo('¿CUÁNTAS TE','PERDISTE ANOCHE?',t-15);const p=back((t-15.8)/.4);if(p>0){g.save();g.translate(540,1500);g.scale(p,p);rr(g,-360,-70,720,140,70,L);t2(g,'ESCRIBINOS “WEB”',0,22,62,K);g.restore()}}
+ [2,6,8.3,12,15].forEach(e=>{const d=t-e;if(d>=0&&d<.5){g.strokeStyle=e===6||e===8.3?R:L;g.globalAlpha=1-d/.5;g.lineWidth=22*(1-d/.5);g.beginPath();g.arc(540,1100,150+d*1500,0,7);g.stroke();g.globalAlpha=1}});
+ if(t>5.95&&t<6.35||t>10.8&&t<11.15){for(let k=0;k<14;k++){const y=(Math.abs(Math.sin(k*77+t*40))*RH)|0;g.drawImage(c,0,y,RW,30,Math.sin(k*13+t*90)*70,y,RW,30)}}
  t2(g,'BPX.',60,140,62,I,'An','left');g.fillStyle=L;g.fillRect(0,0,RW*t/18,12);
  const f=Math.min(Math.abs(t-6),Math.abs(t-11));if(f<.12){g.fillStyle=`rgba(241,242,234,${.8*(1-f/.12)})`;g.fillRect(0,0,RW,RH)}
  return c.toDataURL('image/jpeg',.92)};

@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@fontsource/anton": "^5.3.1",
+    "@fontsource/anton": "*",
     "@fontsource/archivo": "^5.3.1",
     "@fontsource/archivo-narrow": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.3.1"

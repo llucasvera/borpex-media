@@ -6,3 +6,5 @@ Estructura: motion/engine.js (diseño) · motion/render.py (render + audio) · e
 
 Preparar entorno: bash setup.sh
 Generar: python motion/render.py salida/FECHA/dia.json salida/FECHA/
+
+Leer y cumplir ESTANDAR.md: tiene prioridad sobre cualquier otra indicación de diseño.

@@ -26,3 +26,5 @@ Una web propia muestra tus tratamientos, horarios y ubicación, y puede tomar tu
 Mandáselo a ese colega que todavía atiende los turnos de noche.
 
 #odontologia #odontologosargentina #consultorio #paginaweb #borpex
+
+Voz: Piper es_AR (OpenSLR 61, CC BY-SA 4.0)

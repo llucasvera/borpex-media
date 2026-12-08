@@ -1,34 +1,24 @@
 """Voz (Piper es_AR) + efectos + música. python motion/3d/audio.py salida.wav  (modelo en /tmp/voz/x/*)"""
 import sys,glob,wave,numpy as np
-from piper import PiperVoice,SynthesisConfig
-M=glob.glob('/tmp/voz/x/*')[0];sr=44100;D=18;rng=np.random.default_rng(2)
-tts=PiperVoice.load(glob.glob(M+'/*.onnx')[0],config_path=glob.glob(M+'/*.onnx.json')[0])
+import os
+from kokoro_onnx import Kokoro
+sr=44100;D=18;rng=np.random.default_rng(2)
+tts=Kokoro('/tmp/kk/kokoro-v1.0.onnx','/tmp/kk/voices-v1.0.bin');VOZ=os.environ.get('VOZ','em_alex')
 voz=np.zeros(D*sr);fx=np.zeros(D*sr);mus=np.zeros(D*sr)
 def add(b,at,s):
     i=int(at*sr);n=min(len(s),len(b)-i)
     if n>0:b[i:i+n]+=s[:n]
 def t(d):return np.arange(int(d*sr))/sr
-# frase = trozos (texto, velocidad, semitonos, ganancia, pausa): la actuación se dirige trozo a trozo
-LINEAS=[(.1,[('Once y cuarenta y siete.',1.05,-1,.8,.12),('¡Vos dormís!',1.1,.5,.85,0)]),
- (2.2,[('Y alguien...',.85,0,.85,.22),('¡con muchísimo dolor!',1.08,1.8,1,.12),('¡te necesita!',1.0,2.2,1,0)]),
- (6.15,[('Pero esos mensajes...',1.1,-1.5,.8,.1),('¡nunca te llegaron!',1.02,.5,1,0)]),
- (8.45,[('No tenían dónde escribirte.',1.18,-1.5,.82,.08),('¡Y eligieron a otro!',1.08,.3,1,0)]),
- (11.25,[('¡Ahora imaginalo...',1.0,2,.95,.18),('con tu propia web!',.95,1.6,1,0)]),
- (15.1,[('¿Cuántos perdiste anoche?',1.1,1,.95,.15),('¡Escribinos! ¡Web!',1.0,2.2,1,0)])]
-for n,(ini,trozos) in enumerate(LINEAS):
-    partes=[]
-    for txt,vel,st,gan,pausa in trozos:
-        r=2**(st/12)  # al remuestrear sube el tono y acorta; se compensa en length_scale
-        ch=list(tts.synthesize(txt,SynthesisConfig(length_scale=r/vel,noise_scale=.85,noise_w_scale=1.0)))
-        rate=ch[0].sample_rate;x=np.concatenate([c.audio_float_array for c in ch]);nz=np.where(np.abs(x)>.01)[0];x=x[nz[0]:nz[-1]+1]
-        x=np.interp(np.arange(0,len(x),rate*r/sr),np.arange(len(x)),x);x*=gan/np.abs(x).max();partes+=[x,np.zeros(int(pausa*sr))]
-    x=np.concatenate(partes)
-    fin=(LINEAS[n+1][0] if n+1<len(LINEAS) else D)-.08
-    if len(x)/sr>fin-ini:  # acelera apenas si se pisa con la siguiente
-        x=np.interp(np.arange(0,len(x),len(x)/sr/(fin-ini)),np.arange(len(x)),x)
-    x=x+.35*np.diff(x,prepend=0)          # presencia
-    x=np.tanh(x*1.8);x*=.9/np.abs(x).max()  # compresión
-    print(ini,round(len(x)/sr,2),round(fin-ini,2));add(voz,ini,x)
+LINEAS=[(.1,'¡Once y cuarenta y siete! Vos dormís.'),(2.2,'Y alguien, con muchísimo dolor... ¡te necesita!'),(6.15,'Pero esos mensajes... ¡nunca te llegaron!'),
+ (8.45,'No tenían dónde escribirte. ¡Y eligieron a otro!'),(11.25,'¡Ahora imaginalo, con tu propia web!'),(15.1,'¿Cuántos perdiste anoche? ¡Escribinos web!')]
+for n,(ini,txt) in enumerate(LINEAS):
+    fin=(LINEAS[n+1][0] if n+1<len(LINEAS) else D)-.08;vel=1.08
+    while True:
+        x,rate=tts.create(txt,voice=VOZ,speed=vel,lang='es');nz=np.where(np.abs(x)>.01)[0];x=x[nz[0]:nz[-1]+1]
+        if len(x)/rate<=fin-ini or vel>=1.5:break
+        vel+=.04
+    x=np.interp(np.arange(0,len(x),rate/sr),np.arange(len(x)),x);x=x+.25*np.diff(x,prepend=0);x=np.tanh(x/np.abs(x).max()*1.6);x*=.9/np.abs(x).max()
+    print(n,round(len(x)/sr,2),round(fin-ini,2),round(vel,2));add(voz,ini,x)
 def ruido(d):return rng.standard_normal(int(d*sr))
 x=t(.28);vib=.22*np.sign(np.sin(2*np.pi*160*x))*(.5+.5*np.sin(2*np.pi*28*x))*np.sin(np.pi*x/.28)**.3
 for at in [.8,1.15]:add(fx,at,vib)

@@ -27,4 +27,3 @@ Mandáselo a ese colega que todavía atiende los turnos de noche.
 
 #odontologia #odontologosargentina #consultorio #paginaweb #borpex
 
-Voz: Piper es_AR (OpenSLR 61, CC BY-SA 4.0)

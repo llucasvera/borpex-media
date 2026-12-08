@@ -10,7 +10,7 @@ Cada escena o placa tiene un objeto protagonista. Nada tapa texto ni la línea d
 
 ## Video
 Gancho visual y sonoro en el primer segundo. Cambio o estímulo cada 2 s como máximo. Se entiende sin sonido.
-Voz es_AR (Piper "daniela") con frases cortas, efectos sincronizados y música que baja cuando habla.
+Voz en español con Kokoro (variable VOZ, por defecto em_alex) con frases cortas, efectos sincronizados y música que baja cuando habla.
 
 ## Carrusel
 Una sola historia: cada placa continúa la anterior, con línea de progreso. Noticias: 2 o 3 oraciones por placa.
@@ -22,4 +22,3 @@ Uno por pieza: gancho, desarrollo, un llamado, hasta 5 hashtags. Noticias: "Fuen
 ¿Se entiende en 3 s? ¿Interpela al público elegido? ¿Datos verificados? ¿Sin cortes ni solapes (mirar cada placa y cuadros del video)? ¿Tiene caption?
 Si algo falla, no se publica. No publicar con los motores anteriores (motion/engine.js, historia.js).
 
-Reels con voz: agregar al final del caption "Voz: Piper es_AR (OpenSLR 61, CC BY-SA 4.0)".

@@ -1,7 +1,8 @@
 # Rutina diaria (America/Argentina/Cordoba)
 
-## MODO: BORRADORES LISTOS (pedido del dueño)
-Solo si la pieza cumple ESTANDAR.md, subirla a Buffer con saveToDraft=true, completa (archivos, caption y tipo), para que él la publique. No programar ni publicar. En el resumen final indicar la hora sugerida de cada una.
+## MODO: PUBLICACIÓN AUTOMÁTICA (pedido del dueño)
+Las piezas que pasan la revisión (ESTANDAR.md) se programan en Buffer sin esperar aprobación: mode=customScheduled, schedulingType=automatic, dueAt del día con -03:00 en los horarios del paso 5. Si un horario ya pasó, usar 30 minutos desde ahora.
+Una pieza que no cumple, o con un dato sin verificar, no se programa: se corrige; si no se logra, queda como borrador y se avisa.
 
 1. bash setup.sh. Leer registro.md.
 2. noticias → redactor → disenador → revisor.

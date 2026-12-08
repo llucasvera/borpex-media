@@ -7,3 +7,5 @@
 
 ## 08/12 · corrida programada
 - Sin piezas nuevas: el lote 1 ya está en Buffer como borrador (noticia e historia IG, reel IG y TikTok, carrusel IG y TikTok). 11 URL raw en 200.
+
+- 08/12: el dueño pasa a publicación automática; lote 1 programado.

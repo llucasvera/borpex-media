@@ -5,7 +5,7 @@ Las piezas que pasan la revisión (ESTANDAR.md) se programan en Buffer sin esper
 Una pieza que no cumple, o con un dato sin verificar, no se programa: se corrige; si no se logra, queda como borrador y se avisa.
 
 1. bash setup.sh. Leer registro.md.
-2. noticias → redactor → disenador → revisor.
+2. Planear: elegir las piezas del día (noticias, rubro, ángulo y gancho) y escribir el plan en salida/FECHA/plan.md. Después: noticias → redactor → disenador → revisor.
 3. Escribir salida/FECHA/dia.json (claves: noticia, noticia2, historia, reel, reel2, carrusel) y salida/FECHA/captions.md; renderizar.
 4. commit y push; URL https://raw.githubusercontent.com/llucasvera/borpex-media/main/salida/FECHA/...
 5. Buffer: 09:00 noticia (carrusel IG) · 09:05-09:20 historia (la noticia completa, mismas placas en formato historia 9:16, una publicación cada 5 min) · 13:00 reel (IG y TikTok) · 18:00 noticia2 (carrusel IG) · 19:30 carrusel por rubro (IG y TikTok) · 21:30 reel2 (IG y TikTok).
@@ -36,3 +36,4 @@ Antes de crear, revisar con list_posts que no exista ya la pieza del día.
 - Si Buffer rechaza por cola llena o error, reintentar una vez y registrar lo que quedó afuera.
 - No editar ni borrar publicaciones existentes.
 - Al final: push de registro.md y un resumen corto: programadas, omitidas y motivo.
+- Si el dueño borró publicaciones de Buffer, lo que no figure en list_posts se considera pendiente, aunque registro.md diga que estaba cargado.

@@ -1,0 +1,643 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "split",
+  "pasos": [
+   "NOTICIA",
+   "QUÉ PASÓ",
+   "PARA VOS",
+   "PLAN B"
+  ],
+  "escenas": [
+   {
+    "fondo": "rojo",
+    "chip": "APPLE · NOTICIA",
+    "titulo": [
+     "SE CAYÓ",
+     "LA APP STORE."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "APPLE",
+      "sub": "8/12"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "texto": "La noche del 8 de diciembre fallaron App Store, Apple Music, Apple TV, iTunes Store y Podcasts."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ PASÓ",
+    "titulo": [
+     "DESPUÉS",
+     "VOLVIERON."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Servicios de Apple",
+       "items": [
+        {
+         "a": "App Store",
+         "b": "tuvo fallas",
+         "mal": true
+        },
+        {
+         "a": "Apple Music",
+         "b": "tuvo fallas",
+         "mal": true
+        },
+        {
+         "a": "Apple TV",
+         "b": "tuvo fallas",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Los registros marcan el incidente como resuelto. Según los reportes, la causa no fue confirmada."
+   },
+   {
+    "fondo": "lima",
+    "chip": "PARA TU NEGOCIO",
+    "titulo": [
+     "NO DEPENDAS DE",
+     "UN SOLO LUGAR."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Hasta una plataforma enorme puede fallar. Si tus clientes solo te encuentran en una app, ese día quedás afuera."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "GUARDALO",
+    "titulo": [
+     "TENÉ UN PLAN B",
+     "HOY."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Web propia",
+       "WhatsApp visible",
+       "Copia de tus fotos"
+      ]
+     }
+    ],
+    "texto": "Revisá estas tres cosas. Si te falta la web, la armamos con vos.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "split",
+  "escenas": [
+   {
+    "fondo": "rojo",
+    "chip": "APPLE · NOTICIA",
+    "titulo": [
+     "SE CAYÓ",
+     "LA APP STORE."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "APPLE",
+      "sub": "8/12"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "texto": "La noche del 8 de diciembre fallaron App Store, Apple Music, Apple TV, iTunes Store y Podcasts."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ PASÓ",
+    "titulo": [
+     "DESPUÉS",
+     "VOLVIERON."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Servicios de Apple",
+       "items": [
+        {
+         "a": "App Store",
+         "b": "tuvo fallas",
+         "mal": true
+        },
+        {
+         "a": "Apple Music",
+         "b": "tuvo fallas",
+         "mal": true
+        },
+        {
+         "a": "Apple TV",
+         "b": "tuvo fallas",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Los registros marcan el incidente como resuelto. Según los reportes, la causa no fue confirmada."
+   },
+   {
+    "fondo": "lima",
+    "chip": "PARA TU NEGOCIO",
+    "titulo": [
+     "NO DEPENDAS DE",
+     "UN SOLO LUGAR."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Hasta una plataforma enorme puede fallar. Si tus clientes solo te encuentran en una app, ese día quedás afuera."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "GUARDALO",
+    "titulo": [
+     "TENÉ UN PLAN B",
+     "HOY."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Web propia",
+       "WhatsApp visible",
+       "Copia de tus fotos"
+      ]
+     }
+    ],
+    "texto": "Revisá estas tres cosas. Si te falta la web, la armamos con vos.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "NOTICIA",
+   "ROLES",
+   "PARA VOS",
+   "ORDEN"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "GOOGLE · NOTICIA",
+    "titulo": [
+     "GOOGLE SUMA",
+     "“EMPLEADOS” IA."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "GOOGLE",
+      "sub": "MINIS"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Se llaman “minis”: agentes con Gemini para tareas de trabajo. Llegan en versión de prueba."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ HACEN",
+    "titulo": [
+     "CADA UNO CON",
+     "UN ROL."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Marketing",
+       "Corrección",
+       "Contabilidad"
+      ]
+     }
+    ],
+    "texto": "Se pueden armar por función. Los de equipo pueden tener su propio correo y su propio Drive."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "PARA TU NEGOCIO",
+    "titulo": [
+     "VOS SEGUÍS",
+     "APROBANDO."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Lo envío?",
+      "color": "lima"
+     }
+    ],
+    "texto": "Piden aprobación humana antes de acciones sensibles. El agente de Gemini es para planes de Workspace habilitados."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "GUARDALO",
+    "titulo": [
+     "PRIMERO, ORDENÁ",
+     "TU INFORMACIÓN."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Servicios claros",
+       "Horarios al día",
+       "Respuestas frecuentes"
+      ]
+     }
+    ],
+    "texto": "Una IA trabaja con lo que le das. Si querés ordenar tus procesos o tu web, escribinos.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "INICIO",
+   "ENTENDER",
+   "ALCANCE",
+   "DISEÑO",
+   "EVOLUCIÓN"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "INMOBILIARIAS",
+    "titulo": [
+     "TU WEB NO EMPIEZA",
+     "POR EL DISEÑO."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "PASO 1: ENTENDER",
+    "titulo": [
+     "PRIMERO TE",
+     "PREGUNTAMOS."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Venta o alquiler?",
+      "color": "violeta"
+     },
+     {
+      "o": "casa"
+     }
+    ],
+    "texto": "Qué ofrecés, quién te consulta y qué te preguntan siempre."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "PASO 2: ALCANCE",
+    "titulo": [
+     "DEFINIMOS QUÉ",
+     "ENTRA."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Fichas de propiedades",
+       "Filtros de búsqueda",
+       "Contacto directo"
+      ]
+     }
+    ],
+    "texto": "El presupuesto va por escrito, después de esa charla."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "PASOS 3 Y 4",
+    "titulo": [
+     "DISEÑAMOS Y",
+     "PROBAMOS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU INMOBILIARIA",
+       "sub": "Venta · Alquiler",
+       "pregunta": "Depto 2 amb.",
+       "apoyo": "Fotos y zona",
+       "boton": "CONSULTAR",
+       "items": [
+        "Plano",
+        "Ubicación"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "texto": "Se construye a medida y se revisa también en el celular."
+   },
+   {
+    "fondo": "lima",
+    "chip": "PASO 5: EVOLUCIONAR",
+    "titulo": [
+     "DESPUÉS, SIGUE",
+     "CRECIENDO."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "texto": "Contanos qué querés mostrar y arrancamos por las preguntas.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "collage",
+  "escenas": [
+   {
+    "fondo": "rojo",
+    "chip": "ODONTÓLOGOS",
+    "titulo": [
+     "¿QUIÉN TE VA",
+     "A ATENDER?"
+    ],
+    "objetos": [
+     {
+      "o": "muela",
+      "animo": "mal"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "dur": 2.8,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "ANTES DEL TURNO",
+    "titulo": [
+     "TU PACIENTE",
+     "QUIERE SABER."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "antes de pedir turno",
+       "items": [
+        {
+         "a": "¿Quién atiende?",
+         "b": "sin datos",
+         "mal": true
+        },
+        {
+         "a": "¿Qué tratamientos?",
+         "b": "sin datos",
+         "mal": true
+        },
+        {
+         "a": "¿Dónde queda?",
+         "b": "sin datos",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "fondo": "gris",
+    "chip": "LA DUDA",
+    "titulo": [
+     "SI NO LO VE,",
+     "DUDA."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Mmm… busco otro",
+      "color": "violeta"
+     },
+     {
+      "o": "muela",
+      "animo": "mal"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "lima",
+    "chip": "CON TU WEB",
+    "titulo": [
+     "MOSTRALE",
+     "QUIÉN SOS."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Quién atiende",
+       "Tratamientos",
+       "Pedir turno"
+      ]
+     }
+    ],
+    "dur": 3.6,
+    "impacto": true
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "CONFIANZA ANTES",
+     "DEL TURNO."
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.4,
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "buscador",
+  "escenas": [
+   {
+    "fondo": "rojo",
+    "chip": "ERROR COMÚN",
+    "titulo": [
+     "carta del bar",
+     "¿ES UN PDF?"
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "dur": 2.8,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EN EL CELULAR",
+    "titulo": [
+     "ver la carta",
+     "A PURO ZOOM."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "carta.pdf",
+       "items": [
+        {
+         "a": "Descargando…",
+         "b": "esperá",
+         "mal": true
+        },
+        {
+         "a": "Letra chiquita",
+         "b": "hacé zoom",
+         "mal": true
+        },
+        {
+         "a": "Precio viejo",
+         "b": "¿es este?",
+         "mal": true
+        }
+       ]
+      }
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "fondo": "lima",
+    "chip": "MEJOR ASÍ",
+    "titulo": [
+     "carta en tu web",
+     "SE LEE FÁCIL."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Letra grande",
+       "Precios al día",
+       "Botón para reservar"
+      ]
+     }
+    ],
+    "dur": 3.8,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "UN SOLO ENLACE",
+    "titulo": [
+     "mismo QR",
+     "CARTA AL DÍA."
+    ],
+    "objetos": [
+     {
+      "o": "cartel",
+      "texto": "tubar.com/carta",
+      "sub": "QR EN LA MESA"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.2
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "web para bares",
+     "TU CARTA, CLARA."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.4,
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

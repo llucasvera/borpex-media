@@ -35,3 +35,12 @@
 - Buffer upload_asset falló por permisos del conector; se programó con URL raw (funcionó).
 
 - 09/12 reemplazado en Buffer por salida/2026-12-09d. Estilos: noticia/historia gigante, noticia2 revista, carrusel chat, reel poster, reel2 plano.
+
+## 10/12 · salida/2026-12-10 · PROGRAMADO (12 publicaciones)
+- Noticia + historia (09:00, 09:05-09:20), estilo split: caída de servicios de Apple, "Se cayó la App Store" · applemagazine.com/apple-services-outage-december-2026 · thetechhacker.com/news/apple-outage-app-store-music-december-2026
+- Noticia2 (18:00), poster: Google "minis" de Gemini · inc.com (09/12) · socialsamosa.com (10/12)
+- Reel (13:00 IG/TikTok), collage: odontólogo, confianza, "¿Quién te va a atender?"
+- Carrusel (19:30 IG/TikTok), revista: inmobiliaria, cómo trabajamos, "Tu web no empieza por el diseño"
+- Reel2 (21:30 IG/TikTok), buscador: bar/cafetería, error común, "¿Es un PDF?"
+- upload_asset sigue sin permiso en el conector de Buffer; se programó con URL raw.
+- No se pudo leer allendeposseabogado.com.ar (permiso de lectura sin responder): quedó sin usar el ángulo "trabajo publicado".

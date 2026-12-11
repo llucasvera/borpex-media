@@ -1,0 +1,655 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "split",
+  "pasos": [
+   "NOTICIA",
+   "LÍMITE",
+   "PARA VOS",
+   "REVISAR"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "WHATSAPP · NOTICIA",
+    "titulo": [
+     "WHATSAPP PRUEBA",
+     "SU PROPIA NUBE."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "WHATSAPP",
+      "sub": "2 GB GRATIS"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Es para guardar la copia de tus chats. Todavía está en prueba y no aparece en todas las cuentas."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "QUÉ PASA SI SE LLENA",
+    "titulo": [
+     "SI SE LLENA,",
+     "SE PAUSA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Copia de seguridad",
+       "items": [
+        {
+         "a": "2 GB completos",
+         "b": "te avisa",
+         "mal": true
+        },
+        {
+         "a": "Copia automática",
+         "b": "en pausa",
+         "mal": true
+        },
+        {
+         "a": "Chats nuevos",
+         "b": "sin copiar",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Al llegar a los 2 GB, WhatsApp avisa y frena las copias automáticas. En esa nube, siempre van cifradas."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "PARA TU NEGOCIO",
+    "titulo": [
+     "¿VENDÉS POR",
+     "CHAT?"
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Te paso el pedido",
+      "color": "lima"
+     }
+    ],
+    "texto": "Revisá dónde se guarda tu copia. Según los reportes, esta nube no sirve para pasar chats entre Android y iPhone."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "GUARDALO",
+    "titulo": [
+     "REVISALO",
+     "HOY MISMO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Ajustes y Chats",
+       "Copia de seguridad",
+       "Fecha de la última"
+      ]
+     }
+    ],
+    "texto": "Y que tus datos clave no vivan solo en un chat. Si querés tenerlos en tu web, escribinos.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "split",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "WHATSAPP · NOTICIA",
+    "titulo": [
+     "WHATSAPP PRUEBA",
+     "SU PROPIA NUBE."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "WHATSAPP",
+      "sub": "2 GB GRATIS"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Es para guardar la copia de tus chats. Todavía está en prueba y no aparece en todas las cuentas."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "QUÉ PASA SI SE LLENA",
+    "titulo": [
+     "SI SE LLENA,",
+     "SE PAUSA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Copia de seguridad",
+       "items": [
+        {
+         "a": "2 GB completos",
+         "b": "te avisa",
+         "mal": true
+        },
+        {
+         "a": "Copia automática",
+         "b": "en pausa",
+         "mal": true
+        },
+        {
+         "a": "Chats nuevos",
+         "b": "sin copiar",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Al llegar a los 2 GB, WhatsApp avisa y frena las copias automáticas. En esa nube, siempre van cifradas."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "PARA TU NEGOCIO",
+    "titulo": [
+     "¿VENDÉS POR",
+     "CHAT?"
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Te paso el pedido",
+      "color": "lima"
+     }
+    ],
+    "texto": "Revisá dónde se guarda tu copia. Según los reportes, esta nube no sirve para pasar chats entre Android y iPhone."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "GUARDALO",
+    "titulo": [
+     "REVISALO",
+     "HOY MISMO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Ajustes y Chats",
+       "Copia de seguridad",
+       "Fecha de la última"
+      ]
+     }
+    ],
+    "texto": "Y que tus datos clave no vivan solo en un chat. Si querés tenerlos en tu web, escribinos.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "plano",
+  "pasos": [
+   "FERIADOS",
+   "DUDA",
+   "AVISO",
+   "LISTA"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "COMERCIOS · FIESTAS",
+    "titulo": [
+     "¿ABRÍS",
+     "EL 24?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "luna"
+     }
+    ],
+    "texto": "Es la pregunta que conviene contestar antes de que te la hagan."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "LA DUDA",
+    "titulo": [
+     "SIN HORARIO,",
+     "PUEDE NO IR."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "abierto el 24",
+       "items": [
+        {
+         "a": "Horario de feriado",
+         "b": "no figura",
+         "mal": true
+        },
+        {
+         "a": "Último pedido",
+         "b": "no figura",
+         "mal": true
+        },
+        {
+         "a": "Cómo encargar",
+         "b": "no figura",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Quien está apurado no espera la respuesta: busca un lugar que lo diga."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "DÓNDE AVISAR",
+    "titulo": [
+     "UN AVISO CLARO,",
+     "ARRIBA DE TODO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU COMERCIO",
+       "sub": "Horarios de fiestas",
+       "pregunta": "24/12",
+       "apoyo": "Mirá el horario",
+       "boton": "HACER PEDIDO",
+       "items": [
+        "Cómo llegar",
+        "WhatsApp"
+       ]
+      }
+     }
+    ],
+    "texto": "En tu web, tu perfil de Google y tus redes. Con la misma información en los tres."
+   },
+   {
+    "fondo": "lima",
+    "chip": "GUARDALO",
+    "titulo": [
+     "ANTES DEL 24,",
+     "REVISÁ ESTO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Horarios del 24 y 31",
+       "Fecha tope de pedidos",
+       "Contacto a la vista"
+      ]
+     }
+    ],
+    "texto": "Si tu web no se deja actualizar, escribinos.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "buscador",
+  "pasos": [
+   "RECOMENDADO",
+   "BUSCA",
+   "DUDA",
+   "CLARO",
+   "CONTACTO"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "CONTADORES",
+    "titulo": [
+     "te recomendaron",
+     "AHORA TE BUSCA."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "La recomendación abre la puerta. Antes de escribirte, quiere saber más."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "LO QUE ENCUENTRA",
+    "titulo": [
+     "tu nombre contador",
+     "POCO Y SUELTO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "resultados",
+       "items": [
+        {
+         "a": "Un perfil viejo",
+         "b": "sin actualizar",
+         "mal": true
+        },
+        {
+         "a": "Un teléfono",
+         "b": "¿sigue siendo?",
+         "mal": true
+        },
+        {
+         "a": "Tus servicios",
+         "b": "no aparecen",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "SU DUDA",
+    "titulo": [
+     "¿atiende pymes?",
+     "NO LO SABE."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Ve monotributo?",
+      "color": "lima"
+     },
+     {
+      "o": "calculadora"
+     }
+    ],
+    "texto": "Si no encuentra la respuesta, puede dejarlo para después."
+   },
+   {
+    "fondo": "lima",
+    "chip": "TU WEB",
+    "titulo": [
+     "estudio contable",
+     "TODO CLARO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "A quién atendés",
+       "Qué servicios das",
+       "Cómo consultarte"
+      ]
+     }
+    ],
+    "texto": "Un lugar propio, ordenado y al día."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "BORPEX",
+    "titulo": [
+     "web para contadores",
+     "QUE DÉ CONFIANZA."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "calculadora"
+     }
+    ],
+    "texto": "Primero preguntamos; después diseñamos.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "chat",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Dueño de un gimnasio",
+    "titulo": [
+     "No tengo tiempo",
+     "para una web."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "ficha",
+      "texto": "HOY",
+      "sub": "SIN TIEMPO"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿Tenés tiempo",
+     "para una charla?"
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Qué clases das?",
+      "color": "violeta"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "dur": 3.2
+   },
+   {
+    "fondo": "lima",
+    "chip": "Borpex",
+    "titulo": [
+     "Preguntamos",
+     "primero."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Clases y horarios",
+       "Quién entrena",
+       "Cómo anotarse"
+      ]
+     }
+    ],
+    "dur": 3.6,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Borpex",
+    "titulo": [
+     "Diseñamos y",
+     "probamos."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU GIMNASIO",
+       "sub": "Clases · Horarios",
+       "pregunta": "¿Arrancás?",
+       "apoyo": "Primera clase",
+       "boton": "QUIERO IR",
+       "items": [
+        "Funcional 19:00",
+        "Musculación"
+       ]
+      }
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "Vos entrená.",
+     "La web, nosotros."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.6,
+    "boton": "ESCRIBINOS “WEB”",
+    "impacto": true
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "fondo": "rojo",
+    "chip": "TIP PARA TU NEGOCIO",
+    "titulo": [
+     "ABRÍ TU WEB",
+     "EN EL CELU."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Inicio",
+       "pregunta": "¿Y ahora?",
+       "apoyo": "¿Dónde escribo?",
+       "boton": "MENÚ",
+       "items": [
+        "Sin horario",
+        "Sin dirección"
+       ]
+      }
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "dur": 2.8,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "PRUEBA 1",
+    "titulo": [
+     "¿QUÉ VENDÉS?",
+     "QUE SE ENTIENDA."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "dur": 3.3,
+    "fondo_texto": "UNO"
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "PRUEBA 2",
+    "titulo": [
+     "¿CÓMO TE ESCRIBO?",
+     "BOTÓN A LA VISTA."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "WhatsApp",
+      "color": "lima"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.3,
+    "fondo_texto": "DOS"
+   },
+   {
+    "fondo": "lima",
+    "chip": "PRUEBA 3",
+    "titulo": [
+     "¿DÓNDE ESTÁS?",
+     "ZONA Y HORARIO."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.3,
+    "fondo_texto": "TRES"
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿FALLÓ ALGUNA?",
+     "LA ARREGLAMOS."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué ofrecés",
+       "Cómo escribirte",
+       "Dónde estás"
+      ]
+     }
+    ],
+    "dur": 3.8,
+    "boton": "ESCRIBINOS “WEB”",
+    "impacto": true,
+    "fondo_texto": "WEB",
+    "texto": "Guardá estas tres pruebas."
+   }
+  ]
+ }
+}

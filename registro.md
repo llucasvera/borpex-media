@@ -44,3 +44,12 @@
 - Reel2 (21:30 IG/TikTok), buscador: bar/cafetería, error común, "¿Es un PDF?"
 - upload_asset sigue sin permiso en el conector de Buffer; se programó con URL raw.
 - No se pudo leer allendeposseabogado.com.ar (permiso de lectura sin responder): quedó sin usar el ángulo "trabajo publicado".
+
+## 11/12 · salida/2026-12-11 · PROGRAMADO (12 publicaciones)
+- Noticia + historia (09:00, 09:05-09:20), split: WhatsApp prueba nube propia de 2 GB · infobae.com/tecno/2026/12/10/como-activar-el-nuevo-almacenamiento-de-whatsapp-de-2-gb-para-copias-de-seguridad-y-cifrarlas · tech-ish.com/2026/12/10/whatsapp-new-backup-storage-gives-you-2gb-free
+- 18:00, plano: consejo (sin segunda noticia de 48 h relevante), comercio, horarios de las fiestas, "¿Abrís el 24?"
+- Reel (13:00 IG/TikTok), chat: gimnasio, objeción, "No tengo tiempo para una web"
+- Carrusel (19:30 IG/TikTok), buscador: contador, confianza, "Te recomendaron. Ahora te busca"
+- Reel2 (21:30 IG/TikTok), gigante: tip, 3 pruebas, "Abrí tu web en el celu"
+- upload_asset sin permiso en Buffer; programado con URL raw.
+- allendeposseabogado.com.ar sin leer (permiso sin responder): ángulo "trabajo publicado" pendiente.

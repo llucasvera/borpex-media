@@ -1,0 +1,627 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "buscador",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "CHATGPT · NOTICIA",
+    "titulo": [
+     "¿te encuentra",
+     "CHATGPT?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "CHATGPT",
+      "sub": "NEGOCIOS",
+      "color": "lima"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "OpenAI ya deja que los negocios reclamen su ficha en ChatGPT. Es una beta."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ CAMBIÓ",
+    "titulo": [
+     "más negocios",
+     "CON TU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Por tu dominio",
+       "Con una etiqueta",
+       "Con un archivo"
+      ]
+     }
+    ],
+    "texto": "Sumó rubros y nuevas formas de verificar que el negocio es tuyo desde tu sitio web."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "OJO",
+    "titulo": [
+     "¿vale para todos?",
+     "DEPENDE."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Del tipo de negocio y de dónde estés. Confirmá en Business Hub si aplica al tuyo."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "GUARDALO",
+    "titulo": [
+     "tu web, al día",
+     "Y CON DOMINIO."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "texto": "Tu dominio propio es una forma de demostrar que sos vos. ¿No tenés web?"
+   }
+  ],
+  "pasos": [
+   "NOTICIA",
+   "CAMBIO",
+   "LÍMITE",
+   "PARA VOS"
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "buscador",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "CHATGPT · NOTICIA",
+    "titulo": [
+     "¿te encuentra",
+     "CHATGPT?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "CHATGPT",
+      "sub": "NEGOCIOS",
+      "color": "lima"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "OpenAI ya deja que los negocios reclamen su ficha en ChatGPT. Es una beta."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ CAMBIÓ",
+    "titulo": [
+     "más negocios",
+     "CON TU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Por tu dominio",
+       "Con una etiqueta",
+       "Con un archivo"
+      ]
+     }
+    ],
+    "texto": "Sumó rubros y nuevas formas de verificar que el negocio es tuyo desde tu sitio web."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "OJO",
+    "titulo": [
+     "¿vale para todos?",
+     "DEPENDE."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Del tipo de negocio y de dónde estés. Confirmá en Business Hub si aplica al tuyo."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "GUARDALO",
+    "titulo": [
+     "tu web, al día",
+     "Y CON DOMINIO."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "texto": "Tu dominio propio es una forma de demostrar que sos vos. ¿No tenés web?"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "chat",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Meta · WhatsApp",
+    "titulo": [
+     "¿Una IA que",
+     "escribe por vos?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "WHATSAPP",
+      "sub": "META AI",
+      "color": "lima"
+     }
+    ],
+    "texto": "Muse, la IA de Meta, podría mandar mensajes. Se vio en una versión de prueba."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Meta · WhatsApp",
+    "titulo": [
+     "¿Qué podría",
+     "hacer?"
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Enviar mensajes",
+       "Crear grupos",
+       "Borrar archivos"
+      ]
+     }
+    ],
+    "texto": "El código muestra también encuestas y eventos."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Meta · WhatsApp",
+    "titulo": [
+     "¿Ya se puede",
+     "usar? Todavía no."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Muse",
+       "items": [
+        {
+         "a": "Función",
+         "b": "sin confirmar",
+         "mal": true
+        },
+        {
+         "a": "Fecha",
+         "b": "sin anunciar",
+         "mal": true
+        },
+        {
+         "a": "Países",
+         "b": "sin anunciar",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Meta no la confirmó ni dio fecha."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Borpex",
+    "titulo": [
+     "¿Y tus clientes?",
+     "Que no adivinen."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Horarios",
+      "color": "lima"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "texto": "Antes de automatizar respuestas, dejá claros tus horarios y servicios en tu web."
+   }
+  ],
+  "pasos": [
+   "NOTICIA",
+   "FUNCIONES",
+   "ESTADO",
+   "PARA VOS"
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "ABOGADOS",
+    "titulo": [
+     "NO SÉ QUÉ PONER",
+     "EN MI WEB."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     }
+    ],
+    "fondo_texto": "¿QUÉ?",
+    "texto": "No tenés que saberlo antes de empezar."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "PASO 1 · ENTENDER",
+    "titulo": [
+     "PRIMERO,",
+     "PREGUNTAMOS."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "¿Qué casos tomás?",
+       "¿Dónde atendés?",
+       "¿Qué te preguntan?"
+      ]
+     }
+    ],
+    "fondo_texto": "UNO",
+    "texto": "Con esas respuestas sale el contenido."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "PASO 2 · DEFINIR",
+    "titulo": [
+     "DESPUÉS,",
+     "DEFINIMOS."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "ALCANCE",
+      "sub": "POR ESCRITO"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "fondo_texto": "DOS",
+    "texto": "Qué secciones lleva y qué queda para más adelante."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "PASO 3 · CONSTRUIR",
+    "titulo": [
+     "DISEÑAMOS",
+     "Y PROBAMOS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Abogacía · Tu ciudad",
+       "pregunta": "¿Consulta?",
+       "apoyo": "Contanos el caso",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Áreas de práctica",
+        "Dónde atendemos"
+       ]
+      }
+     }
+    ],
+    "fondo_texto": "TRES",
+    "texto": "La ves andando en el celular antes de publicarla."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "VOS CONTÁS.",
+     "NOSOTROS ARMAMOS."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "fondo_texto": "WEB",
+    "texto": "Empecemos con una charla."
+   }
+  ],
+  "pasos": [
+   "DUDA",
+   "ENTENDER",
+   "DEFINIR",
+   "PROBAR",
+   "CHARLA"
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "Diciembre en tu bar",
+    "titulo": [
+     "SOMOS 12",
+     "EL VIERNES."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "ficha",
+      "texto": "12",
+      "sub": "¿HAY LUGAR?"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "rojo",
+    "chip": "22:40",
+    "titulo": [
+     "NADIE",
+     "CONTESTA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Mensajes",
+       "items": [
+        {
+         "a": "¿Mesa para 12?",
+         "b": "sin respuesta",
+         "mal": true
+        },
+        {
+         "a": "¿Toman reserva?",
+         "b": "sin respuesta",
+         "mal": true
+        },
+        {
+         "a": "¿Hasta qué hora?",
+         "b": "sin respuesta",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3.2
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Y la mesa grande",
+    "titulo": [
+     "PUEDE IRSE",
+     "A OTRO BAR."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "La solución",
+    "titulo": [
+     "RESERVAS",
+     "EN TU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU BAR",
+       "sub": "Reservas online",
+       "pregunta": "¿Cuántos?",
+       "apoyo": "Día y hora",
+       "boton": "RESERVAR",
+       "items": [
+        "Viernes 21:00",
+        "12 personas"
+       ]
+      }
+     }
+    ],
+    "dur": 3.6
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Borpex",
+    "titulo": [
+     "LA ARMAMOS",
+     "A MEDIDA."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "dur": 3.6,
+    "impacto": true
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "revista",
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "Mito de inmobiliaria",
+    "titulo": [
+     "la web se hace",
+     "y se olvida."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "ficha",
+      "texto": "MITO",
+      "sub": "¿SEGURO?"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "rojo",
+    "chip": "La realidad",
+    "titulo": [
+     "ya se alquiló.",
+     "sigue publicado."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Propiedades",
+       "items": [
+        {
+         "a": "2 ambientes",
+         "b": "ya se alquiló",
+         "mal": true
+        },
+        {
+         "a": "Local céntrico",
+         "b": "precio viejo",
+         "mal": true
+        },
+        {
+         "a": "Casa con patio",
+         "b": "sin fotos",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3.2
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Y entonces",
+    "titulo": [
+     "te preguntan por",
+     "lo que no está."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Sigue libre?",
+      "color": "lima"
+     },
+     {
+      "o": "casa"
+     }
+    ],
+    "dur": 3.2
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Lo que sí sirve",
+    "titulo": [
+     "una web que",
+     "está al día."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Bajas al momento",
+       "Altas con fotos",
+       "Datos vigentes"
+      ]
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Borpex",
+    "titulo": [
+     "la hacemos y",
+     "la mantenemos."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "dur": 3.6,
+    "impacto": true
+   }
+  ]
+ }
+}

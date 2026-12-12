@@ -53,3 +53,13 @@
 - Reel2 (21:30 IG/TikTok), gigante: tip, 3 pruebas, "Abrí tu web en el celu"
 - upload_asset sin permiso en Buffer; programado con URL raw.
 - allendeposseabogado.com.ar sin leer (permiso sin responder): ángulo "trabajo publicado" pendiente.
+
+## 12/12 · salida/2026-12-12 · PROGRAMADO (12 publicaciones)
+- Noticia + historia (09:00, 09:05-09:20), buscador: ChatGPT fichas de negocio · openai.com/index/introducing-businesses-chatgpt/ · seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html
+- Noticia2 (18:00), chat: Muse (Meta AI) podría escribir en WhatsApp · mdzol.com/tecnologia/2026/12/11/whatsapp-la-ia-de-meta-podra-enviar-mensajes-por-vos-2001515.html · stuff.co.za/2026/12/11/whatsapps-muse-ai-agent-could-soon-send-messages/
+- Reel (13:00 IG/TikTok), poster: bar, pérdida de clientes, "Somos 12 el viernes"
+- Carrusel (19:30 IG/TikTok), gigante: abogado, cómo trabajamos, "No sé qué poner en mi web"
+- Reel2 (21:30 IG/TikTok), revista: inmobiliaria, mito, "La web se hace y se olvida"
+- upload_asset sin permiso en Buffer; programado con URL raw.
+- 11/12: Instagram marcó como "posible spam" la noticia 09:00, la de 18:00 y el carrusel 19:30 (figuran además como publicadas vía red); historia-2 falló con error desconocido. Hoy: 3 hashtags y llamados variados.
+- allendeposseabogado.com.ar sin leer (permiso sin responder): ángulo "trabajo publicado" pendiente.

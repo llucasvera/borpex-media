@@ -1,0 +1,618 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "WHATSAPP · NOTICIA",
+    "titulo": [
+     "¿fotos borrosas",
+     "EN WHATSAPP?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "WHATSAPP",
+      "sub": "CALIDAD ORIGINAL",
+      "color": "lima"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "WhatsApp prueba enviar fotos y videos en calidad original."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ SE VE",
+    "titulo": [
+     "una tercera",
+     "OPCIÓN DE ENVÍO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Estándar",
+       "HD",
+       "Original"
+      ]
+     }
+    ],
+    "texto": "Aparece en versiones de prueba para Android y iPhone, junto a las que ya conocés."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "OJO",
+    "titulo": [
+     "¿ya está para todos?",
+     "TODAVÍA NO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Calidad original",
+       "items": [
+        {
+         "a": "Estado",
+         "b": "en prueba",
+         "mal": true
+        },
+        {
+         "a": "Para enviar",
+         "b": "WhatsApp Plus (pago)",
+         "mal": true
+        },
+        {
+         "a": "Fecha",
+         "b": "sin anunciar",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Solo algunos usuarios de prueba con suscripción. Recibirlas se puede sin pagar."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "GUARDALO",
+    "titulo": [
+     "hoy: mandalas",
+     "COMO DOCUMENTO."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Foto nítida",
+      "color": "lima"
+     }
+    ],
+    "texto": "Así mantienen la resolución. Y en tu web, tus productos quedan a la vista.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "pasos": [
+   "NOTICIA",
+   "OPCIÓN",
+   "LÍMITE",
+   "PARA VOS"
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "WHATSAPP · NOTICIA",
+    "titulo": [
+     "¿fotos borrosas",
+     "EN WHATSAPP?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "WHATSAPP",
+      "sub": "CALIDAD ORIGINAL",
+      "color": "lima"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "WhatsApp prueba enviar fotos y videos en calidad original."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ SE VE",
+    "titulo": [
+     "una tercera",
+     "OPCIÓN DE ENVÍO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Estándar",
+       "HD",
+       "Original"
+      ]
+     }
+    ],
+    "texto": "Aparece en versiones de prueba para Android y iPhone, junto a las que ya conocés."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "OJO",
+    "titulo": [
+     "¿ya está para todos?",
+     "TODAVÍA NO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Calidad original",
+       "items": [
+        {
+         "a": "Estado",
+         "b": "en prueba",
+         "mal": true
+        },
+        {
+         "a": "Para enviar",
+         "b": "WhatsApp Plus (pago)",
+         "mal": true
+        },
+        {
+         "a": "Fecha",
+         "b": "sin anunciar",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Solo algunos usuarios de prueba con suscripción. Recibirlas se puede sin pagar."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "GUARDALO",
+    "titulo": [
+     "hoy: mandalas",
+     "COMO DOCUMENTO."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Foto nítida",
+      "color": "lima"
+     }
+    ],
+    "texto": "Así mantienen la resolución. Y en tu web, tus productos quedan a la vista.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "ticket",
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "Estudio contable",
+    "titulo": [
+     "la misma lista,",
+     "TODOS LOS MESES."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     }
+    ],
+    "texto": "“¿Qué papeles te tengo que mandar?”"
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El problema",
+    "titulo": [
+     "buscarla en",
+     "EL CHAT."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Me la repetís?",
+      "color": "lima"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Cada vez que la reenviás a mano, es tiempo que no facturás."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "La solución",
+    "titulo": [
+     "escribila",
+     "UNA SOLA VEZ."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué traer",
+       "Fechas clave",
+       "Cómo enviarlo"
+      ]
+     }
+    ],
+    "texto": "Una página clara en tu web, ordenada por tipo de cliente."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "mandás un link",
+     "Y LISTO."
+    ],
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "calculadora"
+     }
+    ],
+    "texto": "La armamos a medida para tu estudio.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "pasos": [
+   "DUDA",
+   "PROBLEMA",
+   "SOLUCIÓN",
+   "LINK"
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "chat",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Un cliente",
+    "titulo": [
+     "¿Tienen algo",
+     "sin TACC?"
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ],
+    "texto": "La pregunta llega un domingo, con la cafetería llena."
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Un cliente",
+    "titulo": [
+     "Hola… ¿están?",
+     "¿Abren hoy?"
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Mensajes",
+       "items": [
+        {
+         "a": "¿Sin TACC?",
+         "b": "sin respuesta",
+         "mal": true
+        },
+        {
+         "a": "¿Abren hoy?",
+         "b": "sin respuesta",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Un cliente",
+    "titulo": [
+     "Mejor busco",
+     "otro lugar."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "texto": "No lo ignoraste: estabas atendiendo."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Tu cafetería",
+    "titulo": [
+     "La respuesta",
+     "ya está en tu web"
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CAFÉ",
+       "sub": "Menú y horarios",
+       "pregunta": "¿Sin TACC?",
+       "apoyo": "Mirá el menú",
+       "boton": "VER MENÚ",
+       "items": [
+        "Opciones marcadas",
+        "Cómo llegar"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Borpex",
+    "titulo": [
+     "¿La armamos",
+     "para tu café?"
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "pasos": [
+   "PREGUNTA",
+   "SILENCIO",
+   "SE VA",
+   "WEB",
+   "CHARLA"
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "collage",
+  "escenas": [
+   {
+    "fondo": "rojo",
+    "chip": "Domingo, sin luz",
+    "titulo": [
+     "SALTÓ LA TÉRMICA.",
+     "¿A QUIÉN LLAMÁS?"
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "luna"
+     }
+    ],
+    "impacto": true,
+    "dur": 3.2
+   },
+   {
+    "fondo": "rojo",
+    "chip": "La duda",
+    "titulo": [
+     "UN NÚMERO SUELTO",
+     "NO DICE NADA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "electricista",
+       "items": [
+        {
+         "a": "¿Qué hace?",
+         "b": "no se sabe",
+         "mal": true
+        },
+        {
+         "a": "¿En qué zona?",
+         "b": "no se sabe",
+         "mal": true
+        },
+        {
+         "a": "¿Trabajos?",
+         "b": "sin fotos",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3.2
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Antes de abrir",
+    "titulo": [
+     "LA GENTE QUIERE",
+     "SABER QUIÉN SOS."
+    ],
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "casa"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Tu web",
+    "titulo": [
+     "MOSTRÁ TUS",
+     "TRABAJOS Y ZONA."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué arreglás",
+       "Dónde trabajás",
+       "Fotos reales"
+      ]
+     }
+    ],
+    "dur": 3.6
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Borpex",
+    "titulo": [
+     "LA ARMAMOS",
+     "A TU MEDIDA."
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true,
+    "boton": "ESCRIBINOS “WEB”",
+    "dur": 3.6
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "plano",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Error común de gimnasios",
+    "titulo": [
+     "“INFO POR",
+     "PRIVADO”."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Horarios?",
+      "color": "lima"
+     }
+    ],
+    "impacto": true,
+    "dur": 3.5
+   },
+   {
+    "fondo": "rojo",
+    "chip": "23:15",
+    "titulo": [
+     "PREGUNTA Y",
+     "TIENE QUE ESPERAR."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Mensajes",
+       "items": [
+        {
+         "a": "¿Horarios?",
+         "b": "sin respuesta",
+         "mal": true
+        },
+        {
+         "a": "¿Qué clases hay?",
+         "b": "sin respuesta",
+         "mal": true
+        },
+        {
+         "a": "¿Dónde queda?",
+         "b": "sin respuesta",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 4
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Mejor así",
+    "titulo": [
+     "PUBLICALO",
+     "EN TU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Horarios",
+       "Clases",
+       "Ubicación"
+      ]
+     }
+    ],
+    "dur": 4.5
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Borpex",
+    "titulo": [
+     "QUE TE ESCRIBAN",
+     "PARA EMPEZAR."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true,
+    "boton": "ESCRIBINOS “WEB”",
+    "dur": 4
+   }
+  ]
+ }
+}

@@ -63,3 +63,13 @@
 - upload_asset sin permiso en Buffer; programado con URL raw.
 - 11/12: Instagram marcó como "posible spam" la noticia 09:00, la de 18:00 y el carrusel 19:30 (figuran además como publicadas vía red); historia-2 falló con error desconocido. Hoy: 3 hashtags y llamados variados.
 - allendeposseabogado.com.ar sin leer (permiso sin responder): ángulo "trabajo publicado" pendiente.
+
+## 13/12 · salida/2026-12-13 · PROGRAMADO (12 publicaciones)
+- Noticia + historia (09:00, 09:05-09:20), poster: WhatsApp prueba fotos y videos en calidad original · mdzol.com/tendencias/2026/12/12/whatsapp-prueba-el-envio-de-fotos-y-videos-en-calidad-original-quienes-ya-pueden-usarlo-2001633.html · digitaltrends.com/social-media/whatsapp-original-quality-media-sharing/
+- 18:00, ticket (dirección nueva): consejo (sin segunda noticia de menos de 48 h elegible), contador, ahorro de tiempo, "La misma lista, todos los meses"
+- Reel (13:00 IG/TikTok), collage: electricista, confianza, "Saltó la térmica. ¿A quién llamás?"
+- Carrusel (19:30 IG/TikTok), chat: cafetería, objeción del cliente, "¿Tienen algo sin TACC?"
+- Reel2 (21:30 IG/TikTok), plano: gimnasio, error común, "Info por privado"
+- upload_asset sin permiso en Buffer (reconectar el conector); programado con URL raw.
+- 12/12: Instagram marcó "posible spam" la noticia 09:00, la de 18:00 y el carrusel 19:30, pero las tres figuran publicadas vía red. No reintentar (se duplicarían).
+- serenautello.com y allendeposseabogado.com.ar sin leer (permiso sin responder): ángulo "trabajo publicado" pendiente.

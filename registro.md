@@ -73,3 +73,13 @@
 - upload_asset sin permiso en Buffer (reconectar el conector); programado con URL raw.
 - 12/12: Instagram marcó "posible spam" la noticia 09:00, la de 18:00 y el carrusel 19:30, pero las tres figuran publicadas vía red. No reintentar (se duplicarían).
 - serenautello.com y allendeposseabogado.com.ar sin leer (permiso sin responder): ángulo "trabajo publicado" pendiente.
+
+## 14/12 · salida/2026-12-14 · PROGRAMADO (12 publicaciones)
+- Noticia + historia (09:00, 09:05-09:20), gigante: fallas de Instagram, WhatsApp y Facebook (13-14/12) · infobae.com/colombia/2026/12/14/se-cayo-whatsapp-instagram-y-facebook-usuarios-reportan-fallas-en-colombia-y-otros-paises/ · au.finance.yahoo.com/news/meta-outage-facebook-instagram-whatsapp-052443233.html
+- 18:00, revista: consejo (sin segunda noticia de 48 h elegible), antes de contratar, cómo trabajamos, "Pedilo por escrito"
+- Reel (13:00 IG/TikTok), split: odontólogo, ahorro de tiempo, "¿Tomás mi obra social?"
+- Carrusel (19:30 IG/TikTok), ticket: inmobiliaria, ahorro de tiempo, "¿Sigue disponible?"
+- Reel2 (21:30 IG/TikTok), buscador: comercio, mito, "Vender online, ¿es para grandes?"
+- upload_asset sin permiso en Buffer (reconectar el conector); programado con URL raw.
+- 13/12: Instagram marcó "posible spam" la noticia de 18:00 y el carrusel 19:30, pero figuran publicadas vía red. No reintentar.
+- serenautello.com y allendeposseabogado.com.ar sin leer (permiso sin responder): ángulo "trabajo publicado" pendiente.

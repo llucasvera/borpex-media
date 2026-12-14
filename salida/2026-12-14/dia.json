@@ -1,0 +1,693 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "NOTICIA · META",
+    "titulo": [
+     "¿SE CAYÓ",
+     "INSTAGRAM?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "META",
+      "sub": "13 Y 14 DIC",
+      "color": "lima"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "texto": "Entre el domingo 13 y el lunes 14 fallaron Instagram, WhatsApp y Facebook en varios países. Meta reconoció el problema.",
+    "fondo_texto": "META"
+   },
+   {
+    "fondo": "rojo",
+    "chip": "QUÉ FALLÓ",
+    "titulo": [
+     "NO FUERON SOLO",
+     "LOS CHATS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Estado",
+       "items": [
+        {
+         "a": "Instagram",
+         "b": "con fallas",
+         "mal": true
+        },
+        {
+         "a": "WhatsApp",
+         "b": "con fallas",
+         "mal": true
+        },
+        {
+         "a": "Facebook",
+         "b": "con fallas",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "También hubo fallas en herramientas para empresas: WhatsApp Business Platform y el administrador de anuncios. En los primeros reportes, Meta no informó la causa.",
+    "fondo_texto": "FALLAS"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ SIGNIFICA",
+    "titulo": [
+     "¿VIVÍS SOLO",
+     "DE LAS REDES?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Están?",
+      "color": "lima"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "texto": "Cuando una app falla, tus clientes pueden quedarse sin ver qué ofrecés y sin cómo escribirte. No depende de vos.",
+    "fondo_texto": "REDES"
+   },
+   {
+    "fondo": "lima",
+    "chip": "GUARDALO",
+    "titulo": [
+     "SUMÁ UN LUGAR",
+     "QUE SEA TUYO."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "texto": "Una web con horarios, ubicación, teléfono y email suma un camino que no depende de una sola app.",
+    "boton": "ESCRIBINOS “WEB”",
+    "fondo_texto": "TUYO"
+   }
+  ],
+  "pasos": [
+   "NOTICIA",
+   "ALCANCE",
+   "PARA VOS",
+   "QUÉ HACER"
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "NOTICIA · META",
+    "titulo": [
+     "¿SE CAYÓ",
+     "INSTAGRAM?"
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "META",
+      "sub": "13 Y 14 DIC",
+      "color": "lima"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "texto": "Entre el domingo 13 y el lunes 14 fallaron Instagram, WhatsApp y Facebook en varios países. Meta reconoció el problema.",
+    "fondo_texto": "META"
+   },
+   {
+    "fondo": "rojo",
+    "chip": "QUÉ FALLÓ",
+    "titulo": [
+     "NO FUERON SOLO",
+     "LOS CHATS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Estado",
+       "items": [
+        {
+         "a": "Instagram",
+         "b": "con fallas",
+         "mal": true
+        },
+        {
+         "a": "WhatsApp",
+         "b": "con fallas",
+         "mal": true
+        },
+        {
+         "a": "Facebook",
+         "b": "con fallas",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "También hubo fallas en herramientas para empresas: WhatsApp Business Platform y el administrador de anuncios. En los primeros reportes, Meta no informó la causa.",
+    "fondo_texto": "FALLAS"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ SIGNIFICA",
+    "titulo": [
+     "¿VIVÍS SOLO",
+     "DE LAS REDES?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Están?",
+      "color": "lima"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "texto": "Cuando una app falla, tus clientes pueden quedarse sin ver qué ofrecés y sin cómo escribirte. No depende de vos.",
+    "fondo_texto": "REDES"
+   },
+   {
+    "fondo": "lima",
+    "chip": "GUARDALO",
+    "titulo": [
+     "SUMÁ UN LUGAR",
+     "QUE SEA TUYO."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "texto": "Una web con horarios, ubicación, teléfono y email suma un camino que no depende de una sola app.",
+    "boton": "ESCRIBINOS “WEB”",
+    "fondo_texto": "TUYO"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "ANTES",
+   "ALCANCE",
+   "ACCESOS",
+   "DESPUÉS"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "Antes de contratar",
+    "titulo": [
+     "pedilo",
+     "por escrito."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "WEB",
+      "sub": "PRESUPUESTO"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "texto": "Antes de pagar una web, dejá claras tres cosas."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Uno",
+    "titulo": [
+     "qué incluye",
+     "y qué no."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Páginas",
+       "Funciones",
+       "Textos y fotos"
+      ]
+     }
+    ],
+    "texto": "Páginas, funciones y quién carga textos y fotos. Lo que no está escrito, después se discute."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Dos",
+    "titulo": [
+     "de quién es",
+     "cada cosa."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "texto": "Preguntá a nombre de quién quedan el dominio y los accesos, y pedí que figure."
+   },
+   {
+    "fondo": "lima",
+    "chip": "Tres",
+    "titulo": [
+     "y después,",
+     "¿quién la cuida?"
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     }
+    ],
+    "texto": "Cómo se piden los cambios y qué cubre el mantenimiento. En Borpex primero definimos el alcance.",
+    "boton": "GUARDÁ LA LISTA"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "split",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Odontólogos",
+    "titulo": [
+     "¿TOMÁS MI",
+     "OBRA SOCIAL?"
+    ],
+    "objetos": [
+     {
+      "o": "muela",
+      "animo": "mal"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Y mi plan?",
+      "color": "lima"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El mismo mensaje",
+    "titulo": [
+     "UNA VEZ.",
+     "Y OTRA. Y OTRA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Mensajes",
+       "items": [
+        {
+         "a": "¿Toman mi obra?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Y mi plan?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Particular?",
+         "b": "sin responder",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Mientras tanto",
+    "titulo": [
+     "VOS ESTÁS",
+     "CON UN PACIENTE."
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "ficha",
+      "texto": "OCUPADO",
+      "sub": "EN CONSULTA"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "PONELO UNA VEZ",
+     "EN TU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CONSULTORIO",
+       "sub": "Obras sociales · Horarios",
+       "pregunta": "¿Tu plan?",
+       "apoyo": "Miralo acá",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Obras sociales",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.6,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Resultado",
+    "titulo": [
+     "TE ESCRIBEN",
+     "PARA EL TURNO."
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 2.6
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿ARMAMOS",
+     "TU WEB?"
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CONSULTORIO",
+       "sub": "A medida",
+       "pregunta": "Turnos",
+       "apoyo": "Claros",
+       "boton": "ESCRIBIR",
+       "items": []
+      }
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "dur": 3
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "ticket",
+  "pasos": [
+   "PREGUNTA",
+   "OTRA VEZ",
+   "YA NO",
+   "ESTADO",
+   "LINK"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "Inmobiliarias",
+    "titulo": [
+     "¿sigue",
+     "disponible?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     }
+    ],
+    "texto": "La pregunta más corta, y la que más se repite."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "El ida y vuelta",
+    "titulo": [
+     "buscás, mirás,",
+     "contestás."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Consultas",
+       "items": [
+        {
+         "a": "¿El depto sigue?",
+         "b": "por responder",
+         "mal": true
+        },
+        {
+         "a": "¿La casa sigue?",
+         "b": "por responder",
+         "mal": true
+        },
+        {
+         "a": "¿Y el local?",
+         "b": "por responder",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El problema",
+    "titulo": [
+     "y ya estaba",
+     "reservada."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "texto": "Un aviso viejo te hace perder tiempo a vos y a quien pregunta."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "La solución",
+    "titulo": [
+     "el estado,",
+     "a la vista."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Disponible",
+       "Reservada",
+       "Vendida"
+      ]
+     }
+    ],
+    "texto": "En tu web cada propiedad muestra cómo está. Lo cambiás una sola vez."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Tu inmobiliaria",
+    "titulo": [
+     "pasá el link",
+     "y listo."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "texto": "Armamos tu web a medida.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "buscador",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Mito",
+    "titulo": [
+     "vender online",
+     "¿ES PARA GRANDES?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "dur": 3.2,
+    "impacto": true
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Hoy, en tu local",
+    "titulo": [
+     "te preguntan",
+     "PRECIO Y TALLE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Mensajes",
+       "items": [
+        {
+         "a": "¿Cuánto sale?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Hay en M?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Envían?",
+         "b": "sin responder",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3.2
+   },
+   {
+    "fondo": "lima",
+    "chip": "Se puede",
+    "titulo": [
+     "empezá con",
+     "LO QUE MÁS SALE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU LOCAL",
+       "sub": "Catálogo · Envíos",
+       "pregunta": "¿Qué llevás?",
+       "apoyo": "Elegí y pedí",
+       "boton": "COMPRAR",
+       "items": [
+        "Talles",
+        "Envíos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 4,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Cómo trabajamos",
+    "titulo": [
+     "preguntamos primero",
+     "DISEÑAMOS DESPUÉS."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué vendés",
+       "Cómo cobrás",
+       "Cómo entregás"
+      ]
+     }
+    ],
+    "dur": 3.5
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿tenés",
+     "UN LOCAL?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "dur": 3
+   }
+  ]
+ }
+}

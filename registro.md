@@ -83,3 +83,13 @@
 - upload_asset sin permiso en Buffer (reconectar el conector); programado con URL raw.
 - 13/12: Instagram marcó "posible spam" la noticia de 18:00 y el carrusel 19:30, pero figuran publicadas vía red. No reintentar.
 - serenautello.com y allendeposseabogado.com.ar sin leer (permiso sin responder): ángulo "trabajo publicado" pendiente.
+
+## 15/12 · salida/2026-12-15 · GENERADO, NO PROGRAMADO (Buffer sin permiso de medios)
+- Sin noticia verificable de 48 h (Google core update solo anunciado el 24/11 y usado el 08/12): ambos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), poster: horarios iguales en web, Instagram y Google · "¿Qué horario es el bueno?"
+- Consejo 18:00, ticket: cómo trabajamos · "Tené esto a mano"
+- Reel (13:00 IG/TikTok), chat: abogado, ahorro de tiempo, "¿Qué papeles llevo?"
+- Carrusel (19:30 IG/TikTok), revista: gimnasio, objeción, "¿Hay clase de prueba?"
+- Reel2 (21:30 IG/TikTok), gigante: oficios, error común, "Tu trabajo, ¿no se ve?"
+- 19 URL raw en 200. list_posts del 15/12: vacío antes de programar.
+- Buffer: upload_asset (url y file) rechazado "requiere permisos adicionales" y create_post ya no acepta assets sin id: no se programó ninguna. Reconectar el conector de Buffer con permiso de medios.

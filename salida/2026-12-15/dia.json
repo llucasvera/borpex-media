@@ -1,0 +1,643 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "CONSEJO",
+   "PROBLEMA",
+   "QUÉ HACER",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · CONFIANZA",
+    "titulo": [
+     "¿QUÉ HORARIO",
+     "ES EL BUENO?"
+    ],
+    "texto": "Instagram dice una cosa, Google otra y tu web otra. El cliente no sabe a cuál creerle.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "HORARIO",
+      "sub": "¿CUÁL?"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "LLEGA Y ESTÁ",
+     "CERRADO."
+    ],
+    "texto": "Si los datos no coinciden, alguien se acerca a tu local y encuentra la puerta cerrada. Esa visita se pierde.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "REVISÁ ESTOS",
+     "TRES LUGARES."
+    ],
+    "texto": "Compará horarios, dirección y teléfono. Que digan lo mismo en los tres.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Tu web",
+       "Tu Instagram",
+       "Tu ficha de Google"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "TU WEB ES",
+     "LA REFERENCIA."
+    ],
+    "texto": "Armala con los datos al día y copiá de ahí al resto. Guardá este post.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Horarios · Dirección",
+       "pregunta": "¿Abrís hoy?",
+       "apoyo": "Está acá",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Horarios",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · CONFIANZA",
+    "titulo": [
+     "¿QUÉ HORARIO",
+     "ES EL BUENO?"
+    ],
+    "texto": "Instagram dice una cosa, Google otra y tu web otra. El cliente no sabe a cuál creerle.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "HORARIO",
+      "sub": "¿CUÁL?"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "fondo_texto": "HORARIO"
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "LLEGA Y ESTÁ",
+     "CERRADO."
+    ],
+    "texto": "Si los datos no coinciden, alguien se acerca a tu local y encuentra la puerta cerrada. Esa visita se pierde.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "fondo_texto": "CERRADO"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "REVISÁ ESTOS",
+     "TRES LUGARES."
+    ],
+    "texto": "Compará horarios, dirección y teléfono. Que digan lo mismo en los tres.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Tu web",
+       "Tu Instagram",
+       "Tu ficha de Google"
+      ]
+     }
+    ],
+    "fondo_texto": "TRES"
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "GUARDALO",
+    "titulo": [
+     "TU WEB ES",
+     "LA REFERENCIA."
+    ],
+    "texto": "Armala con los datos al día y copiá de ahí al resto. Guardá este post.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Horarios · Dirección",
+       "pregunta": "¿Abrís hoy?",
+       "apoyo": "Está acá",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Horarios",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "fondo_texto": "BPX"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "ticket",
+  "pasos": [
+   "ANTES",
+   "UNO",
+   "DOS",
+   "TRES"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "ANTES DE PEDIR UNA WEB",
+    "titulo": [
+     "TENÉ ESTO",
+     "A MANO."
+    ],
+    "texto": "Tres cosas que te ahorran vueltas cuando pedís una web. Guardá la lista.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "LISTA",
+      "sub": "ANTES DE EMPEZAR"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "UNO",
+    "titulo": [
+     "¿QUÉ VENDÉS",
+     "Y A QUIÉN?"
+    ],
+    "texto": "Escribí qué ofrecés y quién te compra. Con eso se define qué páginas hacen falta.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Quién te busca?",
+      "color": "lima"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "DOS",
+    "titulo": [
+     "FOTOS Y TEXTOS",
+     "QUE YA TENGAS."
+    ],
+    "texto": "Logo, fotos de tu local o de tus trabajos y datos de contacto. Lo que falte se arma juntos.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Logo",
+       "Fotos",
+       "Contacto"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "TRES",
+    "titulo": [
+     "¿CÓMO TE",
+     "ENCUENTRAN HOY?"
+    ],
+    "texto": "Anotá si llegan por recomendación, Instagram, Google o WhatsApp. En Borpex preguntamos primero; diseñamos después.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "GUARDÁ LA LISTA"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "chat",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Estudios jurídicos",
+    "titulo": [
+     "¿QUÉ PAPELES",
+     "LLEVO?"
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "ficha",
+      "texto": "PAPELES",
+      "sub": "¿CUÁLES?"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Cada consulta",
+    "titulo": [
+     "LA MISMA",
+     "PREGUNTA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Mensajes",
+       "items": [
+        {
+         "a": "¿Qué llevo?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Alcanza el DNI?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Y los papeles?",
+         "b": "sin responder",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Mientras tanto",
+    "titulo": [
+     "VOS ESTÁS",
+     "EN AUDIENCIA."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "ficha",
+      "texto": "OCUPADO",
+      "sub": "EN AUDIENCIA"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "ESCRIBILO UNA",
+     "VEZ EN TU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Ocupado",
+      "color": "rojo"
+     }
+    ],
+    "dur": 3.6,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Resultado",
+    "titulo": [
+     "LLEGAN CON",
+     "LO NECESARIO."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 2.6
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿ARMAMOS",
+     "TU WEB?"
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "A medida",
+       "pregunta": "Consultas",
+       "apoyo": "Claras",
+       "boton": "ESCRIBIR",
+       "items": []
+      }
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "dur": 3
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "PREGUNTA",
+   "CADA DÍA",
+   "EN TU WEB",
+   "RESULTADO",
+   "BORPEX"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "Gimnasios",
+    "titulo": [
+     "¿hay clase",
+     "de prueba?"
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     }
+    ],
+    "texto": "La pregunta que más llega antes de anotarse."
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Cada día",
+    "titulo": [
+     "te escriben",
+     "a toda hora."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "Mensajes",
+       "items": [
+        {
+         "a": "¿Hay clase de prueba?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Qué horarios?",
+         "b": "sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Dónde queda?",
+         "b": "sin responder",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "texto": "Mientras entrenás o das clase, nadie contesta. Y la gente elige el lugar que le responde."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "En tu web",
+    "titulo": [
+     "respondé",
+     "una sola vez."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Clase de prueba",
+       "Horarios",
+       "Cómo llegar"
+      ]
+     }
+    ],
+    "texto": "Una web con lo que más preguntan: clases, horarios y ubicación."
+   },
+   {
+    "fondo": "lima",
+    "chip": "Resultado",
+    "titulo": [
+     "llegan con",
+     "la duda resuelta."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "texto": "Te escriben para anotarse, no para preguntar lo básico."
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿armamos",
+     "tu web?"
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     }
+    ],
+    "texto": "Preguntamos primero; diseñamos después.",
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "Oficios",
+    "titulo": [
+     "TU TRABAJO",
+     "¿NO SE VE?"
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Error común",
+    "titulo": [
+     "NO SE VE",
+     "EN NINGÚN LADO."
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Será bueno?",
+      "color": "lima"
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Quien te busca",
+    "titulo": [
+     "MIRA Y SE QUEDA",
+     "CON DUDA."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Hace buen trabajo?",
+      "color": "lima"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "MOSTRALO",
+     "EN TU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TUS TRABAJOS",
+       "sub": "Antes · Después",
+       "pregunta": "¿Lo hacés?",
+       "apoyo": "Mirá cómo quedó",
+       "boton": "PEDIR PRESUPUESTO",
+       "items": [
+        "Trabajos",
+        "Zona"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.8,
+    "impacto": true
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿ARMAMOS TU WEB?"
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "dur": 3
+   }
+  ]
+ }
+}

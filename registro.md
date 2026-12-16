@@ -93,3 +93,7 @@
 - Reel2 (21:30 IG/TikTok), gigante: oficios, error común, "Tu trabajo, ¿no se ve?"
 - 19 URL raw en 200. list_posts del 15/12: vacío antes de programar.
 - Buffer: upload_asset (url y file) rechazado "requiere permisos adicionales" y create_post ya no acepta assets sin id: no se programó ninguna. Reconectar el conector de Buffer con permiso de medios.
+
+## 16/12 · corrida 07:37 · NO GENERADO NI PROGRAMADO (Buffer sin permiso de medios)
+- list_posts del 16/12: vacío. upload_asset (url) rechazado: "requiere permisos adicionales; reconectar el conector". Sin subir medios no se puede programar nada (igual que el 15/12), así que no se generaron piezas para no repetir trabajo sin salida.
+- Acción del dueño: reconectar Buffer en ajustes de conectores con permiso de medios/assets.

@@ -1,0 +1,672 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "split",
+  "pasos": [
+   "LA NOTICIA",
+   "QUÉ CAMBIA",
+   "EL DATO",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · GOOGLE",
+    "titulo": [
+     "GEMINI YA HACE",
+     "TAREAS POR VOS."
+    ],
+    "texto": "Google renovó Gemini Live, su asistente de voz. Según la empresa, ahora puede seguir trabajando en una tarea aunque cortes la llamada y te avisa cuando termina.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "GEMINI",
+      "sub": "LIVE"
+     }
+    ],
+    "pie": "GOOGLE · 14/12/2026"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ CAMBIA",
+    "titulo": [
+     "PASA DE RESPONDER",
+     "A HACER."
+    ],
+    "texto": "Puede completar tareas de varios pasos entre Gmail, Calendar, Drive y la web. Antes de enviar un mail o cambiar un evento, está diseñado para pedir permiso.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Busca en la web",
+       "Usa tus apps",
+       "Pide permiso antes"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "EL DATO",
+    "titulo": [
+     "EL USO SE DUPLICÓ",
+     "EN 6 MESES."
+    ],
+    "texto": "Google dice que la cantidad de personas que usan Gemini Live cada día se duplicó en seis meses. Un asistente solo puede mostrar lo que tu negocio publica.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "x2",
+      "sub": "EN 6 MESES"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿TU WEB DICE",
+     "LO BÁSICO?"
+    ],
+    "texto": "Qué hacés, horarios, dirección y cómo escribirte, claro y al día. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "split",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · GOOGLE",
+    "titulo": [
+     "GEMINI YA HACE",
+     "TAREAS POR VOS."
+    ],
+    "texto": "Google renovó Gemini Live, su asistente de voz. Según la empresa, ahora puede seguir trabajando en una tarea aunque cortes la llamada y te avisa cuando termina.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "GEMINI",
+      "sub": "LIVE"
+     }
+    ],
+    "pie": "GOOGLE · 14/12/2026"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ CAMBIA",
+    "titulo": [
+     "PASA DE RESPONDER",
+     "A HACER."
+    ],
+    "texto": "Puede completar tareas de varios pasos entre Gmail, Calendar, Drive y la web. Antes de enviar un mail o cambiar un evento, está diseñado para pedir permiso.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Busca en la web",
+       "Usa tus apps",
+       "Pide permiso antes"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "EL DATO",
+    "titulo": [
+     "EL USO SE DUPLICÓ",
+     "EN 6 MESES."
+    ],
+    "texto": "Google dice que la cantidad de personas que usan Gemini Live cada día se duplicó en seis meses. Un asistente solo puede mostrar lo que tu negocio publica.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "x2",
+      "sub": "EN 6 MESES"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿TU WEB DICE",
+     "LO BÁSICO?"
+    ],
+    "texto": "Qué hacés, horarios, dirección y cómo escribirte, claro y al día. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "CONSEJO",
+   "TU LUGAR",
+   "TU EQUIPO",
+   "TU TRABAJO",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · CONFIANZA",
+    "titulo": [
+     "TRES FOTOS QUE",
+     "TU WEB NECESITA."
+    ],
+    "texto": "Un cliente nuevo no te conoce todavía. Las fotos reales le muestran con quién va a tratar.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "3 FOTOS",
+      "sub": "REALES"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "FOTO 1",
+    "titulo": [
+     "TU LUGAR",
+     "DE TRABAJO."
+    ],
+    "texto": "La entrada, el local o el espacio real. Que se reconozca cuando llegue.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "FOTO 2",
+    "titulo": [
+     "TU EQUIPO",
+     "O VOS."
+    ],
+    "texto": "Una cara real da confianza. No hace falta una producción: con luz natural alcanza.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Hola, soy yo",
+      "color": "violeta"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "FOTO 3",
+    "titulo": [
+     "TU TRABAJO",
+     "TERMINADO."
+    ],
+    "texto": "Un resultado vale más que una promesa. Si todavía no tenés fotos, empezá a sacarlas desde hoy.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿YA LAS TENÉS?",
+     "ARMAMOS TU WEB."
+    ],
+    "texto": "Con tus fotos diseñamos una web que se ve como tu negocio. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "collage",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Estudios contables",
+    "titulo": [
+     "¿QUIÉN ME HACE",
+     "LA CONTABILIDAD?"
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "ficha",
+      "texto": "BUSCANDO",
+      "sub": "CONTADOR"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "Abre Google",
+    "titulo": [
+     "COMPARA TRES",
+     "ESTUDIOS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "contador cerca",
+       "items": [
+        {
+         "a": "Estudio A",
+         "b": "Servicios y contacto"
+        },
+        {
+         "a": "Estudio B",
+         "b": "Servicios y contacto"
+        },
+        {
+         "a": "Tu estudio",
+         "b": "Sin información",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El tuyo",
+    "titulo": [
+     "NO SABE QUÉ",
+     "HACÉS."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 2.8,
+    "fondo": "gris",
+    "chip": "Resultado",
+    "titulo": [
+     "ELIGE AL QUE",
+     "SE EXPLICA."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Me atienden?",
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "TU WEB LO",
+     "EXPLICA."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿Cómo te ayudo?",
+       "apoyo": "Escribinos",
+       "boton": "CONSULTAR",
+       "items": [
+        "Balances",
+        "Impuestos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿A CUÁNTOS",
+     "PERDISTE?"
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "plano",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Comercios",
+    "titulo": [
+     "TU LINK EN BIO,",
+     "¿A DÓNDE LLEVA?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "LINK",
+      "sub": "EN BIO"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "El cliente toca",
+    "titulo": [
+     "TOCA Y NO",
+     "ENTIENDE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "tu link",
+       "items": [
+        {
+         "a": "Sin horarios",
+         "b": "no figura",
+         "mal": true
+        },
+        {
+         "a": "Sin dirección",
+         "b": "no figura",
+         "mal": true
+        },
+        {
+         "a": "Sin cómo comprar",
+         "b": "no figura",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "Resultado",
+    "titulo": [
+     "SE VA A OTRO",
+     "NEGOCIO."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "LLEVALO A",
+     "TU WEB."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Horarios · Mapa",
+       "pregunta": "¿Qué buscás?",
+       "apoyo": "Comprá fácil",
+       "boton": "VER PRODUCTOS",
+       "items": [
+        "Abrimos 9:00",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "fondo": "violeta",
+    "chip": "Todo junto",
+    "titulo": [
+     "UN SOLO LUGAR",
+     "CON TODO."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿HABLAMOS DE",
+     "TU WEB?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "ticket",
+  "pasos": [
+   "INICIO",
+   "ENTENDER",
+   "ALCANCE",
+   "DISEÑO",
+   "CONSTRUIR"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "CÓMO TRABAJAMOS",
+    "titulo": [
+     "¿QUÉ PASA SI",
+     "NOS ESCRIBÍS?"
+    ],
+    "texto": "Sin plantillas ni sorpresas. Te mostramos el camino antes de empezar.",
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "ficha",
+      "texto": "5 PASOS",
+      "sub": "CLAROS"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "1 · ENTENDER",
+    "titulo": [
+     "PRIMERO,",
+     "PREGUNTAMOS."
+    ],
+    "texto": "Cómo trabaja tu consultorio, quiénes son tus pacientes y qué necesitás que haga tu web.",
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Cómo te encuentran?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "2 · ALCANCE",
+    "titulo": [
+     "DEFINIMOS QUÉ",
+     "SE HACE."
+    ],
+    "texto": "Armamos por escrito qué incluye el proyecto. Recién ahí hay presupuesto.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué se hace",
+       "Qué incluye",
+       "Presupuesto escrito"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "3 · DISEÑO",
+    "titulo": [
+     "DISEÑAMOS A",
+     "TU MEDIDA."
+    ],
+    "texto": "Para tu consultorio, no una plantilla con otro logo.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CONSULTORIO",
+       "sub": "Horarios · Mapa",
+       "pregunta": "¿Te duele?",
+       "apoyo": "Reservá ahora",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Mañana 9:00",
+        "Mañana 11:30"
+       ]
+      }
+     },
+     {
+      "o": "muela"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "4 Y 5",
+    "titulo": [
+     "CONSTRUIMOS Y",
+     "PROBAMOS."
+    ],
+    "texto": "Después tu web evoluciona con el consultorio. Escribinos WEB y empezamos con la primera pregunta.",
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

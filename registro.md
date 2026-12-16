@@ -94,6 +94,12 @@
 - 19 URL raw en 200. list_posts del 15/12: vacío antes de programar.
 - Buffer: upload_asset (url y file) rechazado "requiere permisos adicionales" y create_post ya no acepta assets sin id: no se programó ninguna. Reconectar el conector de Buffer con permiso de medios.
 
-## 16/12 · corrida 07:37 · NO GENERADO NI PROGRAMADO (Buffer sin permiso de medios)
-- list_posts del 16/12: vacío. upload_asset (url) rechazado: "requiere permisos adicionales; reconectar el conector". Sin subir medios no se puede programar nada (igual que el 15/12), así que no se generaron piezas para no repetir trabajo sin salida.
-- Acción del dueño: reconectar Buffer en ajustes de conectores con permiso de medios/assets.
+## 16/12 · salida/2026-12-16 · PROGRAMADO (12 publicaciones)
+- Buffer recuperó el permiso de medios durante la corrida (upload_asset OK); la generación empezó tarde y los horarios de la mañana ya habían pasado: noticia 14:05, historias 14:10-14:25 y reel 14:40 (en lugar de 09:00, 09:05-09:20 y 13:00).
+- Noticia + historia, split: Google renueva Gemini Live (hace tareas en segundo plano, uso diario x2 en 6 meses) · blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/ (14/12) · elespanol.com (15/12)
+- 18:00, revista: consejo (sin segunda noticia verificable y relevante), confianza, "3 fotos que tu web necesita"
+- Reel (14:40 IG/TikTok), collage: contador, pérdida de clientes, "¿Quién me hace la contabilidad?"
+- Carrusel (19:30 IG/TikTok), ticket: odontólogo, cómo trabajamos, "¿Qué pasa si nos escribís?"
+- Reel2 (21:30 IG/TikTok), plano: comercio, error común, "Tu link en bio, ¿a dónde lleva?"
+- Descartadas: WhatsApp Zaps (filtración sin fuente oficial), caída Azure/Meta (causa sin confirmar; Meta ya usada el 14/12).
+- Pendiente: la dirección visual nueva semanal en ESTILOS (última: ticket, 13/12); serenautello.com y allendeposseabogado.com.ar siguen sin leerse.

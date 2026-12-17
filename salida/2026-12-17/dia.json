@@ -1,0 +1,713 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "CONSEJO",
+   "REVISÁ 1",
+   "REVISÁ 2",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · WHATSAPP",
+    "titulo": [
+     "PROBÁ TU BOTÓN",
+     "DE CONTACTO."
+    ],
+    "texto": "Tocalo desde tu celu, como lo haría un cliente. Es la forma más rápida de saber si el mensaje te llega.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿En qué te ayudo?",
+       "apoyo": "Escribinos",
+       "boton": "WHATSAPP",
+       "items": [
+        "Servicios",
+        "Contacto"
+       ]
+      }
+     },
+     {
+      "o": "ficha",
+      "texto": "1 TOQUE",
+      "sub": "PROBALO"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "REVISÁ 1",
+    "titulo": [
+     "¿ABRE TU CHAT",
+     "O UNO VACÍO?"
+    ],
+    "texto": "Si el número está mal o el chat no abre, el cliente no te escribe y vos ni te enterás.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Número equivocado?",
+      "color": "rojo"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "REVISÁ 2",
+    "titulo": [
+     "¿LLEGA CON UN",
+     "MENSAJE ARMADO?"
+    ],
+    "texto": "Un texto listo, como “Hola, quiero consultar”, le ahorra tiempo a los dos. Cambialo por lo que más te preguntan.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Hola, quiero consultar",
+      "color": "violeta"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿LO PROBASTE",
+     "HOY?"
+    ],
+    "texto": "Si querés el botón bien armado en tu web, escribinos WEB y lo vemos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿En qué te ayudo?",
+       "apoyo": "Escribinos",
+       "boton": "WHATSAPP",
+       "items": [
+        "Servicios",
+        "Contacto"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "revista",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · WHATSAPP",
+    "titulo": [
+     "PROBÁ TU BOTÓN",
+     "DE CONTACTO."
+    ],
+    "texto": "Tocalo desde tu celu, como lo haría un cliente. Es la forma más rápida de saber si el mensaje te llega.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿En qué te ayudo?",
+       "apoyo": "Escribinos",
+       "boton": "WHATSAPP",
+       "items": [
+        "Servicios",
+        "Contacto"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "REVISÁ 1",
+    "titulo": [
+     "¿ABRE TU CHAT",
+     "O UNO VACÍO?"
+    ],
+    "texto": "Si el número está mal o el chat no abre, el cliente no te escribe y vos ni te enterás.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Número equivocado?",
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "REVISÁ 2",
+    "titulo": [
+     "¿LLEGA CON UN",
+     "MENSAJE ARMADO?"
+    ],
+    "texto": "Un texto listo, como “Hola, quiero consultar”, le ahorra tiempo a los dos. Cambialo por lo que más te preguntan.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Hola, quiero consultar",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿LO PROBASTE",
+     "HOY?"
+    ],
+    "texto": "Si querés el botón bien armado en tu web, escribinos WEB y lo vemos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿En qué te ayudo?",
+       "apoyo": "Escribinos",
+       "boton": "WHATSAPP",
+       "items": [
+        "Servicios",
+        "Contacto"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "ticket",
+  "pasos": [
+   "CONSEJO",
+   "EL ERROR",
+   "LA FÓRMULA",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · CLARIDAD",
+    "titulo": [
+     "TU WEB EN",
+     "UNA FRASE."
+    ],
+    "texto": "Quien llega a tu web decide rápido si se queda. La primera frase tiene que decir qué hacés.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "QUÉ HACÉS",
+      "sub": "PARA QUIÉN"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL ERROR",
+    "titulo": [
+     "“BIENVENIDOS A",
+     "NUESTRA WEB”."
+    ],
+    "texto": "No dice nada. Quien llega no sabe si encontró lo que buscaba.",
+    "objetos": [
+     {
+      "o": "cartel",
+      "texto": "BIENVENIDOS",
+      "sub": "a nuestra web"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LA FÓRMULA",
+    "titulo": [
+     "QUÉ HACÉS,",
+     "PARA QUIÉN, DÓNDE."
+    ],
+    "texto": "Por ejemplo: “Estudio contable para comercios de Córdoba”. Corto, claro y con tu zona.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué hacés",
+       "Para quién",
+       "Dónde"
+      ]
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿LA TUYA LO",
+     "DICE?"
+    ],
+    "texto": "Revisala hoy. Si querés ayuda para escribirla y diseñarla, escribinos WEB. Guardá este post.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿Qué hacés?",
+       "apoyo": "Para quién y dónde",
+       "boton": "CONTACTAR",
+       "items": [
+        "Servicios",
+        "Zona"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "split",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Cafeterías",
+    "titulo": [
+     "BUSQUÉ TU CAFÉ.",
+     "NO TE ENCONTRÉ."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "ficha",
+      "texto": "BUSCANDO",
+      "sub": "CAFÉ CERCA"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "Abre Google",
+    "titulo": [
+     "MIRA LOS",
+     "RESULTADOS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "café cerca",
+       "items": [
+        {
+         "a": "Café A",
+         "b": "Fotos y mapa"
+        },
+        {
+         "a": "Café B",
+         "b": "Fotos y mapa"
+        },
+        {
+         "a": "Tu café",
+         "b": "Sin información",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El tuyo",
+    "titulo": [
+     "NO VE TU LOCAL",
+     "NI TUS FOTOS."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 2.8,
+    "fondo": "gris",
+    "chip": "Resultado",
+    "titulo": [
+     "VA AL QUE",
+     "SE VE."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "ficha",
+      "texto": "OTRO",
+      "sub": "CAFÉ"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "TU WEB TE",
+     "MUESTRA."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CAFÉ",
+       "sub": "Fotos · Mapa",
+       "pregunta": "¿Dónde estamos?",
+       "apoyo": "Pasá a tomar algo",
+       "boton": "CÓMO LLEGAR",
+       "items": [
+        "Fotos del local",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿QUIÉN TE ESTÁ",
+     "BUSCANDO?"
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "buscador",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Error común",
+    "titulo": [
+     "¿A NOMBRE DE",
+     "QUIÉN ESTÁ?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "ficha",
+      "texto": "TU DOMINIO",
+      "sub": ".com.ar"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "Lo que pasa",
+    "titulo": [
+     "LO REGISTRÓ",
+     "OTRA PERSONA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "tu-negocio.com.ar",
+       "items": [
+        {
+         "a": "Titular",
+         "b": "Otra persona",
+         "mal": true
+        },
+        {
+         "a": "Mail de aviso",
+         "b": "No es el tuyo",
+         "mal": true
+        },
+        {
+         "a": "Vencimiento",
+         "b": "Nadie lo mira",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El riesgo",
+    "titulo": [
+     "SI NO LO",
+     "RENUEVAN, SE CAE."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 2.8,
+    "fondo": "gris",
+    "chip": "Resultado",
+    "titulo": [
+     "TU DIRECCIÓN",
+     "NO ES TUYA."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Mi web no abre",
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "Qué hacer",
+    "titulo": [
+     "PEDÍ VER",
+     "EL TITULAR."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "tu dominio",
+       "items": [
+        {
+         "a": "Titular",
+         "b": "Vos"
+        },
+        {
+         "a": "Aviso de vencimiento",
+         "b": "A tu mail"
+        }
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LO REVISAMOS",
+     "JUNTOS?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "INICIO",
+   "EL PROBLEMA",
+   "LA SOLUCIÓN",
+   "LO QUE GANÁS",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "OFICIOS",
+    "titulo": [
+     "¿ME MANDÁS UNA",
+     "FOTO DEL CAÑO?"
+    ],
+    "texto": "Ir a ver cada trabajo lleva horas. Una foto del problema ya dice mucho.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Te mando foto",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "MIL MENSAJES",
+     "PARA UN PEDIDO."
+    ],
+    "texto": "Preguntar la dirección, qué pasó y cuándo podés ir. Todo por chat y a mano.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Dirección?",
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "LA SOLUCIÓN",
+    "titulo": [
+     "UN FORMULARIO",
+     "CON FOTOS."
+    ],
+    "texto": "El cliente cuenta qué pasa, sube una foto y deja su zona. Vos llegás con la información.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU SERVICIO",
+       "sub": "Pedí tu visita",
+       "pregunta": "¿Qué se rompió?",
+       "apoyo": "Subí una foto",
+       "boton": "ENVIAR",
+       "items": [
+        "Tu zona",
+        "Tu foto"
+       ]
+      }
+     },
+     {
+      "o": "herramienta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LO QUE GANÁS",
+    "titulo": [
+     "MENOS CHAT,",
+     "MÁS TRABAJO."
+    ],
+    "texto": "Los pedidos llegan ordenados y respondés con datos. Más tiempo para trabajar.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Pedido ordenado",
+       "Foto adjunta",
+       "Datos a mano"
+      ]
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿TE LO ARMAMOS?",
+     "ESCRIBINOS."
+    ],
+    "texto": "Hacemos webs y herramientas a medida para oficios. Guardá este post.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

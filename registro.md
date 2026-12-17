@@ -103,3 +103,13 @@
 - Reel2 (21:30 IG/TikTok), plano: comercio, error común, "Tu link en bio, ¿a dónde lleva?"
 - Descartadas: WhatsApp Zaps (filtración sin fuente oficial), caída Azure/Meta (causa sin confirmar; Meta ya usada el 14/12).
 - Pendiente: la dirección visual nueva semanal en ESTILOS (última: ticket, 13/12); serenautello.com y allendeposseabogado.com.ar siguen sin leerse.
+
+## 17/12 · salida/2026-12-17 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h (Meta AI avisos: nota de República Dominicana; Muse: lanzamiento en India; caída de Meta ya usada el 14/12): ambos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), revista: confianza, "Probá tu botón de contacto" (WhatsApp)
+- Consejo 18:00, ticket: claridad, "Tu web en una frase"
+- Reel (13:00 IG/TikTok), split: cafetería, pérdida de clientes, "Busqué tu café. No te encontré"
+- Carrusel (19:30 IG/TikTok), poster: oficios, ahorro de tiempo, "¿Me mandás una foto del caño?"
+- Reel2 (21:30 IG/TikTok), buscador: inmobiliaria, error común, "¿A nombre de quién está tu dominio?"
+- 19 URL raw en 200; upload_asset por URL OK. list_posts del 17/12 vacío antes de programar. En historias se quitaron objetos secundarios que se cortaban en 9:16.
+- Pendiente: dirección visual nueva semanal en ESTILOS (última: ticket, 13/12; vence ~20/12); serenautello.com y allendeposseabogado.com.ar sin leer: ángulo "trabajo publicado" pendiente.

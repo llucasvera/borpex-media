@@ -1,0 +1,691 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "LA NOTICIA",
+   "QUÉ VIERON",
+   "QUÉ SIGNIFICA",
+   "QUÉ HACER"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · MICROSOFT",
+    "titulo": [
+     "SE TRABÓ",
+     "MICROSOFT 365."
+    ],
+    "texto": "El jueves 17 de diciembre Microsoft informó que investigaba un problema que impedía iniciar sesión en varias apps de Microsoft 365.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "MICROSOFT 365",
+       "sub": "Mail · Archivos",
+       "pregunta": "Iniciar sesión",
+       "apoyo": "Algo salió mal",
+       "boton": "REINTENTAR",
+       "items": [
+        "Outlook",
+        "Archivos"
+       ]
+      }
+     },
+     {
+      "o": "ficha",
+      "texto": "MICROSOFT",
+      "sub": "365"
+     }
+    ],
+    "pie": "17/12/2026 · SEGÚN MICROSOFT"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ VIERON",
+    "titulo": [
+     "PEDÍA INICIAR",
+     "SESIÓN SIN FIN."
+    ],
+    "texto": "Los usuarios veían pedidos de inicio de sesión repetidos o un error 503. Los reportes llegaron de varios países.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Error 503",
+      "color": "rojo"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "QUÉ SIGNIFICA",
+    "titulo": [
+     "¿Y SI MAÑANA",
+     "NO ABRE?"
+    ],
+    "texto": "Si tu negocio trabaja con mail y archivos en la nube, un corte te frena el día. Conviene tener un plan B.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "No puedo entrar",
+      "color": "rojo"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "TENÉ UN",
+     "PLAN B."
+    ],
+    "texto": "Una web propia la controlás vos. Para revisar tus canales, escribinos WEB.",
+    "objetos": [
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · MICROSOFT",
+    "titulo": [
+     "SE TRABÓ",
+     "MICROSOFT 365."
+    ],
+    "texto": "El jueves 17 de diciembre Microsoft informó que investigaba un problema que impedía iniciar sesión en varias apps de Microsoft 365.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "MICROSOFT 365",
+       "sub": "Mail · Archivos",
+       "pregunta": "Iniciar sesión",
+       "apoyo": "Algo salió mal",
+       "boton": "REINTENTAR",
+       "items": [
+        "Outlook",
+        "Archivos"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ VIERON",
+    "titulo": [
+     "PEDÍA INICIAR",
+     "SESIÓN SIN FIN."
+    ],
+    "texto": "Los usuarios veían pedidos de inicio de sesión repetidos o un error 503. Los reportes llegaron de varios países.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Error 503",
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "QUÉ SIGNIFICA",
+    "titulo": [
+     "¿Y SI MAÑANA",
+     "NO ABRE?"
+    ],
+    "texto": "Si tu negocio trabaja con mail y archivos en la nube, un corte te frena el día. Conviene tener un plan B.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "No puedo entrar",
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "TENÉ UN",
+     "PLAN B."
+    ],
+    "texto": "Una web propia la controlás vos. Para revisar tus canales, escribinos WEB.",
+    "objetos": [
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "split",
+  "pasos": [
+   "CONSEJO",
+   "EL PROBLEMA",
+   "LA IDEA",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · PREGUNTAS",
+    "titulo": [
+     "TE PREGUNTAN",
+     "SIEMPRE LO MISMO."
+    ],
+    "texto": "Horarios, zona, formas de pago, cuánto tarda. Si lo respondés todos los días por mensaje, ya sabés qué va en tu web.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Hasta qué hora abren?",
+      "color": "violeta"
+     },
+     {
+      "o": "ficha",
+      "texto": "LAS MISMAS",
+      "sub": "PREGUNTAS"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "RESPONDER LO",
+     "MISMO, A MANO."
+    ],
+    "texto": "Cada respuesta repetida te saca tiempo de trabajo y hace esperar a quien escribe.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Cómo puedo pagar?",
+      "color": "rojo"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Hasta qué hora abren?",
+      "color": "rojo"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LA IDEA",
+    "titulo": [
+     "ANOTÁ LAS 5",
+     "MÁS REPETIDAS."
+    ],
+    "texto": "Mirá tus últimos chats y anotá las preguntas que más aparecen. Esas respuestas van en tu web, claras y cortas.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Horarios",
+       "Zona y envíos",
+       "Formas de pago"
+      ]
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿YA LAS TENÉS",
+     "ESCRITAS?"
+    ],
+    "texto": "Si querés que tu web conteste por vos, escribinos WEB. Guardá este post.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Preguntas frecuentes",
+       "pregunta": "¿Dudas?",
+       "apoyo": "Acá está la respuesta",
+       "boton": "VER",
+       "items": [
+        "Horarios",
+        "Pagos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "chat",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Abogados",
+    "titulo": [
+     "ESCRIBÍ A 3",
+     "ESTUDIOS."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "ficha",
+      "texto": "3 MENSAJES",
+      "sub": "ENVIADOS"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Los mensajes",
+    "titulo": [
+     "UNO ME",
+     "RESPONDIÓ."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "mensajes",
+       "items": [
+        {
+         "a": "Estudio A",
+         "b": "Respondió"
+        },
+        {
+         "a": "Estudio B",
+         "b": "Sin respuesta",
+         "mal": true
+        },
+        {
+         "a": "Estudio C",
+         "b": "Sin respuesta",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "Los otros dos",
+    "titulo": [
+     "LOS OTROS DOS",
+     "QUEDARON AFUERA."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "El motivo",
+    "titulo": [
+     "TENÍA FORMULARIO",
+     "EN SU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "ficha",
+      "texto": "ESTUDIO A",
+      "sub": "CONSULTA ONLINE"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "TU WEB",
+     "CAPTA AL CLIENTE."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "consultas nuevas",
+       "items": [
+        {
+         "a": "Caso laboral",
+         "b": "Nuevo"
+        },
+        {
+         "a": "Sucesión",
+         "b": "Nuevo"
+        },
+        {
+         "a": "Contrato",
+         "b": "Nuevo"
+        }
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿QUIÉN TE",
+     "ESTÁ ESCRIBIENDO?"
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Tip · odontólogos",
+    "titulo": [
+     "ANTES DE PEDIR",
+     "TURNO, BUSCA."
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "lupa"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3.4,
+    "fondo": "violeta",
+    "chip": "Tres cosas",
+    "titulo": [
+     "TRES COSAS",
+     "RÁPIDAS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "el paciente busca",
+       "items": [
+        {
+         "a": "Dirección",
+         "b": "Cómo llegar"
+        },
+        {
+         "a": "Horarios",
+         "b": "Días y horas"
+        },
+        {
+         "a": "Turno",
+         "b": "Por WhatsApp"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "Si falta una",
+    "titulo": [
+     "SI FALTA UNA,",
+     "PUEDE ELEGIR OTRO."
+    ],
+    "objetos": [
+     {
+      "o": "muela",
+      "animo": "mal"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 2.8,
+    "fondo": "gris",
+    "chip": "El orden",
+    "titulo": [
+     "LO ESENCIAL,",
+     "ARRIBA DE TODO."
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "ficha",
+      "texto": "ARRIBA",
+      "sub": "LO ESENCIAL"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "TU WEB LO",
+     "TIENE A MANO."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CONSULTORIO",
+       "sub": "Horarios · Mapa",
+       "pregunta": "¿Turno?",
+       "apoyo": "Escribinos por WhatsApp",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Cómo llegar",
+        "Horarios"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TU WEB LAS TIENE?"
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "PREGUNTA",
+   "EL CHAT",
+   "EL COSTO",
+   "LA SOLUCIÓN",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "18:40",
+    "titulo": [
+     "¿QUEDAN LUGARES",
+     "A LAS 19?"
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Quedan lugares a las 19?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EL CHAT",
+    "titulo": [
+     "LA MISMA",
+     "PREGUNTA."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Y mañana a las 8?",
+      "color": "violeta"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Hay clase de hoy?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL COSTO",
+    "titulo": [
+     "CONTESTAR A",
+     "MANO CANSA."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "ficha",
+      "texto": "A MANO",
+      "sub": "TODO EL DÍA"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "pie": "TIEMPO QUE NO ENTRENÁS"
+   },
+   {
+    "fondo": "lima",
+    "chip": "CON WEB",
+    "titulo": [
+     "EL SOCIO",
+     "RESERVA SOLO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU GIMNASIO",
+       "sub": "Clases · Horarios",
+       "pregunta": "¿Clase hoy?",
+       "apoyo": "Elegí tu horario",
+       "boton": "RESERVAR",
+       "items": [
+        "Hoy 19:00",
+        "Hoy 20:00"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "titulo": [
+     "MENOS CHAT,",
+     "MÁS CLASES."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

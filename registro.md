@@ -113,3 +113,12 @@
 - Reel2 (21:30 IG/TikTok), buscador: inmobiliaria, error común, "¿A nombre de quién está tu dominio?"
 - 19 URL raw en 200; upload_asset por URL OK. list_posts del 17/12 vacío antes de programar. En historias se quitaron objetos secundarios que se cortaban en 9:16.
 - Pendiente: dirección visual nueva semanal en ESTILOS (última: ticket, 13/12; vence ~20/12); serenautello.com y allendeposseabogado.com.ar sin leer: ángulo "trabajo publicado" pendiente.
+
+## 18/12 · salida/2026-12-18 · PROGRAMADO (12 publicaciones)
+- Noticia + historia (09:00, 09:05-09:20), poster: Microsoft 365 falla de inicio de sesión del 17/12 (login repetido o error 503) · arepatecnologica.com/microsoft-365-falla-inicio-sesion-17-diciembre/ (17/12) · kchcomunicacion.com/2026/12/17/microsoft-365-sufre-caida-global-que-afecta-a-espana-y-otros-paises/ (17/12). Ninguna fuente menciona Argentina ni causa: no se afirma impacto local, causa ni resolución.
+- 18:00, split: consejo (sin segunda noticia verificable de 48 h), ahorro de tiempo, "Te preguntan siempre lo mismo" (preguntas frecuentes en la web)
+- Reel (13:00 IG/TikTok), chat: abogado, pérdida de clientes, "Escribí a 3 estudios"
+- Carrusel (19:30 IG/TikTok), revista: gimnasio, ahorro de tiempo, "¿Quedan lugares a las 19?"
+- Reel2 (21:30 IG/TikTok), gigante: odontólogo, tip, "Antes de pedir turno, tu paciente busca esto"
+- 19 URL raw en 200; list_posts del 18/12 vacío antes de programar; upload_asset por URL OK.
+- Estilos de reels de hoy: chat y gigante (evitar en 19-20/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: ticket, 13/12; vencida); serenautello.com y allendeposseabogado.com.ar siguen sin leerse.

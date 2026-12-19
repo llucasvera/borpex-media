@@ -122,3 +122,14 @@
 - Reel2 (21:30 IG/TikTok), gigante: odontólogo, tip, "Antes de pedir turno, tu paciente busca esto"
 - 19 URL raw en 200; list_posts del 18/12 vacío antes de programar; upload_asset por URL OK.
 - Estilos de reels de hoy: chat y gigante (evitar en 19-20/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: ticket, 13/12; vencida); serenautello.com y allendeposseabogado.com.ar siguen sin leerse.
+
+## 19/12 · salida/2026-12-19 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable de 48 h para Argentina (lo más reciente hallado: 15-16/12; La Nación leída hasta el 17/12 06:22 UTC): ambos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), collage/poster: celular, "¿Tu web abre lento en el cel?" (sin cifras)
+- Consejo 18:00, plano: antes de contratar, cómo trabajamos, "Antes de pagar una web, preguntá esto"
+- Reel (13:00 IG/TikTok), poster: inmobiliaria, confianza, "Buscó tu inmobiliaria"
+- Carrusel (19:30 IG/TikTok), chat: contador, pérdida de clientes, "¿Atienden monotributistas?"
+- Reel2 (21:30 IG/TikTok), revista: oficios, mito, "Con el boca a boca alcanza"
+- 19 URL raw en 200; list_posts del 19/12 vacío antes de programar; upload_asset por URL OK; reels con thumbnailOffset 0.
+- Estilos de reels de hoy: poster y revista (evitar en 20-21/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: ticket, 13/12; vencida); serenautello.com y allendeposseabogado.com.ar sin leer.
+- add_repo no disponible en la sesión: el repo ya estaba clonado y el push a main funcionó.

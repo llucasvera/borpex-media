@@ -1,0 +1,698 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "collage",
+  "pasos": [
+   "CONSEJO",
+   "EL PROBLEMA",
+   "LA PRUEBA",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · CELULAR",
+    "titulo": [
+     "¿TU WEB ABRE",
+     "LENTO EN EL CEL?"
+    ],
+    "texto": "Muchos clientes te buscan desde el celular, a veces con señal floja. Si tu web tarda en abrir, pueden elegir otra.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Cargando…",
+       "pregunta": "…",
+       "apoyo": "Un momento",
+       "boton": "ESPERAR",
+       "items": [
+        "Menú",
+        "Fotos"
+       ]
+      }
+     },
+     {
+      "o": "ficha",
+      "texto": "¿CUÁNTO",
+      "sub": "TARDA?"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "SI TARDA,",
+     "SE VAN."
+    ],
+    "texto": "Quien busca algo urgente no espera. Abre otra opción y tu negocio queda afuera sin que te enteres.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Esto no carga",
+      "color": "rojo"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LA PRUEBA",
+    "titulo": [
+     "PROBALA",
+     "SIN WIFI."
+    ],
+    "texto": "Abrila en tu celular con datos móviles. Fijate cuánto tarda y si el botón de contacto se ve enseguida.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Con datos móviles",
+       "Fotos livianas",
+       "Botón a la vista"
+      ]
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿SE ABRE",
+     "RÁPIDO?"
+    ],
+    "texto": "Si tarda o se ve mal, la revisamos con vos. Escribinos WEB. Guardá este post.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Rápida · Clara",
+       "pregunta": "¿Qué buscás?",
+       "apoyo": "Todo a mano",
+       "boton": "CONTACTAR",
+       "items": [
+        "Servicios",
+        "Mapa"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · CELULAR",
+    "titulo": [
+     "¿TU WEB ABRE",
+     "LENTO EN EL CEL?"
+    ],
+    "texto": "Muchos clientes te buscan desde el celular, a veces con señal floja. Si tu web tarda en abrir, pueden elegir otra.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Cargando…",
+       "pregunta": "…",
+       "apoyo": "Un momento",
+       "boton": "ESPERAR",
+       "items": [
+        "Menú",
+        "Fotos"
+       ]
+      }
+     },
+     {
+      "o": "ficha",
+      "texto": "¿CUÁNTO",
+      "sub": "TARDA?"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "SI TARDA,",
+     "SE VAN."
+    ],
+    "texto": "Quien busca algo urgente no espera. Abre otra opción y tu negocio queda afuera sin que te enteres.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Esto no carga",
+      "color": "rojo"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LA PRUEBA",
+    "titulo": [
+     "PROBALA",
+     "SIN WIFI."
+    ],
+    "texto": "Abrila en tu celular con datos móviles. Fijate cuánto tarda y si el botón de contacto se ve enseguida.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Con datos móviles",
+       "Fotos livianas",
+       "Botón a la vista"
+      ]
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿SE ABRE",
+     "RÁPIDO?"
+    ],
+    "texto": "Si tarda o se ve mal, la revisamos con vos. Escribinos WEB. Guardá este post.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Rápida · Clara",
+       "pregunta": "¿Qué buscás?",
+       "apoyo": "Todo a mano",
+       "boton": "CONTACTAR",
+       "items": [
+        "Servicios",
+        "Mapa"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "plano",
+  "pasos": [
+   "CONSEJO",
+   "LAS 3",
+   "SEÑAL DE ALERTA",
+   "BORPEX"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · CONTRATAR",
+    "titulo": [
+     "ANTES DE PAGAR",
+     "UNA WEB, PREGUNTÁ."
+    ],
+    "texto": "Tres preguntas simples te ahorran problemas después. Hacelas antes de aceptar cualquier presupuesto.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "3 PREGUNTAS",
+      "sub": "ANTES DE PAGAR"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LAS 3 PREGUNTAS",
+    "titulo": [
+     "¿QUÉ INCLUYE?",
+     "PEDILO ESCRITO."
+    ],
+    "texto": "Qué incluye y qué no, si podés cambiar textos y fotos vos, y a nombre de quién queda tu dominio.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "¿Qué incluye?",
+       "¿La edito yo?",
+       "¿Es todo mío?"
+      ]
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "SEÑAL DE ALERTA",
+    "titulo": [
+     "SI DUDAN,",
+     "DESCONFIÁ."
+    ],
+    "texto": "Si no te responden claro o no quieren ponerlo por escrito, mejor seguí buscando.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Después vemos",
+      "color": "rojo"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "PREGUNTAMOS",
+     "PRIMERO."
+    ],
+    "texto": "Primero entendemos tu negocio; después diseñamos. Escribinos WEB y lo charlamos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Inmobiliarias",
+    "titulo": [
+     "BUSCÓ TU",
+     "INMOBILIARIA."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Lo que vio",
+    "titulo": [
+     "SOLO UN PERFIL",
+     "DE INSTAGRAM."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "tu inmobiliaria",
+       "items": [
+        {
+         "a": "Fotos",
+         "b": "Se ven"
+        },
+        {
+         "a": "Zonas y precios",
+         "b": "No figuran",
+         "mal": true
+        },
+        {
+         "a": "Cómo contactarte",
+         "b": "No figura",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "La duda",
+    "titulo": [
+     "NO SABE SI",
+     "PUEDE CONFIAR."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "La otra",
+    "titulo": [
+     "OTRA SÍ TENÍA",
+     "SU WEB."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "ficha",
+      "texto": "OTRA INMOBILIARIA",
+      "sub": "CON SU WEB"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "TU WEB DA",
+     "CONFIANZA."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU INMOBILIARIA",
+       "sub": "Propiedades · Contacto",
+       "pregunta": "¿Buscás casa?",
+       "apoyo": "Mirá las opciones",
+       "boton": "VER CASAS",
+       "items": [
+        "Casa 3 amb.",
+        "Depto 2 amb."
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿QUÉ VE QUIEN",
+     "TE BUSCA?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "revista",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Mito",
+    "titulo": [
+     "«CON EL BOCA",
+     "A BOCA ALCANZA»"
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "ficha",
+      "texto": "BOCA A BOCA",
+      "sub": "FUNCIONA"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Es cierto",
+    "titulo": [
+     "TE RECOMIENDAN",
+     "Y TE LLAMAN."
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "ficha",
+      "texto": "RECOMENDADO",
+      "sub": "POR UN VECINO"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Pero antes",
+    "titulo": [
+     "ANTES DE LLAMAR,",
+     "TE BUSCAN."
+    ],
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "herramienta"
+     }
+    ]
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "El problema",
+    "titulo": [
+     "NO ENCUENTRAN",
+     "NADA TUYO."
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "BOCA A BOCA",
+     "+ TU WEB."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU OFICIO",
+       "sub": "Trabajos · Contacto",
+       "pregunta": "¿Necesitás arreglo?",
+       "apoyo": "Pedí tu visita",
+       "boton": "PEDIR VISITA",
+       "items": [
+        "Fotos de obras",
+        "WhatsApp"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TE ENCUENTRAN",
+     "CUANDO TE BUSCAN?"
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "chat",
+  "pasos": [
+   "PREGUNTA",
+   "SIN RESPUESTA",
+   "EL COSTO",
+   "LA SOLUCIÓN",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "21:10",
+    "titulo": [
+     "¿ATIENDEN",
+     "MONOTRIBUTISTAS?"
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Atienden monotributistas?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EL ESTUDIO",
+    "titulo": [
+     "NADIE",
+     "RESPONDE."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Te escribo mañana",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL COSTO",
+    "titulo": [
+     "ESE CLIENTE",
+     "BUSCÓ A OTRO."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "ficha",
+      "texto": "1 CONSULTA",
+      "sub": "PERDIDA"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "pie": "NADIE SE ENTERÓ"
+   },
+   {
+    "fondo": "lima",
+    "chip": "CON WEB",
+    "titulo": [
+     "LA RESPUESTA",
+     "YA ESTÁ."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿Sos monotributista?",
+       "apoyo": "Pedí tu consulta",
+       "boton": "CONSULTAR",
+       "items": [
+        "Monotributo",
+        "Consulta online"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "titulo": [
+     "QUE NO SE VAYA",
+     "SIN CONTESTAR."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

@@ -1,0 +1,654 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "LA NOTICIA",
+   "QUÉ SE SABE",
+   "QUÉ HACER",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · GOOGLE",
+    "titulo": [
+     "GOOGLE LIMITA",
+     "LOS RESULTADOS."
+    ],
+    "texto": "Desde el 16 de diciembre, quien busca en una computadora sin iniciar sesión ve solo 30 resultados, en tres páginas. Para seguir, Google pide iniciar sesión.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "30",
+      "sub": "RESULTADOS"
+     }
+    ],
+    "pie": "DETECTADO EL 16/12/2026"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ SE SABE",
+    "titulo": [
+     "SE VIO EN",
+     "COMPUTADORA."
+    ],
+    "texto": "Pasa también en incógnito; en celular, por ahora, no se detectó. Google dijo que protege sus servicios del spam y el abuso, y no aclaró en qué países aplica.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Iniciá sesión para ver más",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "BUSCÁ TU",
+     "NEGOCIO."
+    ],
+    "texto": "Si tu web aparece después del puesto 30, quien busca sin sesión tendría que dar un paso más para verla. Probalo como lo haría un cliente.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Buscá tu rubro y zona",
+       "Mirá en qué puesto salís",
+       "Datos al día"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿TE ENCUENTRAN",
+     "EN GOOGLE?"
+    ],
+    "texto": "Si querés, miramos cómo se ve tu web cuando te buscan. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · GOOGLE",
+    "titulo": [
+     "GOOGLE LIMITA",
+     "LOS RESULTADOS."
+    ],
+    "texto": "Desde el 16 de diciembre, quien busca en una computadora sin iniciar sesión ve solo 30 resultados, en tres páginas. Para seguir, Google pide iniciar sesión.",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ],
+    "pie": "DETECTADO EL 16/12/2026"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ SE SABE",
+    "titulo": [
+     "SE VIO EN",
+     "COMPUTADORA."
+    ],
+    "texto": "Pasa también en incógnito; en celular, por ahora, no se detectó. Google dijo que protege sus servicios del spam y el abuso, y no aclaró en qué países aplica.",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "BUSCÁ TU",
+     "NEGOCIO."
+    ],
+    "texto": "Si tu web aparece después del puesto 30, quien busca sin sesión tendría que dar un paso más para verla. Probalo como lo haría un cliente.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Buscá tu rubro y zona",
+       "Mirá en qué puesto salís",
+       "Datos al día"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿TE ENCUENTRAN",
+     "EN GOOGLE?"
+    ],
+    "texto": "Si querés, miramos cómo se ve tu web cuando te buscan. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "plano",
+  "pasos": [
+   "CONSEJO",
+   "EL CAMBIO",
+   "LA FIRMA",
+   "BORPEX"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · CONFIANZA",
+    "titulo": [
+     "¿TU MAIL ES",
+     "DE GMAIL?"
+    ],
+    "texto": "Un presupuesto enviado desde un mail personal funciona. Uno con el nombre de tu negocio se ve más profesional.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "@GMAIL.COM",
+      "sub": "MAIL PERSONAL"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EL CAMBIO",
+    "titulo": [
+     "MAIL CON",
+     "TU DOMINIO."
+    ],
+    "texto": "Con tu dominio, el mail lleva el nombre de tu negocio. Quien lo recibe sabe de dónde viene.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "consultas@tunegocio.com",
+      "color": "violeta"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "LA FIRMA",
+    "titulo": [
+     "FIRMÁ CON",
+     "TU WEB."
+    ],
+    "texto": "Sumá a tu firma el nombre del negocio, la web y el WhatsApp. Cada mail que mandás es una vitrina chica.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Nombre del negocio",
+       "Link a tu web",
+       "WhatsApp"
+      ]
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿TU NEGOCIO",
+     "SE VE PROLIJO?"
+    ],
+    "texto": "Armamos tu web y tu imagen con tu nombre. Escribinos WEB y lo charlamos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "collage",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Comercios",
+    "titulo": [
+     "¿ES DE FIAR",
+     "ESTA TIENDA?"
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Lo que ve",
+    "titulo": [
+     "SOLO FOTOS",
+     "SUELTAS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "tu tienda",
+       "items": [
+        {
+         "a": "Fotos",
+         "b": "Se ven"
+        },
+        {
+         "a": "Medios de pago",
+         "b": "No figuran",
+         "mal": true
+        },
+        {
+         "a": "Envíos y cambios",
+         "b": "No figuran",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "La duda",
+    "titulo": [
+     "NO SABE CÓMO",
+     "COMPRAR."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "La otra",
+    "titulo": [
+     "COMPRA EN",
+     "OTRA TIENDA."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "OTRA TIENDA",
+      "sub": "CON TODO CLARO"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "TODO CLARO,",
+     "SE ANIMA."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU TIENDA",
+       "sub": "Productos · Envíos",
+       "pregunta": "¿Qué buscás?",
+       "apoyo": "Elegí y pedí",
+       "boton": "VER PRODUCTOS",
+       "items": [
+        "Más vendidos",
+        "Novedades"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE ANIMAN",
+     "A COMPRARTE?"
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "gigante",
+  "pasos": [
+   "PREGUNTA",
+   "EL TEMOR",
+   "EL PROBLEMA",
+   "LA SOLUCIÓN",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "CONSULTORIO",
+    "titulo": [
+     "«¿Y SI NO SÉ",
+     "ACTUALIZARLA?»"
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Y si no sé actualizarla?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EL TEMOR",
+    "titulo": [
+     "CAMBIA EL",
+     "HORARIO."
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "ficha",
+      "texto": "NUEVO HORARIO",
+      "sub": "¿QUIÉN LO CAMBIA?"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "LA WEB DICE",
+     "OTRA COSA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "CONSULTORIO",
+       "sub": "Horario viejo",
+       "pregunta": "¿Atienden hoy?",
+       "apoyo": "No figura",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Horarios viejos",
+        "Sin novedades"
+       ]
+      }
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "LA SOLUCIÓN",
+    "titulo": [
+     "NO TENÉS QUE",
+     "SABER."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "CONSULTORIO",
+       "sub": "Horarios al día",
+       "pregunta": "¿Cuándo atienden?",
+       "apoyo": "Todo actualizado",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Horarios",
+        "Mapa"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "TU WEB AL DÍA."
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "ticket",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Error común",
+    "titulo": [
+     "TU MENÚ ES",
+     "UNA FOTO."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "ficha",
+      "texto": "MENÚ.JPG",
+      "sub": "NO SE LEE"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "En el celu",
+    "titulo": [
+     "HAY QUE",
+     "HACER ZOOM."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "menú.jpg",
+       "items": [
+        {
+         "a": "Letra",
+         "b": "Muy chica",
+         "mal": true
+        },
+        {
+         "a": "Precios",
+         "b": "Hay que ampliar",
+         "mal": true
+        },
+        {
+         "a": "Buscar un plato",
+         "b": "No se puede",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3.4,
+    "fondo": "rojo",
+    "chip": "El problema",
+    "titulo": [
+     "SE CANSA",
+     "Y SE VA."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "La opción",
+    "titulo": [
+     "OTRO CAFÉ",
+     "LO TIENE CLARO."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "ficha",
+      "texto": "OTRO CAFÉ",
+      "sub": "MENÚ LEGIBLE"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "MENÚ EN",
+     "TU WEB."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CAFÉ",
+       "sub": "Menú · Horarios",
+       "pregunta": "¿Qué se te antoja?",
+       "apoyo": "Mirá el menú",
+       "boton": "VER MENÚ",
+       "items": [
+        "Cafés",
+        "Medialunas"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE LEE",
+     "TU MENÚ?"
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

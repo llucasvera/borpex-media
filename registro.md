@@ -133,3 +133,13 @@
 - 19 URL raw en 200; list_posts del 19/12 vacío antes de programar; upload_asset por URL OK; reels con thumbnailOffset 0.
 - Estilos de reels de hoy: poster y revista (evitar en 20-21/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: ticket, 13/12; vencida); serenautello.com y allendeposseabogado.com.ar sin leer.
 - add_repo no disponible en la sesión: el repo ya estaba clonado y el push a main funcionó.
+
+## 20/12 · salida/2026-12-20 · PROGRAMADO (12 publicaciones)
+- Noticia + historia (09:00, 09:05-09:20), poster: Google muestra solo 30 resultados (3 páginas) en escritorio sin sesión, detectado el 16/12 · rigolco.com/noticias/google-inicio-sesion-pagina-3-resultados/ · que.es/2026/12/19/google-busqueda-anonima-cambio-28-anos/ · quintafuerza.mx/tecnologia/google-limitara-busquedas-usuarios-que-no-inicien-sesion (19/12). Fuentes primarias (Search Engine Roundtable, Android Authority) no se pudieron abrir (permiso sin responder): no se afirma alcance por país ni permanencia.
+- 18:00, plano: consejo (sin segunda noticia verificable), confianza, "¿Tu mail es de Gmail?" (mail con dominio y firma)
+- Reel (13:00 IG/TikTok), collage: comercio, confianza, "¿Es de fiar esta tienda?"
+- Carrusel (19:30 IG/TikTok), gigante: odontólogo, objeción, "¿Y si no sé actualizarla?"
+- Reel2 (21:30 IG/TikTok), ticket: cafetería, error común, "Tu menú es una foto"
+- 19 URL raw en 200; list_posts del 20/12 vacío antes de programar; upload_asset por URL OK; reels con thumbnailOffset 0.
+- Estilos de reels de hoy: collage y ticket (evitar en 21-22/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: ticket, 13/12; vencida); serenautello.com y allendeposseabogado.com.ar sin leer: ángulo "trabajo publicado" pendiente.
+- add_repo no disponible: repo ya clonado, push a main OK.

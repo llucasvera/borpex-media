@@ -143,3 +143,11 @@
 - 19 URL raw en 200; list_posts del 20/12 vacío antes de programar; upload_asset por URL OK; reels con thumbnailOffset 0.
 - Estilos de reels de hoy: collage y ticket (evitar en 21-22/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: ticket, 13/12; vencida); serenautello.com y allendeposseabogado.com.ar sin leer: ángulo "trabajo publicado" pendiente.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 21/12 · salida/2026-12-21 · GENERADO
+- Noticia + historia (09:00, 09:05-09:20), split: falso envío de Navidad que roba la cuenta de WhatsApp · red43.com.ar (20/12) · cipo360.com.ar (20/12)
+- 18:00, agenda (dirección nueva): consejo (Google core update terminó el 18/12, fuera de 48 h), rediseño, "Anotá tres cosas"
+- Reel (13:00), buscador: comercio, pérdida de clientes, "Falta un regalo, son las 23"
+- Carrusel (19:30), plano: gimnasio, "¿Listo para enero?"
+- Reel2 (21:30), chat: peluquería, ahorro de tiempo, "¿Tenés lugar esta semana?" (objeto nuevo: tijera)
+- Estilos de reels de hoy: buscador y chat (evitar 22-23/12). allendeposseabogado.com.ar: permiso de lectura sin responder; "trabajo publicado" sigue pendiente.

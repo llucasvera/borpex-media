@@ -1,7 +1,7 @@
 """python motion/validar.py salida/FECHA/dia.json  -> sale con error si una pieza no se puede publicar"""
 import sys,json
 d=json.load(open(sys.argv[1]));E=[]
-EST='poster revista plano chat collage gigante split buscador ticket'.split()
+EST='poster revista plano chat collage gigante split buscador ticket agenda'.split()
 usados={}
 for k,p in d.items():
     st=p.get('estilo')

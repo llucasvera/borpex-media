@@ -38,7 +38,7 @@ Antes de idear, leer registro.md. No repetir en 14 días: idea, gancho, rubro co
 - El nombre de la empresa va grande en la portada (chip y ficha 3D). No dibujar ni copiar logotipos.
 
 ## Variedad visual (nada debe parecer plantilla)
-- Cada pieza lleva "estilo": poster, revista, plano, chat, collage, gigante, split, buscador o ticket. La historia usa el de su noticia.
+- Cada pieza lleva "estilo": poster, revista, plano, chat, collage, gigante, split, buscador, ticket o agenda. La historia usa el de su noticia.
 - No repetir estilo en el mismo día ni usar en reels un estilo de los reels de los 2 días anteriores (anotarlo en registro.md).
 - Variar además objetos, cantidad de escenas, ritmo, fondos y forma del gancho (pregunta, dato, diálogo, búsqueda).
 - Cada semana crear al menos una dirección nueva en ESTILOS (motion/motor.js), distinta en composición y tipografía; sumarla a validar.py y a esta lista.

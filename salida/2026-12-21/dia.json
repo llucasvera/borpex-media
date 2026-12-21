@@ -1,0 +1,693 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "split",
+  "pasos": [
+   "LA ALERTA",
+   "CÓMO ES",
+   "QUÉ HACER",
+   "TU NEGOCIO"
+  ],
+  "escenas": [
+   {
+    "fondo": "rojo",
+    "chip": "NOTICIA · WHATSAPP",
+    "titulo": [
+     "TE PIDEN UN",
+     "CÓDIGO. OJO."
+    ],
+    "texto": "Con la excusa de un envío de Navidad, se hacen pasar por un correo y piden un código de seis dígitos. Es el que da acceso a tu WhatsApp.",
+    "pie": "NOTAS DEL 20/12/2026",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Pasame el código del envío",
+      "color": "blanco"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "CÓMO FUNCIONA",
+    "titulo": [
+     "CON ESE CÓDIGO",
+     "TE LO SACAN."
+    ],
+    "texto": "Toman la cuenta y escriben a familiares y conocidos pidiendo transferencias urgentes. Con tu nombre.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "llamada",
+       "items": [
+        {
+         "a": "Envío pendiente",
+         "b": "La excusa",
+         "mal": true
+        },
+        {
+         "a": "Código por SMS",
+         "b": "Es de WhatsApp",
+         "mal": true
+        },
+        {
+         "a": "Piden plata",
+         "b": "A tus contactos",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "NO LO DICTES.",
+     "NUNCA."
+    ],
+    "texto": "Activá la verificación en dos pasos en Ajustes, Cuenta. Si dudás, cortá y consultá el envío en el sitio oficial.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "No compartas códigos",
+       "Verificación en 2 pasos",
+       "Cortá y verificá"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "TU NEGOCIO",
+    "titulo": [
+     "AVISALE A",
+     "TU EQUIPO."
+    ],
+    "texto": "Quien atiende el WhatsApp del negocio tiene que saberlo. Guardá este post y pasáselo hoy.",
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "check"
+     },
+     {
+      "o": "ficha",
+      "texto": "2 PASOS",
+      "sub": "ACTIVADOS"
+     }
+    ]
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "split",
+  "escenas": [
+   {
+    "fondo": "rojo",
+    "chip": "NOTICIA · WHATSAPP",
+    "titulo": [
+     "TE PIDEN UN",
+     "CÓDIGO. OJO."
+    ],
+    "texto": "Con la excusa de un envío de Navidad, se hacen pasar por un correo y piden un código de seis dígitos. Es el que da acceso a tu WhatsApp.",
+    "pie": "NOTAS DEL 20/12/2026",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "Pasame el código del envío",
+      "color": "blanco"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "CÓMO FUNCIONA",
+    "titulo": [
+     "CON ESE CÓDIGO",
+     "TE LO SACAN."
+    ],
+    "texto": "Toman la cuenta y escriben a familiares y conocidos pidiendo transferencias urgentes. Con tu nombre.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "llamada",
+       "items": [
+        {
+         "a": "Envío pendiente",
+         "b": "La excusa",
+         "mal": true
+        },
+        {
+         "a": "Código por SMS",
+         "b": "Es de WhatsApp",
+         "mal": true
+        },
+        {
+         "a": "Piden plata",
+         "b": "A tus contactos",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "NO LO DICTES.",
+     "NUNCA."
+    ],
+    "texto": "Activá la verificación en dos pasos en Ajustes, Cuenta. Si dudás, cortá y consultá el envío en el sitio oficial.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "No compartas códigos",
+       "Verificación en 2 pasos",
+       "Cortá y verificá"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "TU NEGOCIO",
+    "titulo": [
+     "AVISALE A",
+     "TU EQUIPO."
+    ],
+    "texto": "Quien atiende el WhatsApp del negocio tiene que saberlo. Guardá este post y pasáselo hoy.",
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "check"
+     }
+    ]
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "agenda",
+  "pasos": [
+   "CONSEJO",
+   "UNO",
+   "DOS",
+   "TRES",
+   "BORPEX"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "Antes de rediseñar",
+    "titulo": [
+     "ANOTÁ TRES",
+     "COSAS."
+    ],
+    "texto": "¿Pensás renovar tu web en 2027? Antes de elegir colores, respondé esto.",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Uno",
+    "titulo": [
+     "¿QUÉ QUERÉS",
+     "QUE HAGAN?"
+    ],
+    "texto": "Elegí una acción principal. La web se diseña alrededor de eso.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Que te escriban",
+       "Que pidan turno",
+       "Que compren"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Dos",
+    "titulo": [
+     "¿QUÉ TE",
+     "PREGUNTAN?"
+    ],
+    "texto": "Las preguntas que se repiten tienen que estar respondidas a la vista.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Cuánto tarda? ¿Dónde están?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Tres",
+    "titulo": [
+     "¿QUÉ FALLA",
+     "HOY?"
+    ],
+    "texto": "Datos viejos, botones que no andan, pantallas que no se leen en el celu. Anotalo todo.",
+    "objetos": [
+     {
+      "o": "equis"
+     },
+     {
+      "o": "ficha",
+      "texto": "HOY",
+      "sub": "LO QUE TRABA"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "PREGUNTAMOS",
+     "PRIMERO."
+    ],
+    "texto": "Con esas tres respuestas arrancamos. Guardá este post.",
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "check"
+     }
+    ]
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "buscador",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Comercios",
+    "titulo": [
+     "FALTA UN REGALO",
+     "SON LAS 23."
+    ],
+    "dur": 3,
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "luna"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "regalo cerca mío",
+     "¿QUÉ TENÉS?"
+    ],
+    "dur": 3,
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Tu comercio",
+    "titulo": [
+     "tu tienda",
+     "NO SE VE NADA."
+    ],
+    "dur": 3.4,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "tu tienda",
+       "items": [
+        {
+         "a": "Productos",
+         "b": "No figuran",
+         "mal": true
+        },
+        {
+         "a": "Horarios",
+         "b": "No figuran",
+         "mal": true
+        },
+        {
+         "a": "Cómo pedir",
+         "b": "No figura",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Entonces",
+    "titulo": [
+     "otra tienda",
+     "COMPRA AHÍ."
+    ],
+    "dur": 3,
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "OTRA TIENDA",
+      "sub": "SE VE TODO"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "tu tienda web",
+     "ABIERTA SIEMPRE."
+    ],
+    "dur": 3.8,
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU TIENDA",
+       "sub": "Catálogo · Pedidos",
+       "pregunta": "¿Qué regalás?",
+       "apoyo": "Elegí de noche",
+       "boton": "PEDIR",
+       "items": [
+        "Ideas de regalo",
+        "Retiro y envíos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "tu tienda online",
+     "¿LA ARMAMOS?"
+    ],
+    "dur": 3,
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "tienda"
+     }
+    ]
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "plano",
+  "pasos": [
+   "PREGUNTA",
+   "BÚSQUEDA",
+   "PROBLEMA",
+   "SOLUCIÓN",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "Gimnasios",
+    "titulo": [
+     "¿LISTO PARA",
+     "ENERO?"
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "La búsqueda",
+    "titulo": [
+     "ALGUIEN QUIERE",
+     "ARRANCAR."
+    ],
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "gimnasio cerca mío",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El problema",
+    "titulo": [
+     "NO ENCUENTRA",
+     "TUS HORARIOS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "tu gimnasio",
+       "items": [
+        {
+         "a": "Horarios",
+         "b": "No figuran",
+         "mal": true
+        },
+        {
+         "a": "Actividades",
+         "b": "No figuran",
+         "mal": true
+        },
+        {
+         "a": "Cómo probar",
+         "b": "No figura",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "TODO EN UNA",
+     "PÁGINA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU GIMNASIO",
+       "sub": "Horarios · Clases",
+       "pregunta": "¿Arrancás?",
+       "apoyo": "Probá una clase",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Actividades",
+        "Ubicación"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "LLEGÁ ANTES",
+     "DE ENERO."
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "chat",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Peluquería",
+    "titulo": [
+     "«¿TENÉS LUGAR",
+     "ESTA SEMANA?»"
+    ],
+    "dur": 3,
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "tijera"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Vos, ocupada",
+    "titulo": [
+     "TENÉS LAS",
+     "MANOS EN OTRA."
+    ],
+    "dur": 3,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "mensajes",
+       "items": [
+        {
+         "a": "¿Tenés lugar?",
+         "b": "Sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Cuánto dura?",
+         "b": "Sin responder",
+         "mal": true
+        },
+        {
+         "a": "¿Dónde quedan?",
+         "b": "Sin responder",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "NO ESPERA.",
+     "BUSCA OTRA."
+    ],
+    "dur": 3.4,
+    "objetos": [
+     {
+      "o": "tijera"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "La solución",
+    "titulo": [
+     "TU WEB CON",
+     "PEDIDO DE TURNO."
+    ],
+    "dur": 3.8,
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU SALÓN",
+       "sub": "Servicios · Horarios",
+       "pregunta": "¿Qué te hacés?",
+       "apoyo": "Elegí y pedí",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Corte",
+        "Color"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Más simple",
+    "titulo": [
+     "LLEGA CON",
+     "TODO DICHO."
+    ],
+    "dur": 3,
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "CORTE",
+      "sub": "VIERNES"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿ORDENAMOS",
+     "TUS TURNOS?"
+    ],
+    "dur": 3,
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "tijera"
+     }
+    ]
+   }
+  ]
+ }
+}

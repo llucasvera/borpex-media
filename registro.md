@@ -152,3 +152,14 @@
 - Reel2 (21:30), chat: peluquería, ahorro de tiempo, "¿Tenés lugar esta semana?" (objeto nuevo: tijera)
 - Estilos de reels de hoy: buscador y chat (evitar 22-23/12). allendeposseabogado.com.ar: permiso de lectura sin responder; "trabajo publicado" sigue pendiente.
 - 20 URL raw en 200; upload_asset por URL OK; list_posts del 21/12 vacío antes y 12 programadas después; reels con thumbnailOffset 0.
+
+## 22/12 · salida/2026-12-22 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable de 48 h relevante para Argentina (solo la caída de Meta del 14/12, ya usada, y notas sin fuente abrible): ambos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), poster: objeción, "¿Cuánto sale una web?" (sin precios; presupuesto escrito tras conversar)
+- Consejo 18:00, revista: confianza/mantenimiento, "¿Abrís el 24 y el 31?" (horarios de fiestas en web y redes)
+- Reel (13:00 IG/TikTok), split: inmobiliaria, ahorro de tiempo, "¿Tenés más fotos?"
+- Carrusel (19:30 IG/TikTok), gigante: contador, confianza, "¿Quién lleva tus números?"
+- Reel2 (21:30 IG/TikTok), plano: abogado, mito, "La web es para tiendas"
+- 19 URL raw en 200; list_posts del 22/12 vacío antes de programar; upload_asset por URL OK; reels con thumbnailOffset 0. Corregidos antes de programar: botón pegado al título (carrusel 5) y remate del reel2.
+- Estilos de reels de hoy: split y plano (evitar en 23-24/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: agenda, 21/12); serenautello.com y allendeposseabogado.com.ar sin leer.
+- add_repo no disponible: repo ya clonado, push a main OK.

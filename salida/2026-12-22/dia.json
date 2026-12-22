@@ -1,0 +1,37 @@
+{
+"noticia": {"formato":"carrusel","estilo":"poster","pasos":["PREGUNTA","DEPENDE","CÓMO","TU WEB"],"escenas":[
+ {"fondo":"lima","chip":"Consejo · Presupuesto","titulo":["¿CUÁNTO SALE","UNA WEB?"],"texto":"Es la primera pregunta que nos hacen. La respuesta honesta: depende de lo que tu negocio necesite.","objetos":[{"o":"calculadora"},{"o":"burbuja","texto":"¿Cuánto sale?","color":"violeta"}]},
+ {"fondo":"violeta","chip":"Qué lo define","titulo":["TRES COSAS","LO DEFINEN."],"texto":"Qué querés que haga tu web, cuántas secciones necesita y si tiene que vender o conectarse con otras herramientas.","objetos":[{"o":"lista","items":["Qué tiene que hacer","Cuántas secciones","Si vende o se conecta"]}]},
+ {"fondo":"lima","chip":"Cómo trabajamos","titulo":["PRIMERO,","CONVERSAMOS."],"texto":"No tenemos lista de precios. Charlamos, entendemos tu negocio y te pasamos un presupuesto por escrito.","objetos":[{"o":"burbuja","texto":"Preguntamos primero","color":"violeta"},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿PEDIMOS TU","PRESUPUESTO?"],"texto":"Contanos qué necesitás y lo vemos. Guardá este post.","boton":"ESCRIBINOS “WEB”","objetos":[{"o":"calculadora"},{"o":"check"}]}]},
+"historia": {"formato":"historia","estilo":"poster","escenas":[
+ {"fondo":"lima","chip":"Consejo · Presupuesto","titulo":["¿CUÁNTO SALE","UNA WEB?"],"texto":"La respuesta honesta: depende de lo que tu negocio necesite.","objetos":[{"o":"calculadora"}]},
+ {"fondo":"violeta","chip":"Qué lo define","titulo":["TRES COSAS","LO DEFINEN."],"texto":"Qué tiene que hacer, cuántas secciones necesita y si vende o se conecta.","objetos":[{"o":"lista","items":["Qué tiene que hacer","Cuántas secciones","Si vende o se conecta"]}]},
+ {"fondo":"lima","chip":"Cómo trabajamos","titulo":["PRIMERO,","CONVERSAMOS."],"texto":"Sin lista de precios. Presupuesto por escrito, después de charlar.","objetos":[{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿PEDIMOS TU","PRESUPUESTO?"],"texto":"Contanos qué necesitás.","boton":"ESCRIBINOS “WEB”","objetos":[{"o":"calculadora"}]}]},
+"noticia2": {"formato":"carrusel","estilo":"revista","pasos":["CONSEJO","UNO","DOS","BORPEX"],"escenas":[
+ {"fondo":"lima","chip":"Fin de año","titulo":["¿ABRÍS EL 24","Y EL 31?"],"texto":"Quien te busca en fiestas quiere saberlo antes de salir de casa.","objetos":[{"o":"luna"},{"o":"ficha","texto":"24 · 31","sub":"¿ABIERTO?"}]},
+ {"fondo":"violeta","chip":"Uno","titulo":["PONELO EN","TU WEB."],"texto":"Un aviso arriba de todo con los días y horarios de las fiestas.","objetos":[{"o":"celu","pantalla":{"tipo":"web","titulo":"TU NEGOCIO","sub":"Horarios de fiestas","pregunta":"¿Abrimos?","apoyo":"24 y 31: mirá los horarios","boton":"VER HORARIOS","items":["Navidad","Año Nuevo"]}}]},
+ {"fondo":"lima","chip":"Dos","titulo":["AVISÁ EN","TUS REDES."],"texto":"Que el mismo horario figure en tu perfil y en tus historias.","objetos":[{"o":"burbuja","texto":"Mismos horarios en todos lados","color":"violeta"},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿TU WEB LO","MUESTRA?"],"texto":"Si no sabés cómo cambiarlo, te ayudamos. Guardá este post.","boton":"ESCRIBINOS “WEB”","objetos":[{"o":"check"}]}]},
+"reel": {"formato":"reel","estilo":"split","escenas":[
+ {"fondo":"violeta","chip":"Inmobiliarias","titulo":["«¿TENÉS MÁS","FOTOS?»"],"dur":3,"impacto":true,"objetos":[{"o":"casa"}]},
+ {"fondo":"gris","chip":"Tu respuesta","titulo":["LAS MANDÁS","UNA POR UNA."],"dur":3,"objetos":[{"o":"celu","pantalla":{"tipo":"lista","titulo":"chat","items":[{"a":"Foto 1","b":"Enviando","mal":true},{"a":"Foto 2","b":"Enviando","mal":true},{"a":"Foto 3","b":"Enviando","mal":true}]}}]},
+ {"fondo":"rojo","chip":"El costo","titulo":["TIEMPO QUE","NO VUELVE."],"dur":3.4,"objetos":[{"o":"casa"},{"o":"equis"}]},
+ {"fondo":"lima","chip":"La solución","titulo":["CADA CASA,","SU PÁGINA."],"dur":3.8,"impacto":true,"objetos":[{"o":"celu","pantalla":{"tipo":"web","titulo":"TU INMOBILIARIA","sub":"Fotos · Mapa","pregunta":"¿Te gusta?","apoyo":"Pedí una visita","boton":"VER MÁS","items":["Fotos","Ubicación"]}},{"o":"check"}]},
+ {"fondo":"violeta","chip":"Más simple","titulo":["UN LINK","Y LISTO."],"dur":3,"objetos":[{"o":"ficha","texto":"UN LINK","sub":"TODAS LAS FOTOS"},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿ARMAMOS TU","VIDRIERA WEB?"],"dur":3,"boton":"ESCRIBINOS “WEB”","objetos":[{"o":"casa"}]}]},
+"carrusel": {"formato":"carrusel","estilo":"gigante","pasos":["PREGUNTA","BÚSQUEDA","PROBLEMA","SOLUCIÓN","TU WEB"],"escenas":[
+ {"fondo":"lima","chip":"Estudios contables","titulo":["¿QUIÉN LLEVA","TUS NÚMEROS?"],"objetos":[{"o":"calculadora"}]},
+ {"fondo":"violeta","chip":"La búsqueda","titulo":["TE BUSCA ANTES","DE ESCRIBIR."],"objetos":[{"o":"lupa"},{"o":"burbuja","texto":"contador de confianza","color":"violeta"}]},
+ {"fondo":"rojo","chip":"El problema","titulo":["NO ENCUENTRA","QUIÉN SOS."],"objetos":[{"o":"celu","pantalla":{"tipo":"lista","titulo":"tu estudio","items":[{"a":"Servicios","b":"No figuran","mal":true},{"a":"Quiénes somos","b":"No figura","mal":true},{"a":"Cómo contactar","b":"No figura","mal":true}]}}]},
+ {"fondo":"lima","chip":"La solución","titulo":["TU ESTUDIO,","A LA VISTA."],"objetos":[{"o":"celu","pantalla":{"tipo":"web","titulo":"TU ESTUDIO","sub":"Servicios · Contacto","pregunta":"¿Qué necesitás?","apoyo":"Escribinos","boton":"ESCRIBIR","items":["Servicios","Cómo trabajamos"]}},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["QUE TE ELIJAN","CON CONFIANZA."],"texto":"Guardá este post.","boton":"ESCRIBINOS “WEB”","objetos":[{"o":"calculadora"},{"o":"check"}]}]},
+"reel2": {"formato":"reel","estilo":"plano","escenas":[
+ {"fondo":"violeta","chip":"Mito","titulo":["«LA WEB ES","PARA TIENDAS»"],"dur":3,"impacto":true,"objetos":[{"o":"balanza"}]},
+ {"fondo":"gris","chip":"La realidad","titulo":["TU CLIENTE","TE BUSCA."],"dur":3,"objetos":[{"o":"lupa"},{"o":"burbuja","texto":"abogado cerca mío","color":"violeta"}]},
+ {"fondo":"rojo","chip":"Sin web","titulo":["NO TE ENCUENTRA","O DUDA."],"dur":3.4,"objetos":[{"o":"balanza"},{"o":"equis"}]},
+ {"fondo":"lima","chip":"Con web","titulo":["ÁREAS Y","CONTACTO CLAROS."],"dur":3.8,"impacto":true,"objetos":[{"o":"celu","pantalla":{"tipo":"web","titulo":"TU ESTUDIO","sub":"Áreas · Contacto","pregunta":"¿Tu consulta?","apoyo":"Escribinos","boton":"ESCRIBIR","items":["Áreas de trabajo","Cómo llegar"]}},{"o":"check"}]},
+ {"fondo":"violeta","chip":"Confianza","titulo":["SE VE SERIO,","SE VE REAL."],"dur":3,"objetos":[{"o":"ficha","texto":"ESTUDIO","sub":"A LA VISTA"},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿ARMAMOS LA WEB","DE TU ESTUDIO?"],"dur":3,"boton":"ESCRIBINOS “WEB”","objetos":[{"o":"balanza"}]}]}
+}

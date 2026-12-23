@@ -1,0 +1,37 @@
+{
+"noticia": {"formato":"carrusel","estilo":"ticket","pasos":["PEDIDOS","COSTO","SOLUCIÓN","TU TIENDA"],"escenas":[
+ {"fondo":"lima","chip":"Consejo · Pedidos","titulo":["¿COPIÁS PEDIDOS","A MANO?"],"texto":"Si vendés por mensaje, cada pedido se anota, se pasa en limpio y se confirma. Todo a mano.","objetos":[{"o":"tienda"},{"o":"burbuja","texto":"Quiero 2 y 1 más","color":"violeta"}]},
+ {"fondo":"violeta","chip":"El costo","titulo":["TIEMPO Y","ERRORES."],"texto":"Un pedido mal copiado es un cliente que espera, se enoja o no vuelve.","objetos":[{"o":"lista","items":["Anotar","Pasar en limpio","Confirmar"]}]},
+ {"fondo":"lima","chip":"La solución","titulo":["EL PEDIDO LLEGA","ORDENADO."],"texto":"Una tienda a medida junta producto, cantidad y datos de contacto en un solo lugar.","objetos":[{"o":"celu","pantalla":{"tipo":"web","titulo":"TU TIENDA","sub":"Productos · Pedido","pregunta":"¿Qué querés?","apoyo":"Armá tu pedido","boton":"PEDIR","items":["Elegí productos","Confirmá"]}},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿ARMAMOS","TU TIENDA?"],"texto":"Contanos cómo vendés hoy. Guardá este post.","boton":"ESCRIBINOS “WEB”","objetos":[{"o":"tienda"},{"o":"check"}]}]},
+"historia": {"formato":"historia","estilo":"ticket","escenas":[
+ {"fondo":"lima","chip":"Consejo · Pedidos","titulo":["¿COPIÁS PEDIDOS","A MANO?"],"texto":"Si vendés por mensaje, cada pedido se anota y se pasa en limpio.","objetos":[{"o":"tienda"}]},
+ {"fondo":"violeta","chip":"El costo","titulo":["TIEMPO Y","ERRORES."],"texto":"Un pedido mal copiado es un cliente que no vuelve.","objetos":[{"o":"lista","items":["Anotar","Pasar en limpio","Confirmar"]}]},
+ {"fondo":"lima","chip":"La solución","titulo":["EL PEDIDO LLEGA","ORDENADO."],"texto":"Una tienda a medida lo junta en un solo lugar.","objetos":[{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿ARMAMOS","TU TIENDA?"],"texto":"Contanos cómo vendés hoy.","boton":"ESCRIBINOS “WEB”","objetos":[{"o":"tienda"}]}]},
+"noticia2": {"formato":"carrusel","estilo":"revista","pasos":["CONSEJO","UNO","DOS","BORPEX"],"escenas":[
+ {"fondo":"lima","chip":"Consejo · Marca","titulo":["¿TU MARCA SE VE","IGUAL EN TODOS?"],"texto":"Cartel, Instagram, tarjeta y web: si cada uno parece de un negocio distinto, el cliente duda.","objetos":[{"o":"tienda"},{"o":"lupa"}]},
+ {"fondo":"violeta","chip":"Uno","titulo":["MISMO LOGO,","MISMOS COLORES."],"texto":"Elegí un logo, dos o tres colores y una tipografía. Usalos siempre igual.","objetos":[{"o":"lista","items":["Un logo","Pocos colores","Una tipografía"]}]},
+ {"fondo":"lima","chip":"Dos","titulo":["MISMO TONO","AL HABLAR."],"texto":"Si en la web tuteás y en Instagram hablás de usted, parece otra persona. Elegí cómo hablás y mantenelo.","objetos":[{"o":"burbuja","texto":"Hola, ¿en qué te ayudo?","color":"violeta"},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿ORDENAMOS","TU IDENTIDAD?"],"texto":"Branding e identidad: lo armamos juntos. Guardá este post.","boton":"ESCRIBINOS “WEB”","objetos":[{"o":"tienda"},{"o":"check"}]}]},
+"reel": {"formato":"reel","estilo":"collage","escenas":[
+ {"fondo":"violeta","chip":"Oficios","titulo":["«SE ROMPIÓ","EL CAÑO»"],"dur":3,"impacto":true,"objetos":[{"o":"herramienta"}]},
+ {"fondo":"gris","chip":"Es urgente","titulo":["TE BUSCA","EN EL CELU."],"dur":3,"objetos":[{"o":"lupa"},{"o":"burbuja","texto":"plomero urgente cerca","color":"violeta"}]},
+ {"fondo":"rojo","chip":"Sin web","titulo":["NO TE ENCUENTRA.","LLAMA A OTRO."],"dur":3.4,"objetos":[{"o":"herramienta"},{"o":"equis"}]},
+ {"fondo":"lima","chip":"Con web","titulo":["TU TRABAJO,","A UN TOQUE."],"dur":3.8,"impacto":true,"objetos":[{"o":"celu","pantalla":{"tipo":"web","titulo":"TU SERVICIO","sub":"Zonas · WhatsApp","pregunta":"¿Urgente?","apoyo":"Escribinos ya","boton":"WHATSAPP","items":["Zonas que cubrís","Horarios"]}},{"o":"check"}]},
+ {"fondo":"violeta","chip":"Confianza","titulo":["TE LLAMAN","A VOS."],"dur":3,"objetos":[{"o":"ficha","texto":"TU ZONA","sub":"TU WHATSAPP"},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿ARMAMOS LA WEB","DE TU OFICIO?"],"dur":3,"boton":"ESCRIBINOS “WEB”","objetos":[{"o":"herramienta"}]}]},
+"carrusel": {"formato":"carrusel","estilo":"gigante","pasos":["PREGUNTAR","ENTENDER","ALCANCE","CONSTRUIR","TU WEB"],"escenas":[
+ {"fondo":"lima","chip":"Cómo trabajamos","titulo":["PREGUNTAMOS","PRIMERO."],"objetos":[{"o":"taza"},{"o":"burbuja","texto":"¿Quién viene a tu café?","color":"violeta"}]},
+ {"fondo":"violeta","chip":"1 · Entender","titulo":["TU CAFÉ,","TUS CLIENTES."],"objetos":[{"o":"lista","items":["¿Qué vendés?","¿A quién?","¿Qué te falta?"]}]},
+ {"fondo":"gris","chip":"2 · Alcance","titulo":["DEFINIMOS QUÉ","SE HACE."],"objetos":[{"o":"ficha","texto":"PRESUPUESTO","sub":"POR ESCRITO"},{"o":"check"}]},
+ {"fondo":"lima","chip":"3 · Construir","titulo":["LO DISEÑAMOS","Y LO PROBAMOS."],"objetos":[{"o":"celu","pantalla":{"tipo":"web","titulo":"TU CAFETERÍA","sub":"Menú · Mapa","pregunta":"¿Qué se te antoja?","apoyo":"Mirá el menú","boton":"VER MENÚ","items":["Menú","Cómo llegar"]}},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿EMPEZAMOS","POR TU CAFÉ?"],"texto":"Preguntamos primero; diseñamos después. Guardá este post.","boton":"ESCRIBINOS “WEB”","objetos":[{"o":"taza"},{"o":"check"}]}]},
+"reel2": {"formato":"reel","estilo":"agenda","escenas":[
+ {"fondo":"violeta","chip":"Mito","titulo":["«CON INSTAGRAM","ALCANZA»"],"dur":3,"impacto":true,"objetos":[{"o":"pesa"}]},
+ {"fondo":"gris","chip":"La realidad","titulo":["TE BUSCAN","EN GOOGLE."],"dur":3,"objetos":[{"o":"celu","pantalla":{"tipo":"lista","titulo":"gimnasio cerca","items":[{"a":"Otro gimnasio","b":"Clases y horarios"},{"a":"Otro gimnasio","b":"Cómo llegar"},{"a":"Tu gimnasio","b":"Solo fotos","mal":true}]}}]},
+ {"fondo":"rojo","chip":"El límite","titulo":["¿HORARIOS?","¿CLASES? ¿DÓNDE?"],"dur":3.4,"objetos":[{"o":"pesa"},{"o":"equis"}]},
+ {"fondo":"lima","chip":"Con web","titulo":["TODO EN","UN LINK."],"dur":3.8,"impacto":true,"objetos":[{"o":"celu","pantalla":{"tipo":"web","titulo":"TU GIMNASIO","sub":"Clases · Horarios","pregunta":"¿Probás una clase?","apoyo":"Reservá tu lugar","boton":"RESERVAR","items":["Clases","Horarios"]}},{"o":"check"}]},
+ {"fondo":"violeta","chip":"Tuyo","titulo":["LA WEB ES","TUYA."],"dur":3,"objetos":[{"o":"ficha","texto":"TU WEB","sub":"TUYA"},{"o":"check"}]},
+ {"fondo":"oscuro","chip":"Borpex","titulo":["¿ARMAMOS LA WEB","DE TU GIMNASIO?"],"dur":3,"boton":"ESCRIBINOS “WEB”","objetos":[{"o":"pesa"}]}]}
+}

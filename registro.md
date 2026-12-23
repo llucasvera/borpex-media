@@ -163,3 +163,14 @@
 - 19 URL raw en 200; list_posts del 22/12 vacío antes de programar; upload_asset por URL OK; reels con thumbnailOffset 0. Corregidos antes de programar: botón pegado al título (carrusel 5) y remate del reel2.
 - Estilos de reels de hoy: split y plano (evitar en 23-24/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: agenda, 21/12); serenautello.com y allendeposseabogado.com.ar sin leer.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 23/12 · salida/2026-12-23 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: Mercado Libre "Mi Página" es de enero 2025 (cronista, publicado 21/01/2025); Google Shopping carrusel CSS (businessleague, 21/12) aplica solo al EEE y Google no lo anunció. Ambos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), ticket: ahorro de tiempo, comercio, "¿Copiás pedidos a mano?" (tienda a medida)
+- Consejo 18:00, revista: branding, confianza, "¿Tu marca se ve igual en todos?"
+- Reel (13:00 IG/TikTok), collage: oficios, pérdida de clientes, "Se rompió el caño"
+- Carrusel (19:30 IG/TikTok), gigante: cafetería, cómo trabajamos, "Preguntamos primero"
+- Reel2 (21:30 IG/TikTok), agenda: gimnasio, mito, "Con Instagram alcanza"
+- 19 URL raw en 200; list_posts del 23/12 vacío antes de programar y 12 programadas después; upload_asset por URL OK; reels con thumbnailOffset 0.
+- Estilos de reels de hoy: collage y agenda (evitar en 24-25/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: agenda, 21/12); serenautello.com y allendeposseabogado.com.ar sin leer.
+- add_repo no disponible: repo ya clonado, push a main OK.

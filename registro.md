@@ -174,3 +174,11 @@
 - 19 URL raw en 200; list_posts del 23/12 vacío antes de programar y 12 programadas después; upload_asset por URL OK; reels con thumbnailOffset 0.
 - Estilos de reels de hoy: collage y agenda (evitar en 24-25/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: agenda, 21/12); serenautello.com y allendeposseabogado.com.ar sin leer.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 24/12 · salida/2026-12-24 · EN CURSO
+- Noticia + historia (09:00, 09:05-09:20), poster: tiendas falsas en Navidad, el candado solo indica conexión cifrada · infobae.com/tecno/2026/12/23/compras-por-internet-en-navidad-como-reconocer-tiendas-falsas-y-evitar-estafas-al-comprar-regalos-por-redes-sociales/ (23/12). La nota no menciona Argentina: no se afirma alcance local. Cifras de ITSitio (BTR Consulting, 21/12) sin fuente de origen: descartadas.
+- 18:00, plano: consejo (sin segunda noticia verificable), confianza/mantenimiento, "Revisá tu web antes de enero"
+- Reel (13:00 IG/TikTok), buscador: odontólogo, pérdida de clientes, "Dolor de muela a las 22 h"
+- Carrusel (19:30 IG/TikTok), ticket: inmobiliaria, objeción, "Ya publico en portales"
+- Reel2 (21:30 IG/TikTok), gigante: abogado, error común, "¿Penal, familia o laboral?"
+- Estilos de reels de hoy: buscador y gigante (evitar 25-26/12). Pendiente: dirección visual nueva semanal (última: agenda, 21/12); serenautello.com y allendeposseabogado.com.ar sin leer.

@@ -1,0 +1,636 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "LA NOTICIA",
+   "EL CANDADO",
+   "TU CLIENTE",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · COMPRAS",
+    "titulo": [
+     "EN NAVIDAD SUBEN",
+     "LAS TIENDAS FALSAS"
+    ],
+    "texto": "Infobae advierte que diciembre concentra las compras online y también las tiendas falsas que imitan marcas.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "INFOBAE",
+      "sub": "23/12/2026"
+     }
+    ],
+    "pie": "INFOBAE · 23/12/2026"
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ DICEN",
+    "titulo": [
+     "EL CANDADO",
+     "NO ALCANZA."
+    ],
+    "texto": "Según un experto citado por Infobae, el candado solo indica que la conexión está cifrada, no que la tienda sea confiable.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "CANDADO",
+      "sub": "NO GARANTIZA"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "QUÉ SIGNIFICA PARA VOS",
+    "titulo": [
+     "TU CLIENTE",
+     "DESCONFÍA."
+    ],
+    "texto": "Quien compra busca datos verificables del vendedor y sus políticas de envío y devolución. Si no los ve, duda.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Quién sos",
+       "Cómo contactarte",
+       "Envíos y cambios"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "MOSTRÁ QUIÉN",
+     "SOS."
+    ],
+    "texto": "Una web propia junta tus datos, tus políticas y tu contacto en un lugar. Guardá este post.",
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "NOTICIA · COMPRAS",
+    "titulo": [
+     "EN NAVIDAD SUBEN",
+     "LAS TIENDAS FALSAS"
+    ],
+    "texto": "Infobae (23/12): diciembre concentra las compras online y las tiendas falsas.",
+    "objetos": [
+     {
+      "o": "tienda"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ DICEN",
+    "titulo": [
+     "EL CANDADO",
+     "NO ALCANZA."
+    ],
+    "texto": "Solo indica conexión cifrada, no que la tienda sea confiable.",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "PARA VOS",
+    "titulo": [
+     "TU CLIENTE",
+     "DESCONFÍA."
+    ],
+    "texto": "Busca datos del vendedor y políticas de envío y devolución.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Quién sos",
+       "Cómo contactarte",
+       "Envíos y cambios"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "MOSTRÁ QUIÉN",
+     "SOS."
+    ],
+    "texto": "Tu web, tus datos, tu contacto.",
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "tienda"
+     }
+    ]
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "plano",
+  "pasos": [
+   "CONSEJO",
+   "QUÉ MIRAR",
+   "POR QUÉ",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "Consejo · Fin de año",
+    "titulo": [
+     "REVISÁ TU WEB",
+     "ANTES DE ENERO."
+    ],
+    "texto": "Fechas, horarios y promos que ya pasaron le restan confianza a tu negocio.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "ENE",
+      "sub": "2027"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Qué mirar",
+    "titulo": [
+     "TRES COSAS",
+     "PARA REVISAR."
+    ],
+    "texto": "Entrá desde el celular, como lo hace un cliente.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Fechas y promos viejas",
+       "Horarios y teléfono",
+       "Fotos actuales"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Por qué",
+    "titulo": [
+     "UN DATO VIEJO",
+     "CUESTA UNA VISITA."
+    ],
+    "texto": "Si el horario no coincide, el cliente llega y encuentra cerrado. Cuesta que vuelva.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Abren hoy?",
+      "color": "violeta"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LA REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y la miramos. Guardá este post.",
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "buscador",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Odontólogos",
+    "titulo": [
+     "DOLOR DE MUELA",
+     "A LAS 22 H."
+    ],
+    "dur": 3,
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "muela",
+      "animo": "mal"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "BUSCA EN",
+     "GOOGLE."
+    ],
+    "dur": 3,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "dentista cerca",
+       "items": [
+        {
+         "a": "Otro consultorio",
+         "b": "Turnos online"
+        },
+        {
+         "a": "Otro consultorio",
+         "b": "Cómo llegar"
+        },
+        {
+         "a": "Tu consultorio",
+         "b": "Sin datos",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Sin web",
+    "titulo": [
+     "NO TE ENCUENTRA.",
+     "LLAMA A OTRO."
+    ],
+    "dur": 3.4,
+    "objetos": [
+     {
+      "o": "muela",
+      "animo": "mal"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "TURNOS Y MAPA,",
+     "A UN TOQUE."
+    ],
+    "dur": 3.8,
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CONSULTORIO",
+       "sub": "Turnos · Mapa",
+       "pregunta": "¿Te duele?",
+       "apoyo": "Pedí tu turno",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Turnos",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Confianza",
+    "titulo": [
+     "TE ELIGE",
+     "A VOS."
+    ],
+    "dur": 3,
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TUS TURNOS",
+      "sub": "A UN TOQUE"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿ARMAMOS LA WEB",
+     "DE TU CONSULTORIO?"
+    ],
+    "dur": 3,
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "muela"
+     }
+    ]
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "ticket",
+  "pasos": [
+   "LA DUDA",
+   "EL LÍMITE",
+   "LA IDEA",
+   "SE SUMAN",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "Objeción",
+    "titulo": [
+     "YA PUBLICO",
+     "EN PORTALES."
+    ],
+    "texto": "Es una vidriera más, pero el aviso es de otro y tu nombre queda chico.",
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Y tu web?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "El límite",
+    "titulo": [
+     "EL CLIENTE VE",
+     "MUCHOS AVISOS."
+    ],
+    "texto": "En un portal, tu propiedad convive con las de todos. Falta lugar para contar quién sos.",
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "lista",
+      "items": [
+       "Tu aviso",
+       "Otro aviso",
+       "Otro aviso"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "La idea",
+    "titulo": [
+     "TU WEB ES",
+     "TU OFICINA."
+    ],
+    "texto": "Ahí contás cómo trabajás, mostrás tus propiedades y te contactan directo.",
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "ficha",
+      "texto": "TU WEB",
+      "sub": "TU NOMBRE"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Se suman",
+    "titulo": [
+     "EL PORTAL MUESTRA.",
+     "TU WEB CONVENCE."
+    ],
+    "texto": "No es una cosa o la otra: tu web suma lo que un portal no cuenta.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU INMOBILIARIA",
+       "sub": "Propiedades · Contacto",
+       "pregunta": "¿Qué buscás?",
+       "apoyo": "Mirá propiedades",
+       "boton": "VER PROPIEDADES",
+       "items": [
+        "Propiedades",
+        "Contacto"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿ARMAMOS",
+     "TU WEB?"
+    ],
+    "texto": "Contanos cómo trabajás hoy. Guardá este post.",
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Error común",
+    "titulo": [
+     "«¿PENAL, FAMILIA",
+     "O LABORAL?»"
+    ],
+    "dur": 3,
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "balanza"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "El visitante",
+    "titulo": [
+     "NO SABE SI",
+     "ES PARA ÉL."
+    ],
+    "dur": 3,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "abogado cerca",
+       "items": [
+        {
+         "a": "Otro estudio",
+         "b": "Penal · Familia"
+        },
+        {
+         "a": "Otro estudio",
+         "b": "Cómo consultar"
+        },
+        {
+         "a": "Tu estudio",
+         "b": "No dice qué hacés",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SI NO ENTIENDE,",
+     "SE VA."
+    ],
+    "dur": 3.4,
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "DECILO CLARO",
+     "EN LA PORTADA."
+    ],
+    "dur": 3.8,
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Áreas · Consulta",
+       "pregunta": "¿Tu caso?",
+       "apoyo": "Escribinos",
+       "boton": "CONSULTAR",
+       "items": [
+        "Áreas",
+        "Cómo consultar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Claro",
+    "titulo": [
+     "UNA FRASE.",
+     "UN CONTACTO."
+    ],
+    "dur": 3,
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TUS ÁREAS",
+      "sub": "A LA VISTA"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿ARMAMOS TU WEB?"
+    ],
+    "dur": 3,
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "balanza"
+     }
+    ]
+   }
+  ]
+ }
+}

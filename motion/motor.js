@@ -97,7 +97,7 @@ const ESTILOS={
  /* editorial: papel, serif, filetes, objeto dentro de un círculo */
  revista(e,i,p,t,obj3d){fill('#EDE9DC');g.fillStyle=K;g.fillRect(60,TOP-70,960,3);g.fillRect(60,TOP-58,960,1);txt((e.chip||'BORPEX').toUpperCase(),60,TOP-88,28,K,'Mo');
   let y=TOP+30;g.globalAlpha=out(p(0));tit(e).forEach((s,k)=>{const low=s.toLowerCase(),m=k?low:low.replace(/\p{L}/u,x=>x.toUpperCase()),z=medir(m,'Se',130,960);y+=z;txt(m,60,y+(1-out(p(k)))*60,z,k?V:K,'Se')});g.globalAlpha=1;
-  y=parrafo(e.texto,60,y+90,K,e.texto?620:940);const y1=BOT+(e.boton?-130:70),y0=y-20,cx=e.texto?690:540,r=Math.min((y1-y0)/2,440)*out(p(1));g.beginPath();g.arc(cx,(y0+y1)/2,Math.max(1,r),0,7);g.fillStyle=e.fondo==='rojo'?R:i%2?V:L;g.fill();obj3d([cx-440,y0,cx+440,y1]);
+  y=parrafo(e.texto,60,y+90,K,e.texto?620:940);const y1=BOT+(e.boton?-130:70),y0=y-20,cx=e.texto?620:540,r=Math.min((y1-y0)/2,440)*out(p(1));g.beginPath();g.arc(cx,(y0+y1)/2,Math.max(1,r),0,7);g.fillStyle=e.fondo==='rojo'?R:i%2?V:L;g.fill();obj3d([cx-440,y0,cx+440,y1]);
   txt(String(i+1).padStart(2,'0'),60,y1-10,150,'rgba(11,12,10,.18)','Se');boton(e,out(p(2)),K,'#EDE9DC',BOT-50,4,'Mo')},
  /* plano técnico: grilla, objeto arriba con marcas de medida, texto abajo escrito a máquina */
  plano(e,i,p,t,obj3d){fill(e.fondo==='rojo'?'#3a0f0c':'#171046');g.strokeStyle='rgba(241,242,234,.09)';g.lineWidth=2;for(let x=0;x<CW;x+=60){g.beginPath();g.moveTo(x,0);g.lineTo(x,CH);g.stroke()}for(let y=0;y<CH;y+=60){g.beginPath();g.moveTo(0,y);g.lineTo(CW,y);g.stroke()}

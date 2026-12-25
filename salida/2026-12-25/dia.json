@@ -1,0 +1,597 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "TENTADOR",
+   "DUDAS",
+   "PREGUNTAS",
+   "ANTES"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · TU WEB",
+    "titulo": [
+     "¿Y SI ME LA HACE",
+     "UN CONOCIDO?"
+    ],
+    "texto": "Es tentador: alguien de confianza que sabe de compus. Para algo muy chico puede servir. Pero conviene pensar más allá del primer día.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Me la hacés vos?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LO QUE FALTA",
+    "titulo": [
+     "¿Y EL MES",
+     "QUE VIENE?"
+    ],
+    "texto": "Cambian los horarios, aparece algo nuevo, algo se rompe. ¿Quién lo arregla y cuándo? Mejor saberlo antes.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "TRES PREGUNTAS",
+    "titulo": [
+     "PREGUNTÁ",
+     "ANTES."
+    ],
+    "texto": "A quien te haga la web, sea quien sea.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "¿Quién la mantiene?",
+       "¿Se ve bien en el celu?",
+       "¿Puedo pedir cambios?"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "PREGUNTAMOS",
+     "PRIMERO."
+    ],
+    "texto": "Primero entendemos tu negocio; después diseñamos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "agenda",
+  "pasos": [
+   "LA RESEÑA",
+   "CALMA",
+   "MOSTRÁ",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "CONSEJO · CONFIANZA",
+    "titulo": [
+     "UNA RESEÑA MALA",
+     "NO ES EL FIN."
+    ],
+    "texto": "A todos nos puede pasar. Lo que más se nota es cómo respondés.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "No me atendieron",
+      "color": "rojo"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "QUÉ HACER",
+    "titulo": [
+     "RESPONDÉ",
+     "CON CALMA."
+    ],
+    "texto": "Sin discutir y sin demora.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Agradecé el aviso",
+       "Ofrecé una solución",
+       "Seguí por privado"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "QUÉ MOSTRAR",
+    "titulo": [
+     "TU WEB TAMBIÉN",
+     "HABLA POR VOS."
+    ],
+    "texto": "Un lugar tuyo, con quién sos, qué hacés y cómo contactarte, ayuda a que te conozcan mejor.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿ARMAMOS",
+     "TU WEB?"
+    ],
+    "texto": "Mostrá tu negocio como es. Escribinos y lo charlamos.",
+    "objetos": [
+     {
+      "o": "tienda"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "revista",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · TU WEB",
+    "titulo": [
+     "¿Y SI ME LA HACE",
+     "UN CONOCIDO?"
+    ],
+    "texto": "Es tentador: alguien de confianza que sabe de compus. Para algo muy chico puede servir. Pero conviene pensar más allá del primer día.",
+    "objetos": [
+     {
+      "o": "tienda"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LO QUE FALTA",
+    "titulo": [
+     "¿Y EL MES",
+     "QUE VIENE?"
+    ],
+    "texto": "Cambian los horarios, aparece algo nuevo, algo se rompe. ¿Quién lo arregla y cuándo? Mejor saberlo antes.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "TRES PREGUNTAS",
+    "titulo": [
+     "PREGUNTÁ",
+     "ANTES."
+    ],
+    "texto": "A quien te haga la web, sea quien sea.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "¿Quién la mantiene?",
+       "¿Se ve bien en el celu?",
+       "¿Puedo pedir cambios?"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "PREGUNTAMOS",
+     "PRIMERO."
+    ],
+    "texto": "Primero entendemos tu negocio; después diseñamos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "chat",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Sábado 11:40",
+    "titulo": [
+     "¿HAY MESA PARA 6?",
+     "HOY A LAS 13:30."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Visto",
+    "titulo": [
+     "VISTO 11:41.",
+     "NADIE CONTESTA."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "¿NO CONTESTAN?",
+     "BUSCO OTRO LUGAR."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "¿HAY MESA PARA 6?",
+     "SÍ. HORARIOS ACÁ."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CAFÉ",
+       "sub": "Horarios · Mapa",
+       "pregunta": "¿Mesa para hoy?",
+       "apoyo": "Consultá ahora",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Horarios",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "A la vista",
+    "titulo": [
+     "MENÚ Y HORARIOS",
+     "A UN TOQUE."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU CAFÉ",
+      "sub": "AL DÍA"
+     },
+     {
+      "o": "taza"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿CUÁNTAS MESAS",
+     "PERDISTE ASÍ?"
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ]
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "ticket",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Mito",
+    "titulo": [
+     "“LA HAGO UNA",
+     "VEZ Y LISTO.”"
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "calculadora"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Pasa el tiempo",
+    "titulo": [
+     "TU ESTUDIO",
+     "CAMBIA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "estudio contable",
+       "items": [
+        {
+         "a": "Otro estudio",
+         "b": "Servicios al día"
+        },
+        {
+         "a": "Otro estudio",
+         "b": "Horarios al día"
+        },
+        {
+         "a": "Tu estudio",
+         "b": "Info vieja",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "INFO VIEJA,",
+     "MENOS CONFIANZA."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "Con cuidado",
+    "titulo": [
+     "UNA WEB VIVA",
+     "SE CUIDA."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Servicios · Horarios",
+       "pregunta": "¿Qué necesitás?",
+       "apoyo": "Consultanos",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Servicios",
+        "Horarios"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Evolucionar",
+    "titulo": [
+     "CRECE CON",
+     "TU NEGOCIO."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "AL DÍA",
+      "sub": "SIEMPRE"
+     },
+     {
+      "o": "calculadora"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LA CUIDAMOS",
+     "JUNTOS?"
+    ],
+    "boton": "ESCRIBINOS “WEB”",
+    "objetos": [
+     {
+      "o": "calculadora"
+     }
+    ]
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "split",
+  "pasos": [
+   "PREGUNTA",
+   "DUDA",
+   "MOSTRÁ",
+   "CONFIANZA",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "OFICIOS",
+    "titulo": [
+     "¿QUIÉN VIENE",
+     "A MI CASA?"
+    ],
+    "texto": "Quien busca un electricista o un plomero también elige en quién confiar.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Será de confianza?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LA DUDA",
+    "titulo": [
+     "UN NÚMERO SUELTO",
+     "DA DUDA."
+    ],
+    "texto": "Sin nombre, sin zona y sin fotos, cuesta saber con quién se habla.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "MOSTRÁ",
+    "titulo": [
+     "DECÍ QUIÉN",
+     "SOS."
+    ],
+    "texto": "Todo en un solo lugar, claro y al día.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Tu nombre y tu oficio",
+       "Tu zona de trabajo",
+       "Cómo contactarte"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "CONFIANZA",
+    "titulo": [
+     "TE CONOCEN",
+     "ANTES DE LLAMAR."
+    ],
+    "texto": "Una web simple ayuda a que el primer contacto sea más tranquilo.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿ARMAMOS",
+     "TU WEB?"
+    ],
+    "texto": "Simple, con tus datos claros. Guardá este post.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

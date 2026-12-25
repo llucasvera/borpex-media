@@ -184,3 +184,15 @@
 - Estilos de reels de hoy: buscador y gigante (evitar 25-26/12). Pendiente: dirección visual nueva semanal (última: agenda, 21/12); serenautello.com y allendeposseabogado.com.ar sin leer.
 - 19 URL raw en 200; list_posts del 24/12 vacío antes de programar; 12 programadas (status scheduled) vía upload_asset por URL; reels con thumbnailOffset 0. Corregido antes de programar: comillas « » en Anton se leían como << >>.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 25/12 · salida/2026-12-25 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: Infobae 23/12 (WhatsApp mensajes programados) no indica fecha de lanzamiento ni alcance por país; Infobae 22/12 (repetir videos cortos) es una beta de Android sin fecha. Ambas descartadas. Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), revista: objeción, "¿Y si me la hace un conocido?" (tres preguntas: quién la mantiene, celular, cambios)
+- 18:00, agenda: confianza, "Una reseña mala no es el fin"
+- Reel (13:00 IG/TikTok), chat: cafetería, pérdida de clientes, "¿Hay mesa para 6?"
+- Carrusel (19:30 IG/TikTok), split: oficios, confianza, "¿Quién viene a mi casa?"
+- Reel2 (21:30 IG/TikTok), ticket: contador, mito, "La hago una vez y listo"
+- Estilos de reels de hoy: chat y ticket (evitar 26-27/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: agenda, 21/12); serenautello.com y allendeposseabogado.com.ar sin leer.
+- Corregido antes de programar: en motor.js (revista con texto) el círculo se cortaba en el borde derecho de las historias (cx 690→620); burbuja de la placa 1 de la historia quitada; reel con mensajes completos por burbuja.
+- 19 URL raw en 200; list_posts del 25/12 vacío antes de programar y 12 scheduled después; upload_asset por URL OK; reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.

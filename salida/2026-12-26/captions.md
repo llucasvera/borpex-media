@@ -34,7 +34,7 @@ Si la promo vive en historias, WhatsApp y un cartel, cada lugar cuenta algo dist
 ## carrusel IG (19:30)
 "¿Dónde veo tus trabajos?" ✂️
 
-Antes de pedir turno, mucha gente quiere ver ejemplos. Una galería simple, con tus servicios y cómo pedir turno, lo deja todo en un solo lugar.
+Antes de pedir turno, quien busca un cambio de look quiere ver ejemplos. Una galería simple, con tus servicios y cómo pedir turno, lo deja todo en un solo lugar.
 
 Armá tu proyecto desde el link en bio.
 

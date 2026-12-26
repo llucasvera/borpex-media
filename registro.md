@@ -196,3 +196,15 @@
 - Corregido antes de programar: en motor.js (revista con texto) el círculo se cortaba en el borde derecho de las historias (cx 690→620); burbuja de la placa 1 de la historia quitada; reel con mensajes completos por burbuja.
 - 19 URL raw en 200; list_posts del 25/12 vacío antes de programar y 12 scheduled después; upload_asset por URL OK; reels con thumbnailOffset 0.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 26/12 · salida/2026-12-26 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: las notas de WhatsApp halladas (blog oficial 11/12, ITSitio 12/12, A24 20/12) son de diciembre de 2025 y la búsqueda no dio hechos de 24-26/12. Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), split: UX, comercio, "Probá tu web con alguien que no te conoce"
+- 18:00, poster: landing page, cafetería, "Una promo, una página"
+- Reel (13:00 IG/TikTok), collage: gimnasio, pérdida de clientes, "¿Hasta qué hora abre el gimnasio?"
+- Carrusel (19:30 IG/TikTok), revista: peluquería (tijera), confianza, "¿Dónde veo tus trabajos?"
+- Reel2 (21:30 IG/TikTok), plano: contador, error común, "¿12 campos para consultar?"
+- Estilos de reels de hoy: collage y plano (evitar 27-28/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: agenda, 21/12; vence 28/12); serenautello.com y allendeposseabogado.com.ar sin leer (permiso de lectura sin responder).
+- Corregido antes de programar: en noticia2 placa 1 la burbuja quedaba cortada por el plato de la taza y tapaba los puntos de progreso; se cambió por ficha.
+- 19 URL raw en 200; list_posts del 26/12 vacío antes de programar; 12 programadas (scheduled) vía upload_asset por URL; reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.

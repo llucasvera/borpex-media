@@ -1,0 +1,630 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "split",
+  "pasos": [
+   "PROBÁ",
+   "MIRÁ",
+   "ARREGLÁ",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · TU WEB",
+    "titulo": [
+     "PROBÁ TU WEB",
+     "CON ALGUIEN."
+    ],
+    "texto": "Pedile a alguien que no conoce tu negocio que encuentre tu horario y cómo contactarte. Sin ayudarlo.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Dónde está el horario?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "MIRÁ",
+    "titulo": [
+     "DONDE SE TRABA,",
+     "ALGO FALLA."
+    ],
+    "texto": "Si tarda en encontrarlo o no lo encuentra, a tus clientes también les puede pasar.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "ARREGLÁ",
+    "titulo": [
+     "ANOTÁ QUÉ",
+     "COSTÓ ENCONTRAR."
+    ],
+    "texto": "Con eso sabés qué ordenar primero.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Horarios a la vista",
+       "Contacto a un toque",
+       "Mapa claro"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿LA REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y la miramos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "PROMO",
+   "PROBLEMA",
+   "UNA PÁGINA",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · LANDING",
+    "titulo": [
+     "UNA PROMO,",
+     "UNA PÁGINA."
+    ],
+    "texto": "Lanzás una promo y la contás en historias, en WhatsApp y en un cartel. Cada lugar dice algo distinto.",
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "ficha",
+      "texto": "PROMO",
+      "sub": "¿HASTA CUÁNDO?"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "CADA LUGAR",
+     "DICE OTRA COSA."
+    ],
+    "texto": "Quien llega no sabe qué incluye, hasta cuándo vale ni cómo pedirla.",
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "UNA PÁGINA",
+    "titulo": [
+     "TODO EN",
+     "UN SOLO LUGAR."
+    ],
+    "texto": "Una landing page junta lo importante y deja un solo camino.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué incluye",
+       "Hasta cuándo",
+       "Un solo botón"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿ARMAMOS",
+     "LA TUYA?"
+    ],
+    "texto": "Landing pages simples, pensadas para una sola cosa. Guardá este post.",
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "split",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · TU WEB",
+    "titulo": [
+     "PROBÁ TU WEB",
+     "CON ALGUIEN."
+    ],
+    "texto": "Pedile a alguien que no conoce tu negocio que encuentre tu horario y cómo contactarte. Sin ayudarlo.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Dónde está el horario?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "MIRÁ",
+    "titulo": [
+     "DONDE SE TRABA,",
+     "ALGO FALLA."
+    ],
+    "texto": "Si tarda en encontrarlo o no lo encuentra, a tus clientes también les puede pasar.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "ARREGLÁ",
+    "titulo": [
+     "ANOTÁ QUÉ",
+     "COSTÓ ENCONTRAR."
+    ],
+    "texto": "Con eso sabés qué ordenar primero.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Horarios a la vista",
+       "Contacto a un toque",
+       "Mapa claro"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿LA REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y la miramos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "collage",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Domingo 22:30",
+    "titulo": [
+     "¿HASTA QUÉ HORA",
+     "ABRE EL GIMNASIO?"
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Buscando",
+    "titulo": [
+     "BUSCA TU GIMNASIO.",
+     "NO HAY HORARIOS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "gimnasio cerca",
+       "items": [
+        {
+         "a": "Otro gimnasio",
+         "b": "Horarios y clases"
+        },
+        {
+         "a": "Otro gimnasio",
+         "b": "Mapa y contacto"
+        },
+        {
+         "a": "Tu gimnasio",
+         "b": "Sin información",
+         "mal": true
+        }
+       ]
+      }
+     },
+     {
+      "o": "pesa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SIN RESPUESTA,",
+     "SE ANOTA EN OTRO."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "HORARIOS Y CLASES",
+     "A UN TOQUE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU GIMNASIO",
+       "sub": "Horarios · Clases",
+       "pregunta": "¿Querés probar?",
+       "apoyo": "Escribinos ahora",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Horarios",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "A la vista",
+    "titulo": [
+     "SABE QUÉ HAY,",
+     "CUÁNDO Y DÓNDE."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU GYM",
+      "sub": "AL DÍA"
+     },
+     {
+      "o": "pesa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿CUÁNTOS SE FUERON",
+     "SIN PREGUNTAR?"
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "plano",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Consulta",
+    "titulo": [
+     "¿12 CAMPOS",
+     "PARA CONSULTAR?"
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Formulario",
+    "titulo": [
+     "NOMBRE, CUIT,",
+     "DOMICILIO..."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "formulario",
+       "items": [
+        {
+         "a": "Nombre y apellido",
+         "b": "Obligatorio"
+        },
+        {
+         "a": "CUIT y domicilio",
+         "b": "Obligatorio"
+        },
+        {
+         "a": "Contanos todo",
+         "b": "Obligatorio",
+         "mal": true
+        }
+       ]
+      }
+     },
+     {
+      "o": "calculadora"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "LO DEJA A MITAD",
+     "Y LLAMA A OTRO."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "Más simple",
+    "titulo": [
+     "NOMBRE, MENSAJE",
+     "Y LISTO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Consultas",
+       "pregunta": "¿En qué te ayudamos?",
+       "apoyo": "Dejanos tu mensaje",
+       "boton": "ENVIAR",
+       "items": [
+        "Nombre",
+        "Mensaje"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Menos pasos",
+    "titulo": [
+     "CADA CAMPO DE MÁS",
+     "ES UN PASO MÁS."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "2 CAMPOS",
+      "sub": "SIMPLE"
+     },
+     {
+      "o": "calculadora"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TU FORMULARIO",
+     "AYUDA O ESPANTA?"
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "BUSCA",
+   "FOTOS",
+   "DUDA",
+   "MOSTRÁ",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "PELUQUERÍA",
+    "titulo": [
+     "¿DÓNDE VEO",
+     "TUS TRABAJOS?"
+    ],
+    "texto": "Antes de pedir turno, quien quiere un cambio de look busca ejemplos de tu trabajo.",
+    "objetos": [
+     {
+      "o": "tijera"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Cómo trabajan?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LA BÚSQUEDA",
+    "titulo": [
+     "FOTOS SUELTAS,",
+     "NADA JUNTO."
+    ],
+    "texto": "Si lo que hacés está repartido en historias viejas, cuesta verlo.",
+    "objetos": [
+     {
+      "o": "tijera"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "LA DUDA",
+    "titulo": [
+     "SIN VER,",
+     "NO ELIGE."
+    ],
+    "texto": "Sin ejemplos claros, puede pedir turno en otro lugar.",
+    "objetos": [
+     {
+      "o": "tijera"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "MOSTRÁ",
+    "titulo": [
+     "TUS TRABAJOS,",
+     "EN UN LUGAR."
+    ],
+    "texto": "Una galería simple, con tus servicios y cómo pedir turno.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Galería de trabajos",
+       "Servicios",
+       "Pedí tu turno"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿MOSTRAMOS",
+     "TU TRABAJO?"
+    ],
+    "texto": "Una web simple que muestre lo que hacés. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tijera"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

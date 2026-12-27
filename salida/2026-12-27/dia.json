@@ -1,0 +1,609 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "agenda",
+  "pasos": [
+   "META",
+   "PROBLEMA",
+   "ELEGÍ",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · 2027",
+    "titulo": [
+     "UNA META PARA",
+     "TU WEB EN 2027."
+    ],
+    "texto": "Antes de que arranque el año, elegí qué querés que haga tu web: que te consulten, que reserven o que compren.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "META 2027",
+      "sub": "ELEGÍ UNA"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "SI QUERÉS TODO,",
+     "NO SE VE NADA."
+    ],
+    "texto": "Una web que intenta vender, informar y contar tu historia a la vez deja a quien llega sin saber qué hacer.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "ELEGÍ",
+    "titulo": [
+     "UNA META,",
+     "UN CAMINO."
+    ],
+    "texto": "Con una meta clara se decide qué va primero y qué sobra.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Más consultas",
+       "Más turnos",
+       "Más ventas"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿QUÉ LE PEDÍS",
+     "A TU WEB?"
+    ],
+    "texto": "Preguntamos primero; diseñamos después. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "PROBÁ",
+   "PROBLEMA",
+   "SIMPLIFICÁ",
+   "TU TIENDA"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · TIENDA",
+    "titulo": [
+     "CONTÁ LOS TOQUES",
+     "HASTA PAGAR."
+    ],
+    "texto": "Comprá algo en tu propia tienda desde el celu y contá cuántos toques hacen falta.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "¿CUÁNTOS?",
+      "sub": "TOQUES"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "CADA PASO DE MÁS,",
+     "UNA SALIDA."
+    ],
+    "texto": "Registro obligatorio, formularios largos o un botón escondido: lugares donde alguien puede dejar la compra.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "SIMPLIFICÁ",
+    "titulo": [
+     "MENOS PASOS,",
+     "MÁS FÁCIL."
+    ],
+    "texto": "Una tienda clara lleva de elegir a pagar sin rodeos.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Pagar a la vista",
+       "Envío claro",
+       "Sin vueltas"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿PROBAMOS",
+     "TU TIENDA?"
+    ],
+    "texto": "Hacemos tiendas online claras, de elegir a pagar. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "agenda",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · 2027",
+    "titulo": [
+     "UNA META PARA",
+     "TU WEB EN 2027."
+    ],
+    "texto": "Antes de que arranque el año, elegí qué querés que haga tu web: que te consulten, que reserven o que compren.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "META 2027",
+      "sub": "ELEGÍ UNA"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "EL PROBLEMA",
+    "titulo": [
+     "SI QUERÉS TODO,",
+     "NO SE VE NADA."
+    ],
+    "texto": "Una web que intenta vender, informar y contar tu historia a la vez deja a quien llega sin saber qué hacer.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "ELEGÍ",
+    "titulo": [
+     "UNA META,",
+     "UN CAMINO."
+    ],
+    "texto": "Con una meta clara se decide qué va primero y qué sobra.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Más consultas",
+       "Más turnos",
+       "Más ventas"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿QUÉ LE PEDÍS",
+     "A TU WEB?"
+    ],
+    "texto": "Preguntamos primero; diseñamos después. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "revista",
+  "escenas": [
+   {
+    "dur": 2,
+    "fondo": "violeta",
+    "titulo": [
+     "23:12.",
+     "ALGUIEN BUSCA CASA."
+    ],
+    "avisos": [],
+    "hora": "23:12",
+    "fecha": "domingo"
+   },
+   {
+    "dur": 4,
+    "fondo": "violeta",
+    "titulo": [
+     "ALGUIEN",
+     "QUIERE VISITARLA."
+    ],
+    "avisos": [
+     "¿Tienen fotos del patio?",
+     "¿Aceptan mascotas?",
+     "¿Puedo verla hoy?",
+     "¿En qué zona queda?",
+     "¿Cómo pido una visita?",
+     "¿Hay cochera?"
+    ],
+    "quien": "INTERESADO NUEVO",
+    "hora": "23:12"
+   },
+   {
+    "dur": 2.5,
+    "fondo": "gris",
+    "titulo": [
+     "NO HABÍA DÓNDE",
+     "ESCRIBIRTE."
+    ],
+    "avisos": [
+     "¿Tienen fotos del patio?",
+     "¿Aceptan mascotas?",
+     "¿Puedo verla hoy?",
+     "¿En qué zona queda?",
+     "¿Cómo pido una visita?",
+     "¿Hay cochera?"
+    ],
+    "estado": "grises",
+    "quien": "NO ENTREGADO",
+    "hora": "23:12",
+    "fecha": "domingo"
+   },
+   {
+    "dur": 2.5,
+    "fondo": "rojo",
+    "titulo": [
+     "VIO OTRA CASA.",
+     "ESCRIBIÓ A OTRA."
+    ],
+    "avisos": [
+     "¿Tienen fotos del patio?",
+     "¿Aceptan mascotas?",
+     "¿Puedo verla hoy?",
+     "¿En qué zona queda?",
+     "¿Cómo pido una visita?",
+     "¿Hay cochera?"
+    ],
+    "estado": "polvo",
+    "hora": "23:12",
+    "fecha": "domingo"
+   },
+   {
+    "dur": 4,
+    "fondo": "lima",
+    "titulo": [
+     "FOTOS Y VISITA",
+     "A UN TOQUE."
+    ],
+    "impacto": true,
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU INMOBILIARIA",
+       "sub": "Propiedades · Fotos",
+       "pregunta": "¿Querés verla?",
+       "apoyo": "Coordiná tu visita",
+       "boton": "PEDIR VISITA",
+       "items": [
+        "Mañana 10:00",
+        "Mañana 11:30"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "titulo": [
+     "¿CUÁNTAS VISITAS",
+     "SE PERDIERON?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Error común",
+    "titulo": [
+     "¿TU NÚMERO",
+     "ES UNA FOTO?"
+    ],
+    "objetos": [
+     {
+      "o": "tijera"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Mirá",
+    "titulo": [
+     "NO SE TOCA,",
+     "NO SE COPIA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "peluquería",
+       "items": [
+        {
+         "a": "Otra peluquería",
+         "b": "Tocá para llamar"
+        },
+        {
+         "a": "Otra peluquería",
+         "b": "Tocá para escribir"
+        },
+        {
+         "a": "Tu peluquería",
+         "b": "Número en una imagen",
+         "mal": true
+        }
+       ]
+      }
+     },
+     {
+      "o": "tijera"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "TIENE QUE ANOTARLO",
+     "Y LO DEJA."
+    ],
+    "objetos": [
+     {
+      "o": "tijera"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "Más simple",
+    "titulo": [
+     "UN TOQUE,",
+     "Y YA ESCRIBE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU PELUQUERÍA",
+       "sub": "Turnos · Trabajos",
+       "pregunta": "¿Querés turno?",
+       "apoyo": "Escribinos ahora",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Llamar",
+        "WhatsApp"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Texto real",
+    "titulo": [
+     "TEXTO QUE SE TOCA,",
+     "NO UNA FOTO."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TOCÁ Y LLAMÁ",
+      "sub": "EN TEXTO"
+     },
+     {
+      "o": "tijera"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE PUEDE TOCAR",
+     "TU NÚMERO?"
+    ],
+    "objetos": [
+     {
+      "o": "tijera"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "buscador",
+  "pasos": [
+   "BUSCA",
+   "EQUIPO",
+   "DUDA",
+   "MOSTRÁ",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "ESTUDIO JURÍDICO",
+    "titulo": [
+     "¿QUIÉN VA A",
+     "ATENDERME?"
+    ],
+    "texto": "Antes de contar un problema delicado, la persona quiere saber con quién habla y cómo es el estudio.",
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Quién atiende?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "LA BÚSQUEDA",
+    "titulo": [
+     "SOLO UN TELÉFONO,",
+     "NADA MÁS."
+    ],
+    "texto": "Si no cuenta quiénes son, qué áreas atienden ni cómo es la primera consulta, cuesta confiar.",
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "LA DUDA",
+    "titulo": [
+     "SIN SABER,",
+     "NO CONSULTA."
+    ],
+    "texto": "Con un tema delicado la duda pesa: puede escribirle a otro estudio.",
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "MOSTRÁ",
+    "titulo": [
+     "QUIÉNES SON,",
+     "QUÉ ATIENDEN."
+    ],
+    "texto": "Una web clara cuenta quiénes son, qué áreas atienden y cómo es la primera consulta.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Quiénes somos",
+       "Áreas",
+       "Primera consulta"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "¿SE NOTA",
+     "QUIÉN ATIENDE?"
+    ],
+    "texto": "Una web simple que genere confianza antes de la primera consulta. Guardá este post.",
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

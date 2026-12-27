@@ -208,3 +208,15 @@
 - Corregido antes de programar: en noticia2 placa 1 la burbuja quedaba cortada por el plato de la taza y tapaba los puntos de progreso; se cambió por ficha.
 - 19 URL raw en 200; list_posts del 26/12 vacío antes de programar; 12 programadas (scheduled) vía upload_asset por URL; reels con thumbnailOffset 0.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 27/12 · salida/2026-12-27 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: la core update de Google se anunció el 24/11 (solo fuentes secundarias del 25/11; panel oficial no abrible) y la caída de Meta del 14/12 ya se usó. Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), agenda: estrategia, "Una meta para tu web en 2027"
+- 18:00, poster: e-commerce, ahorro de tiempo, "Contá los toques hasta pagar"
+- Reel (13:00 IG/TikTok), revista (plantilla de notificaciones, última vez 09/12): inmobiliaria, pérdida de clientes, "23:12. Alguien busca casa."
+- Carrusel (19:30 IG/TikTok), buscador: abogado, confianza, "¿Quién va a atenderme?"
+- Reel2 (21:30 IG/TikTok), gigante: peluquería (tijera), error común, "¿Tu número es una foto?"
+- Estilos de reels de hoy: revista y gigante (evitar 28-29/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: agenda, 21/12; vence 28/12); serenautello.com y allendeposseabogado.com.ar sin leer.
+- Corregido antes de programar: en el reel las escenas 3 y 4 mostraban 23:47 en el celu (hora por defecto) en vez de 23:12.
+- 19 URL raw en 200; list_posts del 27/12 vacío antes de programar; 12 programadas (scheduled) vía upload_asset por URL; reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.

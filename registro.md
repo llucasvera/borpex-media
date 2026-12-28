@@ -220,3 +220,16 @@
 - Corregido antes de programar: en el reel las escenas 3 y 4 mostraban 23:47 en el celu (hora por defecto) en vez de 23:12.
 - 19 URL raw en 200; list_posts del 27/12 vacío antes de programar; 12 programadas (scheduled) vía upload_asset por URL; reels con thumbnailOffset 0.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 28/12 · salida/2026-12-28 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: core update de Google (inició el 2/12, ya usada), notas de WhatsApp de dic. 2025, MDZ 25/12 (Google/IA para menores; sin alcance local claro, fuera de 48 h). Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), poster: confianza, comercio, "Hoy hay bromas. Tu web, no." (Día de los Inocentes, confirmado en prensa argentina: mapa, teléfono, datos al día)
+- 18:00, agenda: consejo, objeción, contador, "¿No sabés qué poner en tu web?" (tres preguntas)
+- Reel (13:00 IG/TikTok), split: cafetería, ahorro de tiempo, "¿Hasta qué hora abren?"
+- Carrusel (19:30 IG/TikTok), pizarra (dirección nueva): inmobiliaria, cómo trabajamos, "¿Cómo se arma tu web?" (5 pasos de MARCA.md)
+- Reel2 (21:30 IG/TikTok), ticket: gimnasio, error común, "¿Tus clases están en un PDF?"
+- Estilos de reels de hoy: split y ticket (evitar 29-30/12). Dirección visual nueva semanal CUMPLIDA: pizarra (28/12; próxima vence ~04/01); sumada a validar.py y ESTANDAR.md.
+- serenautello.com y allendeposseabogado.com.ar siguen sin poder leerse (permiso sin respuesta): "trabajo publicado" pendiente.
+- Corregido antes de programar: pizarra (logo y marco, separación del texto); burbujas cortadas en historia 2 y escenas 1-2 del reel (taza tapaba la burbuja; burbuja pegada al borde → ficha). TikTok carrusel: título >90 caracteres rechazado, reintentado con título corto.
+- 19 URL raw en 200; list_posts del 28/12 vacío antes de programar y 12 scheduled después; upload_asset por URL OK; reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.

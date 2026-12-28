@@ -27,7 +27,7 @@ Si la respuesta está en tu web, no la tenés que repetir todo el día. Horario,
 
 No hace falta tenerlo todo escrito. Empezá con tres preguntas: qué hacés en una frase, para quién y qué querés que haga la persona al llegar. Así empezamos en Borpex: preguntamos primero; diseñamos después.
 
-¿Mandanos tus respuestas? Escribinos WEB.
+Mandanos tus respuestas: escribinos WEB.
 
 #paginaweb #contadores #pymes #estrategiadigital
 
@@ -46,7 +46,7 @@ Armá tu proyecto desde el link en bio.
 ## reel2 IG (21:30)
 "¿Tus clases están en un PDF?" 🏋️ Error común.
 
-En el celu hay que agrandar y arrastrar para leerlo, y mucha gente prefiere buscar otro gimnasio. Con clases y horarios en texto, se lee de una.
+En el celu hay que agrandar y arrastrar para leerlo, y quien busca puede irse a otro gimnasio. Con clases y horarios en texto, se lee de una.
 
 ¿Revisamos tu web? Escribinos WEB.
 

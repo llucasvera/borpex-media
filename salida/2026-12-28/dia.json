@@ -1,0 +1,627 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "HOY",
+   "MAPA",
+   "TELÉFONO",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "28 DE DICIEMBRE",
+    "titulo": [
+     "HOY HAY BROMAS.",
+     "TU WEB, NO."
+    ],
+    "texto": "Es el Día de los Inocentes. Que la única broma sea la de tus amigos: revisá que tu web diga lo mismo que tu local.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "28/12",
+      "sub": "INOCENTES"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "REVISÁ 1",
+    "titulo": [
+     "¿EL MAPA ESTÁ",
+     "DONDE ESTÁS?"
+    ],
+    "texto": "Buscá tu negocio en Google Maps desde el celu. ¿Te lleva a tu puerta?",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Cómo llego?",
+      "color": "lima"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "REVISÁ 2",
+    "titulo": [
+     "¿EL TELÉFONO",
+     "ATIENDE?"
+    ],
+    "texto": "Llamá al número de tu web y escribile a tu WhatsApp. Si nadie responde, el cliente se va.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Mapa correcto",
+       "Teléfono que atiende",
+       "Datos al día"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "ASÍ TU WEB",
+     "NO ES BROMA."
+    ],
+    "texto": "Guardá este post y revisalo hoy. ¿Lo miramos juntos?",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "28 DE DICIEMBRE",
+    "titulo": [
+     "HOY HAY BROMAS.",
+     "TU WEB, NO."
+    ],
+    "texto": "Es el Día de los Inocentes. Que la única broma sea la de tus amigos: revisá que tu web diga lo mismo que tu local.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "28/12",
+      "sub": "INOCENTES"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "REVISÁ 1",
+    "titulo": [
+     "¿EL MAPA ESTÁ",
+     "DONDE ESTÁS?"
+    ],
+    "texto": "Buscá tu negocio en Google Maps desde el celu. ¿Te lleva a tu puerta?",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "REVISÁ 2",
+    "titulo": [
+     "¿EL TELÉFONO",
+     "ATIENDE?"
+    ],
+    "texto": "Llamá al número de tu web y escribile a tu WhatsApp. Si nadie responde, el cliente se va.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Mapa correcto",
+       "Teléfono que atiende",
+       "Datos al día"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "BORPEX",
+    "titulo": [
+     "ASÍ TU WEB",
+     "NO ES BROMA."
+    ],
+    "texto": "Guardá este post y revisalo hoy. ¿Lo miramos juntos?",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "agenda",
+  "pasos": [
+   "OBJECIÓN",
+   "QUÉ HACÉS",
+   "PARA QUIÉN",
+   "COMIENZO"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "Objeción",
+    "titulo": [
+     "¿NO SABÉS QUÉ",
+     "PONER EN TU WEB?"
+    ],
+    "texto": "Tranquilo: no hace falta tenerlo todo escrito. Se empieza con tres preguntas.",
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Qué pongo?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Pregunta 1",
+    "titulo": [
+     "¿QUÉ HACÉS?",
+     "EN UNA FRASE."
+    ],
+    "texto": "Escribilo como se lo explicarías a un vecino. Eso es lo que tu cliente necesita leer primero.",
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Preguntas 2 y 3",
+    "titulo": [
+     "¿PARA QUIÉN?",
+     "¿QUÉ HACE LUEGO?"
+    ],
+    "texto": "¿A quién ayudás? ¿Y qué querés que haga al llegar: llamarte, escribirte, pedir una reunión?",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué hago",
+       "Para quién",
+       "Qué hace al llegar"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "TRES RESPUESTAS,",
+     "UN BUEN COMIENZO."
+    ],
+    "texto": "Así empezamos en Borpex: preguntamos primero; diseñamos después. Guardalo y mandanos las tuyas.",
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "pizarra",
+  "pasos": [
+   "ENTENDER",
+   "ALCANCE",
+   "DISEÑO",
+   "PRUEBA",
+   "EVOLUCIÓN"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "5 pasos",
+    "titulo": [
+     "¿CÓMO SE ARMA",
+     "TU WEB?"
+    ],
+    "texto": "Primero, entender tu inmobiliaria: qué vendés, a quién y qué te cuesta clientes hoy.",
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Qué buscás?",
+      "color": "lima"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 2",
+    "titulo": [
+     "DEFINIMOS",
+     "EL ALCANCE."
+    ],
+    "texto": "Acordamos qué incluye el sitio. El presupuesto es escrito y llega después de una conversación.",
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "lista",
+      "items": [
+       "Propiedades",
+       "Fotos",
+       "Pedir visita"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Paso 3",
+    "titulo": [
+     "DESPUÉS,",
+     "DISEÑAMOS."
+    ],
+    "texto": "Armamos el diseño con tu marca y tus propiedades al frente.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU INMOBILIARIA",
+       "sub": "Propiedades · Fotos",
+       "pregunta": "¿Querés verla?",
+       "apoyo": "Coordiná tu visita",
+       "boton": "PEDIR VISITA",
+       "items": [
+        "Mañana 10:00",
+        "Mañana 11:30"
+       ]
+      }
+     },
+     {
+      "o": "casa"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 4",
+    "titulo": [
+     "CONSTRUIMOS",
+     "Y PROBAMOS."
+    ],
+    "texto": "Construimos el sitio y lo probamos antes de publicarlo.",
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Paso 5",
+    "titulo": [
+     "Y DESPUÉS,",
+     "EVOLUCIONA."
+    ],
+    "texto": "Tu negocio cambia y tu web puede cambiar con él.",
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "split",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "9:02",
+    "titulo": [
+     "¿HASTA QUÉ HORA",
+     "ABREN?"
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "9:14",
+    "titulo": [
+     "OTRA VEZ LA",
+     "MISMA PREGUNTA."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Tienen menú?",
+      "color": "lima"
+     },
+     {
+      "o": "ficha",
+      "texto": "¿DÓNDE?",
+      "sub": "QUEDAN"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "11:30",
+    "titulo": [
+     "RESPONDÉS LO MISMO",
+     "TODO EL DÍA."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 4,
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "HORARIO, MENÚ",
+     "Y MAPA ADENTRO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CAFETERÍA",
+       "sub": "Menú · Horarios · Mapa",
+       "pregunta": "¿Abrimos?",
+       "apoyo": "Todo está acá",
+       "boton": "VER HORARIOS",
+       "items": [
+        "Horarios",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Tu tiempo",
+    "titulo": [
+     "MENOS PREGUNTAS.",
+     "MÁS CAFÉ."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿CUÁNTAS VECES",
+     "LO CONTESTASTE?"
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "ticket",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Error común",
+    "titulo": [
+     "¿TUS CLASES",
+     "ESTÁN EN UN PDF?"
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "En el celu",
+    "titulo": [
+     "HAY QUE AGRANDAR",
+     "Y ARRASTRAR."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "gimnasio",
+       "items": [
+        {
+         "a": "Otro gimnasio",
+         "b": "Clases y horarios"
+        },
+        {
+         "a": "Otro gimnasio",
+         "b": "Cómo anotarse"
+        },
+        {
+         "a": "Tu gimnasio",
+         "b": "Grilla en PDF",
+         "mal": true
+        }
+       ]
+      }
+     },
+     {
+      "o": "pesa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "NO LA LEE.",
+     "BUSCA OTRO."
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 4,
+    "fondo": "lima",
+    "chip": "Más simple",
+    "titulo": [
+     "CLASES Y HORARIOS",
+     "A LA VISTA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU GIMNASIO",
+       "sub": "Clases · Horarios",
+       "pregunta": "¿Qué clase hoy?",
+       "apoyo": "Mirá los horarios",
+       "boton": "VER CLASES",
+       "items": [
+        "Mañana",
+        "Tarde"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Texto real",
+    "titulo": [
+     "TEXTO QUE SE LEE",
+     "EN EL CELU."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "CLASES",
+      "sub": "EN TEXTO"
+     },
+     {
+      "o": "pesa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE LEE TU GRILLA",
+     "EN EL CELU?"
+    ],
+    "objetos": [
+     {
+      "o": "pesa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

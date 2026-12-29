@@ -233,3 +233,14 @@
 - Corregido antes de programar: pizarra (logo y marco, separación del texto); burbujas cortadas en historia 2 y escenas 1-2 del reel (taza tapaba la burbuja; burbuja pegada al borde → ficha). TikTok carrusel: título >90 caracteres rechazado, reintentado con título corto.
 - 19 URL raw en 200; list_posts del 28/12 vacío antes de programar y 12 scheduled después; upload_asset por URL OK; reels con thumbnailOffset 0.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 29/12 · salida/2026-12-29 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: WhatsApp Business "Pedidos" (tecnologiageek, 27/12) es una sola fuente secundaria, sin mención de Argentina y sin leer el Centro de ayuda; Infobae 26/12 (funciones de WhatsApp 2027) es beta/filtración sin comunicado oficial; la caída de Meta/Azure del 13-14/12 ya se usó. Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), revista: confianza/mantenimiento, "¿El año de abajo es el correcto?" (pie de página y promos viejas antes de enero)
+- Reel (13:00 IG/TikTok), collage: oficios/cerrajero, pérdida de clientes, "Me quedé afuera. ¿A quién llamo?"
+- 18:00, poster: consejo, animación e interacción, "¿Tu web se mueve con sentido?"
+- Carrusel (19:30 IG/TikTok), chat: gimnasio, confianza, "¿Puedo ir a conocerlo?"
+- Reel2 (21:30 IG/TikTok), buscador: inmobiliaria, tip, "La casa es linda. ¿Y el barrio?"
+- Estilos de reels de hoy: collage y buscador (evitar 30-31/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: pizarra, 28/12; vence ~04/01); serenautello.com y allendeposseabogado.com.ar sin leer: "trabajo publicado" pendiente.
+- 19 URL raw en 200; list_posts del 29/12 vacío antes de programar; upload_asset por URL OK; 12 creadas en estado scheduled; reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.

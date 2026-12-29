@@ -1,0 +1,639 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "CONSEJO",
+   "PIE",
+   "PROMOS",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "29 DE DICIEMBRE · CONSEJO",
+    "titulo": [
+     "EL AÑO DE ABAJO",
+     "¿ES EL CORRECTO?"
+    ],
+    "texto": "En dos días cambia el año. Si el pie de tu web muestra un año viejo, parece abandonada.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "© 2026",
+      "sub": "¿Y EN ENERO?"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Revisá 1",
+    "titulo": [
+     "MIRÁ EL PIE",
+     "DE PÁGINA."
+    ],
+    "texto": "Bajá hasta el final de tu web desde el celu. Fijate el año, el teléfono y la dirección.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Año actual",
+       "Teléfono que atiende",
+       "Dirección correcta"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Revisá 2",
+    "titulo": [
+     "SACÁ LO QUE",
+     "YA PASÓ."
+    ],
+    "texto": "Un “Feliz Navidad” o una promo vencida le dicen al cliente que nadie mira tu web.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Sigue la promo?",
+      "color": "violeta"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LA REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y la miramos. Guardá este post para el 1 de enero.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "revista",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "29 DE DICIEMBRE · CONSEJO",
+    "titulo": [
+     "EL AÑO DE ABAJO",
+     "¿ES EL CORRECTO?"
+    ],
+    "texto": "En dos días cambia el año. Si el pie de tu web muestra un año viejo, parece abandonada.",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Revisá 1",
+    "titulo": [
+     "MIRÁ EL PIE",
+     "DE PÁGINA."
+    ],
+    "texto": "Bajá hasta el final de tu web desde el celu. Fijate el año, el teléfono y la dirección.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Año actual",
+       "Teléfono que atiende",
+       "Dirección correcta"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Revisá 2",
+    "titulo": [
+     "SACÁ LO QUE",
+     "YA PASÓ."
+    ],
+    "texto": "Un “Feliz Navidad” o una promo vencida le dicen al cliente que nadie mira tu web.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Sigue la promo?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LA REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y la miramos. Guardá este post para el 1 de enero.",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "pasos": [
+   "CONSEJO",
+   "DÓNDE SÍ",
+   "DÓNDE NO",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "Consejo · Movimiento",
+    "titulo": [
+     "¿TU WEB SE MUEVE",
+     "CON SENTIDO?"
+    ],
+    "texto": "Una animación sirve cuando guía: muestra dónde tocar y qué cambió. Si solo adorna, molesta.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿Hablamos?",
+       "apoyo": "Escribinos ahora",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Servicios",
+        "Contacto"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Dónde sí",
+    "titulo": [
+     "DONDE AYUDA",
+     "A DECIDIR."
+    ],
+    "texto": "Un botón que responde al toque. Un menú que se abre claro. Un aviso cuando se envió tu mensaje.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Botón que responde",
+       "Menú claro",
+       "Mensaje enviado"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Dónde no",
+    "titulo": [
+     "TODO SE MUEVE,",
+     "NADA SE LEE."
+    ],
+    "texto": "Si el movimiento tapa el texto o distrae del botón, el cliente se va antes de escribirte.",
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Dónde toco?",
+      "color": "violeta"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "MOVIMIENTO",
+     "A TU MEDIDA."
+    ],
+    "texto": "Hacemos animación e interacción para tu marca. Mandanos tu web y la miramos.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "chat",
+  "pasos": [
+   "PREGUNTA",
+   "DUDA",
+   "LA WEB",
+   "CONFIANZA",
+   "TU GIMNASIO"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Mensaje 21:05",
+    "titulo": [
+     "¿PUEDO IR",
+     "A CONOCERLO?"
+    ],
+    "texto": "Antes de anotarse, quien busca gimnasio quiere ver el lugar, los horarios y las clases.",
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Puedo ir a ver?",
+      "color": "lima"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "La duda",
+    "titulo": [
+     "DUDA ANTES",
+     "DE ANOTARSE."
+    ],
+    "texto": "Si no encuentra fotos ni horarios, no sabe qué esperar. Y mira el gimnasio que sí se muestra.",
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "La web",
+    "titulo": [
+     "MOSTRÁ EL LUGAR",
+     "Y TUS HORARIOS."
+    ],
+    "texto": "Fotos reales, clases y un botón para pedir la visita.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU GIMNASIO",
+       "sub": "Fotos · Clases",
+       "pregunta": "¿Querés conocerlo?",
+       "apoyo": "Pedí tu visita",
+       "boton": "PEDIR VISITA",
+       "items": [
+        "Fotos",
+        "Clases"
+       ]
+      }
+     },
+     {
+      "o": "pesa"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Confianza",
+    "titulo": [
+     "LLEGA SABIENDO",
+     "QUÉ HAY."
+    ],
+    "texto": "Cuando ve el lugar y los horarios antes de ir, llega con menos dudas.",
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE VE TU",
+     "GIMNASIO ONLINE?"
+    ],
+    "texto": "Contanos cómo es tu lugar y armamos tu sitio a medida. Guardá este post.",
+    "objetos": [
+     {
+      "o": "pesa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "collage",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "23:40",
+    "titulo": [
+     "ME QUEDÉ AFUERA.",
+     "¿A QUIÉN LLAMO?"
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "BUSCA CERRAJERO.",
+     "NO HAY TELÉFONO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "cerrajero cerca",
+       "items": [
+        {
+         "a": "Otro cerrajero",
+         "b": "Llamar ahora"
+        },
+        {
+         "a": "Otro cerrajero",
+         "b": "Zona y contacto"
+        },
+        {
+         "a": "Tu cerrajería",
+         "b": "Sin teléfono",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SI NO PUEDE LLAMAR,",
+     "LLAMA A OTRO."
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "UN TOQUE",
+     "Y LA LLAMADA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CERRAJERÍA",
+       "sub": "Zona · Contacto",
+       "pregunta": "¿Te quedaste afuera?",
+       "apoyo": "Llamanos ahora",
+       "boton": "LLAMAR",
+       "items": [
+        "Zonas",
+        "Llamar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "A la vista",
+    "titulo": [
+     "TELÉFONO Y ZONA",
+     "A LA VISTA."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU TELÉFONO",
+      "sub": "A UN TOQUE"
+     },
+     {
+      "o": "herramienta"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿CUÁNTOS LLAMARON",
+     "A OTRO?"
+    ],
+    "objetos": [
+     {
+      "o": "herramienta"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "buscador",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Tip",
+    "titulo": [
+     "LA CASA ES LINDA.",
+     "¿Y EL BARRIO?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "QUIERE SABER",
+     "QUÉ HAY CERCA."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "inmobiliaria cerca",
+       "items": [
+        {
+         "a": "Otra inmobiliaria",
+         "b": "Zona y cercanías"
+        },
+        {
+         "a": "Otra inmobiliaria",
+         "b": "Mapa y fotos"
+        },
+        {
+         "a": "Tu inmobiliaria",
+         "b": "Solo la casa",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SIN ZONA, NO",
+     "HAY VISITA."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "El tip",
+    "titulo": [
+     "SUMÁ ZONA, MAPA",
+     "Y CERCANÍAS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU INMOBILIARIA",
+       "sub": "Zona · Mapa",
+       "pregunta": "¿Cómo es el barrio?",
+       "apoyo": "Mirá qué hay cerca",
+       "boton": "VER ZONA",
+       "items": [
+        "Mapa",
+        "Cerca de"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "A la vista",
+    "titulo": [
+     "CADA FICHA CUENTA",
+     "DÓNDE QUEDA."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU ZONA",
+      "sub": "EN LA FICHA"
+     },
+     {
+      "o": "casa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TUS PROPIEDADES",
+     "MUESTRAN EL BARRIO?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

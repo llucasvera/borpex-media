@@ -1,0 +1,639 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "agenda",
+  "pasos": [
+   "CONSEJO",
+   "ELEGÍ",
+   "MOSTRALO",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "30 DE DICIEMBRE · CONSEJO",
+    "titulo": [
+     "¿CUÁL ES EL ÚNICO",
+     "BOTÓN QUE IMPORTA?"
+    ],
+    "texto": "Una web con diez botones iguales confunde. Elegí qué querés que haga quien entra: escribirte, pedir turno o comprar.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "1 BOTÓN",
+      "sub": "UN OBJETIVO"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "ELEGÍ UNA",
+     "ACCIÓN."
+    ],
+    "texto": "¿Que te escriban? ¿Que pidan turno? ¿Que compren? Empezá por lo que más te sirve.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Escribirte",
+       "Pedir turno",
+       "Comprar"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "HACELO FÁCIL",
+     "DE VER."
+    ],
+    "texto": "Que se vea sin buscarlo, desde el celu, con un texto claro como “Escribinos”.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿Qué necesitás?",
+       "apoyo": "Escribinos ahora",
+       "boton": "ESCRIBINOS",
+       "items": [
+        "Servicios",
+        "Contacto"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LO REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y te contamos cuál sería su botón principal. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "agenda",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "30 DE DICIEMBRE · CONSEJO",
+    "titulo": [
+     "¿CUÁL ES EL ÚNICO",
+     "BOTÓN QUE IMPORTA?"
+    ],
+    "texto": "Una web con diez botones iguales confunde. Elegí qué querés que haga quien entra: escribirte, pedir turno o comprar.",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "ELEGÍ UNA",
+     "ACCIÓN."
+    ],
+    "texto": "¿Que te escriban? ¿Que pidan turno? ¿Que compren? Empezá por lo que más te sirve.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Escribirte",
+       "Pedir turno",
+       "Comprar"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "HACELO FÁCIL",
+     "DE VER."
+    ],
+    "texto": "Que se vea sin buscarlo, desde el celu, con un texto claro como “Escribinos”.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿Qué necesitás?",
+       "apoyo": "Escribinos ahora",
+       "boton": "ESCRIBINOS",
+       "items": [
+        "Servicios",
+        "Contacto"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LO REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y te contamos cuál sería su botón principal. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "CONSEJO",
+   "PROBLEMA",
+   "LA IDEA",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "CONSEJO · INTEGRACIONES",
+    "titulo": [
+     "¿TU WEB Y TU",
+     "PLANILLA NO HABLAN?"
+    ],
+    "texto": "Si cada pedido llega por mail y lo pasás a mano a una planilla, perdés tiempo y es fácil equivocarse.",
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "ficha",
+      "texto": "A MANO",
+      "sub": "COPIAR Y PEGAR"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El problema",
+    "titulo": [
+     "COPIAR Y PEGAR",
+     "TODOS LOS DÍAS."
+    ],
+    "texto": "Cada dato repetido es un rato que no dedicás a atender a tus clientes.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "PEDIDO NUEVO",
+      "sub": "OTRA VEZ A MANO"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "La idea",
+    "titulo": [
+     "QUE EL FORMULARIO",
+     "LLEGUE ORDENADO."
+    ],
+    "texto": "Con una integración a medida, lo que carga el cliente va directo a donde lo necesitás.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Formulario",
+       "Planilla",
+       "Aviso a tu mail"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿QUÉ COPIÁS",
+     "A MANO HOY?"
+    ],
+    "texto": "Contanos y vemos si se puede automatizar. Guardá este post.",
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "gigante",
+  "pasos": [
+   "PREGUNTA",
+   "MIRÁ",
+   "DECIDÍ",
+   "EL CAMINO",
+   "TU TIENDA"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Pregunta",
+    "titulo": [
+     "MI WEB ES VIEJA.",
+     "¿LA TIRO?"
+    ],
+    "texto": "Si tu web ya no te representa, la duda es una: ¿rehacer todo o retocar lo que hay?",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "¿LA TIRO?",
+      "sub": "O LA ARREGLO"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Mirá",
+    "titulo": [
+     "PRIMERO, MIRÁ",
+     "QUÉ FUNCIONA."
+    ],
+    "texto": "Revisala desde el celu: ¿se entiende qué vendés? ¿Es fácil comprar o escribir?",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Se entiende",
+       "Se ve en el celu",
+       "Es fácil comprar"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Decidí",
+    "titulo": [
+     "SI FALLA LO BÁSICO,",
+     "SE REDISEÑA."
+    ],
+    "texto": "Si la base no se entiende, retocar es poner parches. Ahí conviene rediseñar.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "herramienta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "El camino",
+    "titulo": [
+     "PREGUNTAMOS",
+     "PRIMERO."
+    ],
+    "texto": "Entendemos tu negocio, definimos el alcance y recién después diseñamos.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "ENTENDER",
+      "sub": "Y DESPUÉS DISEÑAR"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿REHACER O",
+     "ARREGLAR?"
+    ],
+    "texto": "Mandanos tu web y te decimos qué conviene. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "21:10",
+    "titulo": [
+     "¿TENÉS TURNO",
+     "EL JUEVES?"
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "QUIERE TURNO.",
+     "SOLO HAY TELÉFONO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "odontólogo cerca",
+       "items": [
+        {
+         "a": "Otro consultorio",
+         "b": "Pedí turno online"
+        },
+        {
+         "a": "Otro consultorio",
+         "b": "Horarios y zona"
+        },
+        {
+         "a": "Tu consultorio",
+         "b": "Solo teléfono",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SI ESPERA,",
+     "ELIGE OTRO."
+    ],
+    "objetos": [
+     {
+      "o": "muela",
+      "animo": "mal"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "PEDÍ TURNO",
+     "EN UN TOQUE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CONSULTORIO",
+       "sub": "Turnos · Horarios",
+       "pregunta": "¿Cuándo podés venir?",
+       "apoyo": "Pedí tu turno",
+       "boton": "PEDIR TURNO",
+       "items": [
+        "Turnos",
+        "Horarios"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "A la vista",
+    "titulo": [
+     "TURNOS Y HORARIOS",
+     "A LA VISTA."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU TURNO",
+      "sub": "EN UN TOQUE"
+     },
+     {
+      "o": "muela"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TUS PACIENTES",
+     "PIDEN TURNO ONLINE?"
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "plano",
+  "escenas": [
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Error común",
+    "titulo": [
+     "¿QUÉ HACEN",
+     "EXACTAMENTE?"
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "SOLO LEE:",
+     "“SERVICIOS”."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "estudio contable",
+       "items": [
+        {
+         "a": "Otro estudio",
+         "b": "Monotributo"
+        },
+        {
+         "a": "Otro estudio",
+         "b": "Sueldos e impuestos"
+        },
+        {
+         "a": "Tu estudio",
+         "b": "Servicios",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SI NO ENTIENDE,",
+     "NO CONSULTA."
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "fondo": "lima",
+    "chip": "El tip",
+    "titulo": [
+     "NOMBRÁ LO QUE",
+     "HACÉS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Monotributo · Sueldos",
+       "pregunta": "¿Qué necesitás?",
+       "apoyo": "Elegí tu trámite",
+       "boton": "CONSULTAR",
+       "items": [
+        "Monotributo",
+        "Sueldos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "impacto": true
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "A la vista",
+    "titulo": [
+     "UNA LÍNEA POR",
+     "CADA SERVICIO."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU SERVICIO",
+      "sub": "EN UNA LÍNEA"
+     },
+     {
+      "o": "calculadora"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TU WEB DICE",
+     "QUÉ HACÉS?"
+    ],
+    "objetos": [
+     {
+      "o": "calculadora"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

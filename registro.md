@@ -244,3 +244,14 @@
 - Estilos de reels de hoy: collage y buscador (evitar 30-31/12). Pendiente: dirección visual nueva semanal en ESTILOS (última: pizarra, 28/12; vence ~04/01); serenautello.com y allendeposseabogado.com.ar sin leer: "trabajo publicado" pendiente.
 - 19 URL raw en 200; list_posts del 29/12 vacío antes de programar; upload_asset por URL OK; 12 creadas en estado scheduled; reels con thumbnailOffset 0.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 30/12 · salida/2026-12-30 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para pymes: La Nación 28/12 (leída: la ANC pide explicaciones a Meta por restricciones a IA de terceros en WhatsApp Business, plazo 15 días hábiles) afecta a proveedores de IA, no a comercios, y es una sola fuente; el resto sin fuente abrible o ya usado (caída de Meta 14/12). Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), agenda: UX/UI, "¿Cuál es el único botón que importa?"
+- Reel (13:00 IG/TikTok), poster: odontólogo, ahorro de tiempo, "¿Tenés turno el jueves?"
+- 18:00, revista: consejo, integraciones, "¿Tu web y tu planilla no se hablan?"
+- Carrusel (19:30 IG/TikTok), gigante: comercio, objeción/rediseño, "Mi web es vieja. ¿La tiro?"
+- Reel2 (21:30 IG/TikTok), plano: contador, error común, "¿Qué hacen exactamente?"
+- Estilos de reels de hoy: poster y plano (evitar 31/12-01/01). Pendiente: dirección visual nueva semanal en ESTILOS (última: pizarra, 28/12; vence ~04/01); serenautello.com y allendeposseabogado.com.ar sin leer.
+- 19 URL raw en 200; list_posts del 30/12 vacío antes de programar; upload_asset por URL OK; 12 creadas en estado scheduled; reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.

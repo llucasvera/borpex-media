@@ -255,3 +255,14 @@
 - Estilos de reels de hoy: poster y plano (evitar 31/12-01/01). Pendiente: dirección visual nueva semanal en ESTILOS (última: pizarra, 28/12; vence ~04/01); serenautello.com y allendeposseabogado.com.ar sin leer.
 - 19 URL raw en 200; list_posts del 30/12 vacío antes de programar; upload_asset por URL OK; 12 creadas en estado scheduled; reels con thumbnailOffset 0.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 31/12 · salida/2026-12-31 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: solo resultados ya usados (caída de Meta 14/12, ANC–Meta 28/12), de más de 48 h (Google/IA y tráfico web, 22-23/12) o sin página abierta. Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), revista: confianza, "¿El dominio de tu web es tuyo?" (preguntar quién lo registró, dónde se renueva, cuándo vence)
+- Reel (13:00 IG/TikTok), ticket: abogado, pérdida de clientes, "Heredé un depto. ¿A quién consulto?"
+- 18:00, split: consejo, ahorro de tiempo, "¿Respondés lo mismo cada día?" (preguntas frecuentes en la web)
+- Carrusel (19:30 IG/TikTok), agenda: oficios (herramienta), ahorro de tiempo, "¿Presupuesto por foto?"
+- Reel2 (21:30 IG/TikTok), chat: cafetería, error común, "Dice: abrimos hasta las 20"
+- Estilos de reels de hoy: ticket y chat (evitar 01-02/01). Pendiente: dirección visual nueva semanal en ESTILOS (última: pizarra, 28/12; vence ~04/01); serenautello.com y allendeposseabogado.com.ar sin leer: "trabajo publicado" pendiente.
+- 19 URL raw en 200; list_posts del 31/12 vacío antes de programar y 12 scheduled después (9 IG, 3 TikTok); upload_asset por URL OK; reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.

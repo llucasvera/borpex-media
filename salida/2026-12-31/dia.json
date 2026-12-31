@@ -1,0 +1,637 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "CONSEJO",
+   "PREGUNTÁ",
+   "GUARDÁ",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "31 DE DICIEMBRE · CONSEJO",
+    "titulo": [
+     "¿EL DOMINIO DE TU",
+     "WEB ES TUYO?"
+    ],
+    "texto": "El dominio es la dirección de tu web, como tunegocio.com.ar. Si lo registró otra persona a su nombre, el control no es tuyo.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "TU DIRECCIÓN",
+      "sub": "A TU NOMBRE"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "PREGUNTÁ QUIÉN",
+     "LO REGISTRÓ."
+    ],
+    "texto": "Fijate si figura a tu nombre o al de quien te hizo la web. Conviene tenerlo claro desde el principio.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "¿A nombre de quién?",
+       "¿Dónde se renueva?",
+       "¿Quién tiene la clave?"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "GUARDÁ LOS",
+     "DATOS."
+    ],
+    "texto": "Anotá dónde está registrado, el mail asociado y cuándo vence. Si vence, la web puede dejar de abrir.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "VENCE",
+      "sub": "ANOTÁ LA FECHA"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LO REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y te contamos qué mirar. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "revista",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "31 DE DICIEMBRE · CONSEJO",
+    "titulo": [
+     "¿EL DOMINIO DE TU",
+     "WEB ES TUYO?"
+    ],
+    "texto": "El dominio es la dirección de tu web, como tunegocio.com.ar. Si lo registró otra persona a su nombre, el control no es tuyo.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "TU DIRECCIÓN",
+      "sub": "A TU NOMBRE"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "PREGUNTÁ QUIÉN",
+     "LO REGISTRÓ."
+    ],
+    "texto": "Fijate si figura a tu nombre o al de quien te hizo la web. Conviene tenerlo claro desde el principio.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "¿A nombre de quién?",
+       "¿Dónde se renueva?",
+       "¿Quién tiene la clave?"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "GUARDÁ LOS",
+     "DATOS."
+    ],
+    "texto": "Anotá dónde está registrado, el mail asociado y cuándo vence. Si vence, la web puede dejar de abrir.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "VENCE",
+      "sub": "ANOTÁ LA FECHA"
+     },
+     {
+      "o": "lupa"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LO REVISAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y te contamos qué mirar. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "split",
+  "pasos": [
+   "CONSEJO",
+   "ANOTÁ",
+   "PONELAS",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "31 DE DICIEMBRE · CONSEJO",
+    "titulo": [
+     "¿RESPONDÉS LO",
+     "MISMO CADA DÍA?"
+    ],
+    "texto": "Horarios, dirección, cómo pagar, si hacen envíos. Si te lo preguntan por mensaje una y otra vez, tu web puede contestarlo por vos.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "PREGUNTAS",
+      "sub": "FRECUENTES"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "ANOTÁ LAS",
+     "QUE SE REPITEN."
+    ],
+    "texto": "Durante unos días, escribí cada pregunta que te llega más de una vez. Esa lista es tu punto de partida.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "¿Hasta qué hora?",
+       "¿Hacen envíos?",
+       "¿Cómo se paga?"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "PONELAS EN",
+     "TU WEB."
+    ],
+    "texto": "Una sección corta con las respuestas, fácil de encontrar desde el celu. Menos mensajes repetidos y más tiempo para atender.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Preguntas · Contacto",
+       "pregunta": "¿Tenés una duda?",
+       "apoyo": "Mirá las respuestas",
+       "boton": "VER PREGUNTAS",
+       "items": [
+        "Horarios",
+        "Envíos"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿QUÉ TE PREGUNTAN",
+     "TODOS LOS DÍAS?"
+    ],
+    "texto": "Contanos y vemos cómo ponerlo en tu web. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "agenda",
+  "pasos": [
+   "PROBLEMA",
+   "PEDÍ LO JUSTO",
+   "UNA FOTO",
+   "ORDENADO",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Oficios",
+    "titulo": [
+     "¿PRESUPUESTO",
+     "POR FOTO?"
+    ],
+    "texto": "Un cliente escribe: “se me rompió algo”. Sin saber qué es, dónde ni cuándo, no podés decirle nada.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "ficha",
+      "texto": "¿QUÉ ES?",
+      "sub": "¿DÓNDE? ¿CUÁNDO?"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Pedí lo justo",
+    "titulo": [
+     "QUÉ, DÓNDE",
+     "Y CUÁNDO."
+    ],
+    "texto": "Un formulario corto en tu web: qué pasó, en qué zona estás y qué día le sirve. Y una foto.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué pasó",
+       "Zona",
+       "Día y hora"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Una foto",
+    "titulo": [
+     "LA FOTO",
+     "AHORRA IDAS."
+    ],
+    "texto": "Con una foto sabés qué herramientas llevar antes de ir. Menos viajes de ida y de vuelta.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU OFICIO",
+       "sub": "Pedí presupuesto",
+       "pregunta": "¿Qué se rompió?",
+       "apoyo": "Subí una foto",
+       "boton": "PEDIR",
+       "items": [
+        "Foto",
+        "Zona"
+       ]
+      }
+     },
+     {
+      "o": "herramienta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Ordenado",
+    "titulo": [
+     "TODO LLEGA",
+     "ORDENADO."
+    ],
+    "texto": "Cada pedido llega con los datos juntos, sin perseguir al cliente por mensajes sueltos.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU PEDIDO",
+      "sub": "COMPLETO"
+     },
+     {
+      "o": "herramienta"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿CÓMO PEDÍS",
+     "PRESUPUESTOS?"
+    ],
+    "texto": "Contanos cómo trabajás y armamos un pedido a tu medida. Guardá este post.",
+    "objetos": [
+     {
+      "o": "herramienta"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "ticket",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "22:40",
+    "titulo": [
+     "HEREDÉ UN DEPTO.",
+     "¿A QUIÉN CONSULTO?"
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "QUIERE UNA CONSULTA.",
+     "NO HAY CÓMO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "abogado sucesiones",
+       "items": [
+        {
+         "a": "Otro estudio",
+         "b": "Pedí consulta online"
+        },
+        {
+         "a": "Otro estudio",
+         "b": "Áreas y horarios"
+        },
+        {
+         "a": "Tu estudio",
+         "b": "Sin formulario",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SI NO PUEDE",
+     "CONSULTAR, SE VA."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "PEDÍ TU CONSULTA",
+     "EN UN TOQUE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Áreas · Contacto",
+       "pregunta": "¿En qué te ayudamos?",
+       "apoyo": "Pedí tu consulta",
+       "boton": "PEDIR CONSULTA",
+       "items": [
+        "Áreas",
+        "Contacto"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.8,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "A la vista",
+    "titulo": [
+     "ÁREAS Y CONTACTO",
+     "A LA VISTA."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU CONSULTA",
+      "sub": "EN UN TOQUE"
+     },
+     {
+      "o": "balanza"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TUS CLIENTES PUEDEN",
+     "CONSULTAR ONLINE?"
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     }
+    ],
+    "dur": 3,
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "chat",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "19:40",
+    "titulo": [
+     "DICE: ABRIMOS",
+     "HASTA LAS 20."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "gris",
+    "chip": "Llega el cliente",
+    "titulo": [
+     "LLEGA Y ESTÁ",
+     "CERRADO."
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Tres lugares",
+    "titulo": [
+     "TRES SITIOS,",
+     "TRES HORARIOS."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Web: hasta las 20",
+       "Instagram: hasta las 21",
+       "Google: hasta las 19"
+      ]
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "lima",
+    "chip": "Uno solo",
+    "titulo": [
+     "UN HORARIO,",
+     "EN TODOS LADOS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CAFÉ",
+       "sub": "Horarios · Mapa",
+       "pregunta": "¿Hasta qué hora?",
+       "apoyo": "Horario al día",
+       "boton": "VER HORARIOS",
+       "items": [
+        "Horarios",
+        "Cómo llegar"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.8,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Revisalo",
+    "titulo": [
+     "REVISÁ LOS",
+     "TRES HOY."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Tu web",
+       "Tu Instagram",
+       "Tu Google"
+      ]
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TUS HORARIOS",
+     "COINCIDEN?"
+    ],
+    "objetos": [
+     {
+      "o": "taza"
+     }
+    ],
+    "dur": 3,
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

@@ -1,0 +1,652 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "agenda",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "1 DE ENERO · CONSEJO",
+    "titulo": [
+     "TU CLIENTE PREGUNTA:",
+     "¿CÓMO PAGO?"
+    ],
+    "texto": "Si tu web no cuenta cómo se paga, el cliente lo pregunta por mensaje o se va a otro lado.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "CÓMO PAGAR",
+      "sub": "A LA VISTA"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "CONTÁ CÓMO",
+     "SE PAGA."
+    ],
+    "texto": "Transferencia, efectivo, tarjeta: lo que aceptes. Una línea clara en tu web alcanza.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Transferencia",
+       "Efectivo",
+       "Tarjeta"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "DECÍ CUÁNDO",
+     "Y DÓNDE."
+    ],
+    "texto": "Si se paga al reservar o al retirar, escribilo. Menos dudas antes de escribirte.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "SE PAGA",
+      "sub": "AL RETIRAR"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE ENTIENDE",
+     "CÓMO SE PAGA?"
+    ],
+    "texto": "Mandanos tu web y te contamos qué mirar. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "pasos": [
+   "CONSEJO",
+   "CONTÁ",
+   "DECÍ",
+   "TU WEB"
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "agenda",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "1 DE ENERO · CONSEJO",
+    "titulo": [
+     "TU CLIENTE PREGUNTA:",
+     "¿CÓMO PAGO?"
+    ],
+    "texto": "Si tu web no cuenta cómo se paga, el cliente lo pregunta por mensaje o se va a otro lado.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "ficha",
+      "texto": "CÓMO PAGAR",
+      "sub": "A LA VISTA"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "CONTÁ CÓMO",
+     "SE PAGA."
+    ],
+    "texto": "Transferencia, efectivo, tarjeta: lo que aceptes. Una línea clara en tu web alcanza.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Transferencia",
+       "Efectivo",
+       "Tarjeta"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "DECÍ CUÁNDO",
+     "Y DÓNDE."
+    ],
+    "texto": "Si se paga al reservar o al retirar, escribilo. Menos dudas antes de escribirte.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "SE PAGA",
+      "sub": "AL RETIRAR"
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE ENTIENDE",
+     "CÓMO SE PAGA?"
+    ],
+    "texto": "Mandanos tu web y te contamos qué mirar. Guardá este post.",
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "1 DE ENERO · CONSEJO",
+    "titulo": [
+     "¿SE LEE TU",
+     "WEB AL SOL?"
+    ],
+    "texto": "Muchos te miran desde el celu, en la calle. Si la letra es chica o pálida, el mensaje se pierde.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "LETRA GRANDE",
+      "sub": "BUEN CONTRASTE"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "LETRA",
+     "GRANDE."
+    ],
+    "texto": "Probá tu web en el celu, afuera y con poco brillo. Si tenés que acercarte, es chica.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Tamaño cómodo",
+       "Párrafos cortos",
+       "Botones grandes"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "CONTRASTE",
+     "CLARO."
+    ],
+    "texto": "Texto oscuro sobre fondo claro, o al revés. Evitá el gris sobre gris.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Servicios · Contacto",
+       "pregunta": "¿Se lee bien?",
+       "apoyo": "Contraste claro",
+       "boton": "CONTACTAR",
+       "items": [
+        "Servicios",
+        "Contacto"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LA MIRAMOS",
+     "JUNTOS?"
+    ],
+    "texto": "Mandanos tu web y la miramos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "pasos": [
+   "CONSEJO",
+   "LETRA",
+   "CONTRASTE",
+   "TU WEB"
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Contadores",
+    "titulo": [
+     "¿PAPELES EN",
+     "CINCO MAILS?"
+    ],
+    "texto": "Un cliente manda el DNI por un lado, la factura por otro y el dato que falta por WhatsApp. Armar su carpeta lleva el día.",
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "ficha",
+      "texto": "TODO SUELTO",
+      "sub": "¿QUÉ FALTA?"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Pedí todo junto",
+    "titulo": [
+     "UNA LISTA,",
+     "UN PEDIDO."
+    ],
+    "texto": "En tu web, una lista clara de lo que necesitás para cada trámite.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Datos del cliente",
+       "Qué trámite",
+       "Archivos"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Un formulario",
+    "titulo": [
+     "SE ENVÍA",
+     "DE UNA VEZ."
+    ],
+    "texto": "El cliente completa y adjunta todo en el mismo lugar, desde el celu.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Trámites · Contacto",
+       "pregunta": "¿Qué necesitás?",
+       "apoyo": "Adjuntá tus archivos",
+       "boton": "ENVIAR",
+       "items": [
+        "Datos",
+        "Archivos"
+       ]
+      }
+     },
+     {
+      "o": "calculadora"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Ordenado",
+    "titulo": [
+     "CADA PEDIDO",
+     "LLEGA COMPLETO."
+    ],
+    "texto": "Menos mensajes sueltos y menos idas y vueltas para pedir lo que falta.",
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU PEDIDO",
+      "sub": "COMPLETO"
+     },
+     {
+      "o": "calculadora"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿CÓMO PEDÍS",
+     "LOS PAPELES?"
+    ],
+    "texto": "Contanos cómo trabajás y armamos algo a tu medida. Guardá este post.",
+    "objetos": [
+     {
+      "o": "calculadora"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ],
+  "pasos": [
+   "PROBLEMA",
+   "PEDÍ TODO",
+   "FORMULARIO",
+   "ORDENADO",
+   "TU WEB"
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "collage",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "Sábado 10:15",
+    "titulo": [
+     "¿TIENEN TURNO",
+     "PARA HOY?"
+    ],
+    "objetos": [
+     {
+      "o": "tijera"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "QUIERE RESERVAR.",
+     "NO HAY CÓMO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "peluquería cerca",
+       "items": [
+        {
+         "a": "Otra peluquería",
+         "b": "Reservá online"
+        },
+        {
+         "a": "Otra peluquería",
+         "b": "Servicios y horarios"
+        },
+        {
+         "a": "Tu peluquería",
+         "b": "Solo fotos",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SI NO PUEDE",
+     "RESERVAR, SE VA."
+    ],
+    "objetos": [
+     {
+      "o": "tijera"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "RESERVÁ EN",
+     "UN TOQUE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU PELUQUERÍA",
+       "sub": "Servicios · Turnos",
+       "pregunta": "¿Qué te hacemos?",
+       "apoyo": "Elegí tu turno",
+       "boton": "RESERVAR",
+       "items": [
+        "Servicios",
+        "Turnos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.8,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "A la vista",
+    "titulo": [
+     "SERVICIOS Y",
+     "HORARIOS."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "TU TURNO",
+      "sub": "EN UN TOQUE"
+     },
+     {
+      "o": "tijera"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TUS CLIENTES PUEDEN",
+     "RESERVAR ONLINE?"
+    ],
+    "objetos": [
+     {
+      "o": "tijera"
+     }
+    ],
+    "dur": 3,
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "gigante",
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "18:50",
+    "titulo": [
+     "¿CÓMO LLEGO",
+     "AL CONSULTORIO?"
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     }
+    ],
+    "dur": 3,
+    "impacto": true
+   },
+   {
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "NO HAY MAPA.",
+     "NO HAY CALLE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "odontólogo cerca",
+       "items": [
+        {
+         "a": "Consultorio A",
+         "b": "Mapa y cómo llegar"
+        },
+        {
+         "a": "Consultorio B",
+         "b": "Dirección y horarios"
+        },
+        {
+         "a": "Tu consultorio",
+         "b": "Sin dirección",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "rojo",
+    "chip": "Error común",
+    "titulo": [
+     "FALTA LA",
+     "DIRECCIÓN."
+    ],
+    "objetos": [
+     {
+      "o": "muela",
+      "animo": "mal"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "DIRECCIÓN, MAPA",
+     "Y HORARIOS."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU CONSULTORIO",
+       "sub": "Mapa · Horarios",
+       "pregunta": "¿Cómo llegás?",
+       "apoyo": "Calle y mapa",
+       "boton": "CÓMO LLEGAR",
+       "items": [
+        "Mapa",
+        "Horarios"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "dur": 3.8,
+    "impacto": true
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Revisá",
+    "titulo": [
+     "TRES DATOS",
+     "A LA VISTA."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Calle y número",
+       "Mapa",
+       "Horarios"
+      ]
+     }
+    ],
+    "dur": 3
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE ENCUENTRA",
+     "TU CONSULTORIO?"
+    ],
+    "objetos": [
+     {
+      "o": "muela"
+     }
+    ],
+    "dur": 3,
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

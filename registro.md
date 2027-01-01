@@ -266,3 +266,15 @@
 - Estilos de reels de hoy: ticket y chat (evitar 01-02/01). Pendiente: dirección visual nueva semanal en ESTILOS (última: pizarra, 28/12; vence ~04/01); serenautello.com y allendeposseabogado.com.ar sin leer: "trabajo publicado" pendiente.
 - 19 URL raw en 200; list_posts del 31/12 vacío antes de programar y 12 scheduled después (9 IG, 3 TikTok); upload_asset por URL OK; reels con thumbnailOffset 0.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 01/01 · salida/2027-01-01 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: las candidatas halladas son de 2023 (caída de Mercado Pago/Libre, Perfil 16/01/2023, sin fuente oficial) y 2025 (WhatsApp anuncios en Estados, La Gaceta 22/06/2025). Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), agenda: pagos, "Tu cliente pregunta: ¿cómo pago?"
+- Reel (13:00 IG/TikTok), collage: peluquería (tijera), pérdida de clientes, "¿Tienen turno para hoy?"
+- 18:00, poster: consejo, UX, "¿Se lee tu web al sol?"
+- Carrusel (19:30 IG/TikTok), revista: contador (calculadora), ahorro de tiempo, "¿Papeles en cinco mails?"
+- Reel2 (21:30 IG/TikTok), gigante: odontólogo (muela), error común, "¿Cómo llego al consultorio?"
+- Estilos de reels de hoy: collage y gigante (evitar 02-03/01). Pendiente: dirección visual nueva semanal en ESTILOS (última: pizarra, 28/12; vence ~04/01); serenautello.com y allendeposseabogado.com.ar sin leer: "trabajo publicado" pendiente.
+- Corregido antes de programar: reel escena 5 con título cortado ("SERVICIOS Y HORARIOS") → dos líneas.
+- 19 URL raw en 200; list_posts del 01/01 vacío antes de programar; upload_asset por URL OK; 12 creadas en estado scheduled (9 IG, 3 TikTok); reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.

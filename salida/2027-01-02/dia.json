@@ -1,0 +1,659 @@
+{
+ "noticia": {
+  "formato": "carrusel",
+  "estilo": "agenda",
+  "pasos": [
+   "CONVERSAMOS",
+   "ENTENDER",
+   "ALCANCE",
+   "DISEÑO"
+  ],
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "2 DE ENERO · CÓMO TRABAJAMOS",
+    "titulo": [
+     "¿QUÉ PASA DESPUÉS",
+     "DE ESCRIBIRNOS?"
+    ],
+    "texto": "Primero conversamos: qué hacés, a quién le vendés y qué te cuesta clientes hoy. Preguntamos primero; diseñamos después.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Hola, quiero una web",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "ENTENDEMOS",
+     "TU NEGOCIO."
+    ],
+    "texto": "Escuchamos antes de proponer nada. No es una plantilla con otro logo.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Qué te frena?",
+      "color": "lima"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "DEFINIMOS",
+     "EL ALCANCE."
+    ],
+    "texto": "Acordamos qué incluye el sitio. El presupuesto es escrito y llega después de la conversación.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué incluye",
+       "Cómo se ve",
+       "Qué sigue"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "DESPUÉS,",
+     "DISEÑAMOS."
+    ],
+    "texto": "Diseñamos, construimos y probamos. Y tu web puede seguir evolucionando. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "historia": {
+  "formato": "historia",
+  "estilo": "agenda",
+  "escenas": [
+   {
+    "fondo": "lima",
+    "chip": "2 DE ENERO · CÓMO TRABAJAMOS",
+    "titulo": [
+     "¿QUÉ PASA DESPUÉS",
+     "DE ESCRIBIRNOS?"
+    ],
+    "texto": "Primero conversamos: qué hacés, a quién le vendés y qué te cuesta clientes hoy. Preguntamos primero; diseñamos después.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "Hola, quiero una web",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Paso 1",
+    "titulo": [
+     "ENTENDEMOS",
+     "TU NEGOCIO."
+    ],
+    "texto": "Escuchamos antes de proponer nada. No es una plantilla con otro logo.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Qué te frena?",
+      "color": "lima"
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "DEFINIMOS",
+     "EL ALCANCE."
+    ],
+    "texto": "Acordamos qué incluye el sitio. El presupuesto es escrito y llega después de la conversación.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué incluye",
+       "Cómo se ve",
+       "Qué sigue"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "DESPUÉS,",
+     "DISEÑAMOS."
+    ],
+    "texto": "Diseñamos, construimos y probamos. Y tu web puede seguir evolucionando. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "noticia2": {
+  "formato": "carrusel",
+  "estilo": "revista",
+  "pasos": [
+   "CONSEJO",
+   "FRASE",
+   "BOTÓN",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "violeta",
+    "chip": "CONSEJO · CLARIDAD",
+    "titulo": [
+     "¿SE ENTIENDE QUÉ",
+     "HACÉS EN 3 SEG?"
+    ],
+    "texto": "Quien entra a tu web decide rápido si se queda. Lo primero que ve tiene que decir qué hacés y para quién.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "ficha",
+      "texto": "3 SEG",
+      "sub": "PARA ENTENDER"
+     }
+    ]
+   },
+   {
+    "fondo": "lima",
+    "chip": "Paso 1",
+    "titulo": [
+     "UNA FRASE",
+     "CLARA ARRIBA."
+    ],
+    "texto": "Qué ofrecés y dónde. Sin frases vagas que podrían ser de cualquier negocio.",
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Qué hacés",
+       "Para quién",
+       "Dónde"
+      ]
+     }
+    ]
+   },
+   {
+    "fondo": "gris",
+    "chip": "Paso 2",
+    "titulo": [
+     "UN BOTÓN",
+     "PARA ACTUAR."
+    ],
+    "texto": "Llamar, escribir o reservar: que se vea sin buscarlo.",
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU NEGOCIO",
+       "sub": "Qué hacemos",
+       "pregunta": "¿Qué hacés?",
+       "apoyo": "Dicho simple",
+       "boton": "ESCRIBIR",
+       "items": [
+        "Qué hacemos",
+        "Dónde estamos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿LO ENTIENDE",
+     "TU CLIENTE?"
+    ],
+    "texto": "Mandanos tu web y la miramos. Guardá este post.",
+    "objetos": [
+     {
+      "o": "lupa"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "carrusel": {
+  "formato": "carrusel",
+  "estilo": "chat",
+  "pasos": [
+   "VENDÉS",
+   "REPETÍS",
+   "COSTO",
+   "TIENDA",
+   "TU WEB"
+  ],
+  "escenas": [
+   {
+    "fondo": "oscuro",
+    "chip": "TU COMERCIO",
+    "titulo": [
+     "VENDÉS POR",
+     "WHATSAPP."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Qué tenés?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "fondo": "violeta",
+    "chip": "Mensaje 1",
+    "titulo": [
+     "LA MISMA PREGUNTA",
+     "OTRA VEZ."
+    ],
+    "objetos": [
+     {
+      "o": "burbuja",
+      "texto": "¿Tenés stock?",
+      "color": "violeta"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Mandás fotos?",
+      "color": "lima"
+     }
+    ]
+   },
+   {
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "TU TIEMPO SE VA",
+     "EN RESPONDER."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "equis"
+     }
+    ],
+    "pie": "MENOS TIEMPO PARA VENDER"
+   },
+   {
+    "fondo": "lima",
+    "chip": "Con tienda",
+    "titulo": [
+     "CATÁLOGO Y",
+     "PEDIDO A UN TOQUE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU TIENDA",
+       "sub": "Catálogo · Pedido",
+       "pregunta": "¿Qué buscás?",
+       "apoyo": "Pedí por WhatsApp",
+       "boton": "PEDIR",
+       "items": [
+        "Fotos",
+        "Productos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "fondo": "oscuro",
+    "titulo": [
+     "SEGUÍS POR",
+     "WHATSAPP. MEJOR."
+    ],
+    "objetos": [
+     {
+      "o": "tienda"
+     },
+     {
+      "o": "check"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel": {
+  "formato": "reel",
+  "estilo": "poster",
+  "escenas": [
+   {
+    "dur": 3,
+    "impacto": true,
+    "fondo": "violeta",
+    "chip": "Sábado 11:05",
+    "titulo": [
+     "¿SIGUE",
+     "DISPONIBLE?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Sigue disponible?",
+      "color": "violeta"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Lo busca en el celu",
+    "titulo": [
+     "VE UN AVISO.",
+     "NO SABE SI VALE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "depto en alquiler",
+       "items": [
+        {
+         "a": "Otra inmobiliaria",
+         "b": "Fotos y estado"
+        },
+        {
+         "a": "Otra inmobiliaria",
+         "b": "Disponible: sí"
+        },
+        {
+         "a": "Tu inmobiliaria",
+         "b": "Sin actualizar",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SI DUDA,",
+     "ELIGE OTRA."
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "impacto": true,
+    "fondo": "lima",
+    "chip": "Con web",
+    "titulo": [
+     "DISPONIBLE:",
+     "SÍ O NO."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU INMOBILIARIA",
+       "sub": "Propiedades · Estado",
+       "pregunta": "¿Te interesa?",
+       "apoyo": "Pedí tu visita",
+       "boton": "PEDIR VISITA",
+       "items": [
+        "Disponible",
+        "Fotos"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Al día",
+    "titulo": [
+     "ESTADO Y FOTOS",
+     "AL DÍA."
+    ],
+    "objetos": [
+     {
+      "o": "ficha",
+      "texto": "DISPONIBLE",
+      "sub": "ACTUALIZADO"
+     },
+     {
+      "o": "casa"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿TU WEB DICE",
+     "SI SIGUE LIBRE?"
+    ],
+    "objetos": [
+     {
+      "o": "casa"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ },
+ "reel2": {
+  "formato": "reel",
+  "estilo": "pizarra",
+  "escenas": [
+   {
+    "dur": 3,
+    "impacto": true,
+    "fondo": "oscuro",
+    "chip": "Antes de consultar",
+    "titulo": [
+     "¿CON QUIÉN VOY",
+     "A HABLAR?"
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "burbuja",
+      "texto": "¿Quién me atiende?",
+      "color": "lima"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "gris",
+    "chip": "Busca en el celu",
+    "titulo": [
+     "NO VE QUIÉN",
+     "ATIENDE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "lista",
+       "titulo": "abogado cerca",
+       "items": [
+        {
+         "a": "Otro estudio",
+         "b": "Equipo y contacto"
+        },
+        {
+         "a": "Otro estudio",
+         "b": "Áreas de trabajo"
+        },
+        {
+         "a": "Tu estudio",
+         "b": "Solo un logo",
+         "mal": true
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "rojo",
+    "chip": "El costo",
+    "titulo": [
+     "SIN CARA NI",
+     "NOMBRE, DUDA."
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     },
+     {
+      "o": "equis"
+     }
+    ]
+   },
+   {
+    "dur": 3.8,
+    "impacto": true,
+    "fondo": "lima",
+    "chip": "Tip",
+    "titulo": [
+     "MOSTRÁ QUIÉN",
+     "ATIENDE."
+    ],
+    "objetos": [
+     {
+      "o": "celu",
+      "pantalla": {
+       "tipo": "web",
+       "titulo": "TU ESTUDIO",
+       "sub": "Equipo · Áreas",
+       "pregunta": "¿Consultás?",
+       "apoyo": "Escribinos o llamá",
+       "boton": "CONSULTAR",
+       "items": [
+        "Quiénes somos",
+        "Áreas"
+       ]
+      }
+     },
+     {
+      "o": "check"
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "violeta",
+    "chip": "Tres datos",
+    "titulo": [
+     "NOMBRE, ÁREAS",
+     "Y CONTACTO."
+    ],
+    "objetos": [
+     {
+      "o": "lista",
+      "items": [
+       "Quién atiende",
+       "Qué áreas",
+       "Cómo contactar"
+      ]
+     }
+    ]
+   },
+   {
+    "dur": 3,
+    "fondo": "oscuro",
+    "chip": "Borpex",
+    "titulo": [
+     "¿SE VE QUIÉN",
+     "ATIENDE EN TU WEB?"
+    ],
+    "objetos": [
+     {
+      "o": "balanza"
+     }
+    ],
+    "boton": "ESCRIBINOS “WEB”"
+   }
+  ]
+ }
+}

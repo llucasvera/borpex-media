@@ -278,3 +278,14 @@
 - Corregido antes de programar: reel escena 5 con título cortado ("SERVICIOS Y HORARIOS") → dos líneas.
 - 19 URL raw en 200; list_posts del 01/01 vacío antes de programar; upload_asset por URL OK; 12 creadas en estado scheduled (9 IG, 3 TikTok); reels con thumbnailOffset 0.
 - add_repo no disponible: repo ya clonado, push a main OK.
+
+## 02/01 · salida/2027-01-02 · PROGRAMADO (12 publicaciones)
+- Sin noticia verificable y relevante para Argentina de 48 h: las búsquedas solo devuelven resultados ya usados (caída de Meta 14/12) o sin fecha confirmable. Los dos horarios de noticia pasan a consejo.
+- Consejo 09:00 + historia (09:05-09:20), agenda: cómo trabajamos, "¿Qué pasa después de escribirnos?"
+- Reel (13:00 IG/TikTok), poster: inmobiliaria (casa), pérdida de clientes, "¿Sigue disponible?"
+- 18:00, revista: consejo, claridad, "¿Se entiende qué hacés en 3 seg?"
+- Carrusel (19:30 IG/TikTok), chat: comercio (tienda), objeción/ahorro de tiempo, "Vendés por WhatsApp. ¿Para qué una tienda?"
+- Reel2 (21:30 IG/TikTok), pizarra: abogado (balanza), tip de confianza, "¿Con quién voy a hablar?"
+- Estilos de reels de hoy: poster y pizarra (evitar 03-04/01). Pendiente: dirección visual nueva semanal en ESTILOS (última: pizarra, 28/12; vence ~04/01). serenautello.com y allendeposseabogado.com.ar no se pudieron abrir (WebFetch sin permiso): "trabajo publicado" pendiente.
+- 19 URL raw en 200; list_posts del 02/01 vacío antes de programar; upload_asset por URL OK; 12 creadas en estado scheduled (9 IG, 3 TikTok); reels con thumbnailOffset 0.
+- add_repo no disponible: repo ya clonado, push a main OK.
